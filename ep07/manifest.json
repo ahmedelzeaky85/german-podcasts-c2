@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep07",
+ "order": 7,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Die Zahlen",
+ "titleAr": "الأرقام",
+ "durationSeconds": 777.66,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20284449,
+   "sha256": "a068636b815ed5c3bf1a38ee1ca4a34749d4a18b3dacf843ff34a87611c86efe"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14201941,
+   "sha256": "dee9659492ff1ed9905679007ffb8a9f4fd2499468bf408e0db39dc9e17399fc"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11514080,
+   "sha256": "a732a035c01658309de79d1f954d5f23cbc61276482928bb18bb26730348cf98"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 169,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 169,
+  "ver": "4c51b497",
+  "prefix": "de-c2-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 17326,
+ "arVttSha256": "508992d0cbc3663de627e06f6727f4c2c7a7225c9979e8989441f38643362f8f",
+ "arabicLatinLines": []
+}

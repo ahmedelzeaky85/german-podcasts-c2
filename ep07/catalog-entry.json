@@ -1,0 +1,1408 @@
+{
+ "id": "de-c2-ep07",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 7,
+ "titleEn": "Die Zahlen",
+ "titleAr": "الأرقام",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 777.66,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep07/720.mp4",
+   "bytes": 20284449,
+   "producerVerified": false,
+   "sha256": "a068636b815ed5c3bf1a38ee1ca4a34749d4a18b3dacf843ff34a87611c86efe"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep07/480.mp4",
+   "bytes": 14201941,
+   "producerVerified": false,
+   "sha256": "dee9659492ff1ed9905679007ffb8a9f4fd2499468bf408e0db39dc9e17399fc"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep07/240.mp4",
+   "bytes": 11514080,
+   "producerVerified": false,
+   "sha256": "a732a035c01658309de79d1f954d5f23cbc61276482928bb18bb26730348cf98"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep07/ep07.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.2
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge sieben.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة السابعة.",
+   "start": 7.55,
+   "end": 10.99
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Die erste Quartalszahl ist da: dreihundertachtzig. Und niemand weiß, dreihundertachtzig was.",
+   "ar": "وصل رقم الربع الأول: ثلاثمئة وثمانون. ولا أحد يعرف: ثلاثمئة وثمانون ماذا.",
+   "start": 11.34,
+   "end": 19.02
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Zahlen».",
+   "ar": "القصة عنوانها «الأرقام».",
+   "start": 19.37,
+   "end": 22.21
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um drei Zählweisen, um eine Definition und um einen Vortrag, der kleiner wird.",
+   "ar": "الأمر يتعلق بثلاث طرق للعد، وتعريف واحد، وعرض يصغر.",
+   "start": 22.56,
+   "end": 29.92
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir die Nominalisierung von Vorgängen und die Vergleichsstrukturen.",
+   "ar": "في هذا المستوى نتمرن على تحويل العمليات إلى أسماء وعلى تراكيب المقارنة.",
+   "start": 30.27,
+   "end": 36.43
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 36.78,
+   "end": 42.34
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 42.69,
+   "end": 48.97
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 49.32,
+   "end": 54.72
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 55.72,
+   "end": 58.44
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Dreihundertachtzig. Das ist die Zahl für das erste Quartal.",
+   "ar": "ثلاثمئة وثمانون. هذا رقم الربع الأول.",
+   "start": 58.79,
+   "end": 64.03
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Dreihundertachtzig was?",
+   "ar": "ثلاثمئة وثمانون ماذا؟",
+   "start": 64.38,
+   "end": 66.86
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Teilnahmen.",
+   "ar": "مشاركات.",
+   "start": 67.21,
+   "end": 68.69
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Und was ist eine Teilnahme?",
+   "ar": "وما هي المشاركة؟",
+   "start": 69.04,
+   "end": 71.4
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Das ist die Frage.",
+   "ar": "هذا هو السؤال.",
+   "start": 71.75,
+   "end": 73.55
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Wer hat die Zahl gerechnet?",
+   "ar": "ومن حسب الرقم؟",
+   "start": 73.9,
+   "end": 76.18
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Die drei Teams. Jedes für sich.",
+   "ar": "الفرق الثلاثة. كل واحد على حدة.",
+   "start": 76.53,
+   "end": 79.37
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Dann haben wir drei Definitionen.",
+   "ar": "إذاً لدينا ثلاثة تعريفات.",
+   "start": 79.72,
+   "end": 82.6
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Dresden zählt Anmeldungen. Hamburg zählt Anwesende. Leipzig zählt Anfragen.",
+   "ar": "دريسدن تعد التسجيلات. وهامبورغ تعد الحاضرين. ولايبزيغ تعد الاستفسارات.",
+   "start": 82.95,
+   "end": 90.59
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Also zählen wir Anmeldungen, Anwesenheiten und Anfragen zusammen.",
+   "ar": "إذاً نجمع التسجيلات والحضور والاستفسارات معاً.",
+   "start": 90.94,
+   "end": 97.02
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Ja.",
+   "ar": "نعم.",
+   "start": 97.37,
+   "end": 98.29
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Das ist keine Zahl. Das ist eine Summe aus drei verschiedenen Dingen.",
+   "ar": "هذا ليس رقماً. هذا مجموع من ثلاثة أشياء مختلفة.",
+   "start": 98.64,
+   "end": 104.08
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Es steht trotzdem im Bericht.",
+   "ar": "وهو مع ذلك مكتوب في التقرير.",
+   "start": 104.43,
+   "end": 106.95
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Wer hat ihn gelesen?",
+   "ar": "ومن قرأه؟",
+   "start": 107.3,
+   "end": 109.26
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Das Ministerium. Und es hat sich gefreut.",
+   "ar": "الوزارة. وقد سعدت به.",
+   "start": 109.61,
+   "end": 113.29
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Das ist das Problem.",
+   "ar": "هذه هي المشكلة.",
+   "start": 113.64,
+   "end": 115.44
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Das ist das Problem, und es ist unser Problem, nicht ihres.",
+   "ar": "هذه هي المشكلة، وهي مشكلتنا لا مشكلتهم.",
+   "start": 115.79,
+   "end": 120.87
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Wie viele Leute haben wirklich teilgenommen?",
+   "ar": "وكم شخصاً شارك فعلاً؟",
+   "start": 121.22,
+   "end": 124.42
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Das weiß niemand, weil niemand dasselbe gezählt hat.",
+   "ar": "لا أحد يعرف، لأن أحداً لم يعد الشيء نفسه.",
+   "start": 124.77,
+   "end": 128.65
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Dann definieren wir es. Jetzt, für alle drei.",
+   "ar": "فلنعرّفه. الآن، للثلاثة جميعاً.",
+   "start": 129.0,
+   "end": 132.48
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 132.83,
+   "end": 133.95
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Dann rechnen wir neu. Und dann wird die Zahl kleiner.",
+   "ar": "ثم نحسب من جديد. وحينها سيصغر الرقم.",
+   "start": 134.3,
+   "end": 138.3
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Du willst eine kleinere Zahl melden?",
+   "ar": "أتريدين الإبلاغ برقم أصغر؟",
+   "start": 138.65,
+   "end": 141.49
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Ich will eine Zahl melden, die stimmt.",
+   "ar": "أريد الإبلاغ برقم صحيح.",
+   "start": 141.84,
+   "end": 144.64
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Das Ministerium wird nicht begeistert sein.",
+   "ar": "الوزارة لن تتحمس.",
+   "start": 144.99,
+   "end": 148.15
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Das Ministerium wird sich an eine Zahl erinnern, die stimmt. An eine falsche erinnert es sich länger.",
+   "ar": "الوزارة ستتذكر رقماً صحيحاً. أما الرقم الخاطئ فتتذكره أطول.",
+   "start": 148.5,
+   "end": 155.22
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Sie haben mit dreihundertachtzig gerechnet. In ihrem Papier steht die Zahl schon.",
+   "ar": "لقد حسبوا على أساس ثلاثمئة وثمانين. والرقم مكتوب في ورقهم بالفعل.",
+   "start": 155.57,
+   "end": 161.01
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Dann muss ich ihnen sagen, dass ihr Papier falsch ist.",
+   "ar": "فعليّ أن أقول لهم إن ورقهم خطأ.",
+   "start": 161.36,
+   "end": 165.12
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Du musst ihnen sagen, dass die Grundlage sich geändert hat.",
+   "ar": "عليك أن تقولي إن الأساس تغيّر.",
+   "start": 165.47,
+   "end": 169.47
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Das ist dasselbe, nur höflicher.",
+   "ar": "هذا هو الشيء نفسه، لكنه أكثر تهذيباً.",
+   "start": 169.82,
+   "end": 172.42
+  },
+  {
+   "n": 41,
+   "speaker": "Jonas",
+   "en": "Es ist dasselbe, nur genauer.",
+   "ar": "هو الشيء نفسه، لكنه أدق.",
+   "start": 172.77,
+   "end": 175.37
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Dreihundertachtzig ist die Summe aus Anmeldungen, Anwesenheiten und Anfragen.",
+   "ar": "ثلاثمئة وثمانون هي مجموع التسجيلات والحضور والاستفسارات.",
+   "start": 176.37,
+   "end": 183.45
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Dresden zählt Anmeldungen, Hamburg zählt Anwesende, Leipzig zählt Anfragen.",
+   "ar": "دريسدن تعد التسجيلات، وهامبورغ تعد الحاضرين، ولايبزيغ تعد الاستفسارات.",
+   "start": 183.8,
+   "end": 190.88
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Das ist keine Zahl, sondern eine Summe aus drei verschiedenen Dingen.",
+   "ar": "هذا ليس رقماً، بل مجموع من ثلاثة أشياء مختلفة.",
+   "start": 191.23,
+   "end": 195.95
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Anna will eine kleinere Zahl melden, weil sie stimmt.",
+   "ar": "تريد آنا الإبلاغ برقم أصغر لأنه صحيح.",
+   "start": 196.3,
+   "end": 200.06
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "An eine falsche Zahl erinnert man sich länger.",
+   "ar": "الرقم الخاطئ يُتذكر أطول.",
+   "start": 200.41,
+   "end": 203.61
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 204.61,
+   "end": 206.41
+  },
+  {
+   "n": 48,
+   "speaker": "Jonas",
+   "en": "Also: die Definition.",
+   "ar": "إذاً: التعريف.",
+   "start": 206.76,
+   "end": 209.08
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Teilnahme heißt: eine Person war bei mindestens einer Veranstaltung anwesend.",
+   "ar": "المشاركة تعني: شخص كان حاضراً في مناسبة واحدة على الأقل.",
+   "start": 209.43,
+   "end": 215.63
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Nicht die Anmeldung?",
+   "ar": "لا التسجيل؟",
+   "start": 215.98,
+   "end": 217.78
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Nein. Eine Anmeldung ist eine Absicht. Eine Teilnahme ist ein Ereignis.",
+   "ar": "لا. التسجيل نية. والمشاركة حدث.",
+   "start": 218.13,
+   "end": 224.97
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Und die Anfrage?",
+   "ar": "والاستفسار؟",
+   "start": 225.32,
+   "end": 227.12
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Eine Anfrage ist ein Kontakt. Sie wird getrennt gezählt und getrennt berichtet.",
+   "ar": "الاستفسار تواصل. يُعد منفصلاً ويُبلَّغ عنه منفصلاً.",
+   "start": 227.47,
+   "end": 233.55
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Und wenn jemand zweimal kommt?",
+   "ar": "وإن حضر أحد مرتين؟",
+   "start": 233.9,
+   "end": 236.5
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Dann zählt er einmal. Es geht um Menschen, nicht um Besuche.",
+   "ar": "فيُحسب مرة واحدة. الأمر يتعلق بأشخاص لا بزيارات.",
+   "start": 236.85,
+   "end": 241.81
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Das ist eine Entscheidung mit Folgen.",
+   "ar": "هذا قرار له نتائج.",
+   "start": 242.16,
+   "end": 245.2
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Welche?",
+   "ar": "أي نتائج؟",
+   "start": 245.55,
+   "end": 246.71
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Dresden verliert zweihundert Anmeldungen, die nie gekommen sind.",
+   "ar": "تخسر دريسدن مئتي تسجيل لم يحضر أصحابها.",
+   "start": 247.06,
+   "end": 251.66
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Dresden verliert nichts. Dresden hatte sie nie.",
+   "ar": "دريسدن لا تخسر شيئاً. لم تكن لديها قط.",
+   "start": 252.01,
+   "end": 256.25
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "So wird Dresden es nicht sehen.",
+   "ar": "لن ترى دريسدن الأمر هكذا.",
+   "start": 256.6,
+   "end": 259.4
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Ich weiß. Deshalb fahre ich hin und erkläre es.",
+   "ar": "أعرف. ولهذا سأذهب وأشرحه.",
+   "start": 259.75,
+   "end": 263.51
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Und Hamburg?",
+   "ar": "وهامبورغ؟",
+   "start": 263.86,
+   "end": 265.22
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Hamburg verliert fast nichts. Hamburg hat von Anfang an Anwesende gezählt.",
+   "ar": "هامبورغ لا تخسر شيئاً تقريباً. لقد كانت تعد الحاضرين من البداية.",
+   "start": 265.57,
+   "end": 272.01
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Und Leipzig?",
+   "ar": "ولايبزيغ؟",
+   "start": 272.36,
+   "end": 273.88
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Leipzig verliert seine ganze Zahl, weil es nur Anfragen hatte.",
+   "ar": "تخسر لايبزيغ رقمها كله، لأن لديها استفسارات فقط.",
+   "start": 274.23,
+   "end": 278.95
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Dann haben wir eine Stadt, die nichts verliert, und eine, die alles verliert.",
+   "ar": "إذاً لدينا مدينة لا تخسر شيئاً، ومدينة تخسر كل شيء.",
+   "start": 279.3,
+   "end": 285.14
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Und eine, die ein Viertel verliert.",
+   "ar": "ومدينة تخسر ربماً.",
+   "start": 285.49,
+   "end": 288.45
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Wie hoch ist die neue Zahl?",
+   "ar": "وكم الرقم الجديد؟",
+   "start": 288.8,
+   "end": 291.56
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Zweihundertvierzehn.",
+   "ar": "مئتان وأربعة عشر.",
+   "start": 291.91,
+   "end": 294.15
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Von dreihundertachtzig.",
+   "ar": "من ثلاثمئة وثمانين.",
+   "start": 294.5,
+   "end": 296.74
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Von dreihundertachtzig.",
+   "ar": "من ثلاثمئة وثمانين.",
+   "start": 297.09,
+   "end": 299.41
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Das ist ein Rückgang von dreiundvierzig Prozent.",
+   "ar": "هذا انخفاض بنسبة ثلاثة وأربعين في المئة.",
+   "start": 299.76,
+   "end": 303.4
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Das ist kein Rückgang. Das ist eine Bereinigung.",
+   "ar": "هذا ليس انخفاضاً. هذا تصحيح.",
+   "start": 303.75,
+   "end": 307.03
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Für das Ministerium ist es ein Rückgang.",
+   "ar": "بالنسبة للوزارة هو انخفاض.",
+   "start": 307.38,
+   "end": 310.78
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Dann muss ich es so erklären, dass beides stimmt.",
+   "ar": "فعليّ شرحه بحيث يكون الاثنان صحيحين.",
+   "start": 311.13,
+   "end": 315.01
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Wie erklärst du es Dresden?",
+   "ar": "وكيف تشرحينه لدريسدن؟",
+   "start": 315.36,
+   "end": 317.96
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Mit der Zahl, die sie selbst gezählt haben: zweihundert Anmeldungen ohne Anwesenheit.",
+   "ar": "بالرقم الذي عدّوه هم أنفسهم: مئتا تسجيل دون حضور.",
+   "start": 318.31,
+   "end": 324.27
+  },
+  {
+   "n": 78,
+   "speaker": "Jonas",
+   "en": "Und Hamburg?",
+   "ar": "وهامبورغ؟",
+   "start": 324.62,
+   "end": 326.02
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Hamburg muss nichts erklären. Hamburg hat immer Anwesende gezählt.",
+   "ar": "هامبورغ لا تحتاج شرحاً. لقد كانت تعد الحاضرين دائماً.",
+   "start": 326.37,
+   "end": 331.41
+  },
+  {
+   "n": 80,
+   "speaker": "Jonas",
+   "en": "Und Leipzig?",
+   "ar": "ولايبزيغ؟",
+   "start": 331.76,
+   "end": 333.6
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Leipzig bekommt eine eigene Zeile: Anfragen, nicht Teilnahmen. Und im nächsten Quartal echte Zahlen.",
+   "ar": "تحصل لايبزيغ على سطر خاص: استفسارات لا مشاركات. وفي الربع القادم أرقام حقيقية.",
+   "start": 333.95,
+   "end": 341.55
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Die neue Definition: Teilnahme heißt, eine Person war bei mindestens einer Veranstaltung anwesend.",
+   "ar": "التعريف الجديد: المشاركة تعني أن شخصاً كان حاضراً في مناسبة واحدة على الأقل.",
+   "start": 342.55,
+   "end": 350.79
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Eine Anmeldung ist eine Absicht. Eine Teilnahme ist ein Ereignis.",
+   "ar": "التسجيل نية. والمشاركة حدث.",
+   "start": 351.14,
+   "end": 356.42
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Eine Anfrage ist ein Kontakt und wird getrennt berichtet.",
+   "ar": "الاستفسار تواصل ويُبلَّغ عنه منفصلاً.",
+   "start": 356.77,
+   "end": 361.13
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Die neue Zahl ist zweihundertvierzehn statt dreihundertachtzig.",
+   "ar": "الرقم الجديد مئتان وأربعة عشر بدل ثلاثمئة وثمانين.",
+   "start": 361.48,
+   "end": 367.36
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Anna nennt es keine Rückgang, sondern eine Bereinigung.",
+   "ar": "لا تسميه آنا انخفاضاً، بل تصحيحاً.",
+   "start": 367.71,
+   "end": 371.83
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 372.83,
+   "end": 374.91
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Der Vortrag ist am Donnerstag. Zwanzig Minuten, danach Fragen.",
+   "ar": "العرض يوم الخميس. عشرون دقيقة، ثم أسئلة.",
+   "start": 375.26,
+   "end": 380.5
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Ich zeige beide Zahlen.",
+   "ar": "سأعرض الرقمين.",
+   "start": 380.85,
+   "end": 382.77
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Beide?",
+   "ar": "الرقمين؟",
+   "start": 383.12,
+   "end": 384.36
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Dreihundertachtzig und zweihundertvierzehn. Und dazwischen die Definition.",
+   "ar": "ثلاثمئة وثمانين ومئتين وأربعة عشر. وبينهما التعريف.",
+   "start": 384.71,
+   "end": 391.43
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Warum zeigst du die alte Zahl überhaupt?",
+   "ar": "ولماذا تعرضين الرقم القديم أصلاً؟",
+   "start": 391.78,
+   "end": 394.86
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Weil sie im Raum ist. Wenn ich sie nicht zeige, fragt jemand danach.",
+   "ar": "لأنه موجود في القاعة. إن لم أعرضه سأل عنه أحد.",
+   "start": 395.21,
+   "end": 399.57
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Und die erste Folie?",
+   "ar": "والشريحة الأولى؟",
+   "start": 399.92,
+   "end": 402.04
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Eine Zahl: zweihundertvierzehn. Und darunter: nach einer Definition, die für alle drei Städte gilt.",
+   "ar": "رقم واحد: مئتان وأربعة عشر. وتحته: وفق تعريف ينطبق على المدن الثلاث.",
+   "start": 402.39,
+   "end": 410.87
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Und die zweite?",
+   "ar": "والثانية؟",
+   "start": 411.22,
+   "end": 412.86
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Der Vergleich. Dresden hundertsechs, Hamburg achtundsiebzig, Leipzig dreißig.",
+   "ar": "المقارنة. دريسدن مئة وستة، وهامبورغ ثمانية وسبعون، ولايبزيغ ثلاثون.",
+   "start": 413.21,
+   "end": 421.13
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Das ist ein Vergleich von drei Städten mit drei Größen.",
+   "ar": "هذه مقارنة بين ثلاث مدن بثلاثة أحجام.",
+   "start": 421.48,
+   "end": 425.84
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Deshalb zeige ich nicht die Zahl, sondern die Quote.",
+   "ar": "لهذا لن أعرض الرقم، بل النسبة.",
+   "start": 426.19,
+   "end": 430.35
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Je größer die Stadt, desto kleiner die Quote?",
+   "ar": "كلما كبرت المدينة صغرت النسبة؟",
+   "start": 430.7,
+   "end": 434.22
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Je länger das Programm läuft, desto höher die Quote. Das ist der einzige Trend, der zählt.",
+   "ar": "كلما طال عمل البرنامج ارتفعت النسبة. هذا هو الاتجاه الوحيد المهم.",
+   "start": 434.57,
+   "end": 441.41
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Und im Vergleich zum Vorjahr?",
+   "ar": "وبالمقارنة بالعام الماضي؟",
+   "start": 441.76,
+   "end": 444.52
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Im Vergleich zum Vorjahr sind es acht Prozent mehr, bei gleicher Definition.",
+   "ar": "بالمقارنة بالعام الماضي هناك زيادة ثمانية في المئة، بالتعريف نفسه.",
+   "start": 444.87,
+   "end": 449.87
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Gegenüber Dresden?",
+   "ar": "وبالمقارنة مع دريسدن؟",
+   "start": 450.22,
+   "end": 452.02
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Gegenüber Dresden liegt Hamburg vorn, aber Dresden hat die schwierigeren Bedingungen.",
+   "ar": "بالمقارنة مع دريسدن تتقدم هامبورغ، لكن دريسدن تعمل في ظروف أصعب.",
+   "start": 452.37,
+   "end": 458.41
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Sag das auch.",
+   "ar": "قولي ذلك أيضاً.",
+   "start": 458.76,
+   "end": 460.32
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Natürlich sage ich das.",
+   "ar": "طبعاً سأقوله.",
+   "start": 460.67,
+   "end": 462.75
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Und wenn jemand fragt, warum die Zahl gesunken ist?",
+   "ar": "وإن سأل أحد لماذا انخفض الرقم؟",
+   "start": 463.1,
+   "end": 466.62
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Dann sage ich: Weil wir vorher drei verschiedene Dinge addiert haben.",
+   "ar": "فسأقول: لأننا كنا نجمع ثلاثة أشياء مختلفة.",
+   "start": 466.97,
+   "end": 471.77
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Und wenn jemand sagt, das sei ein Fehler gewesen?",
+   "ar": "وإن قال أحد إن ذلك كان خطأ؟",
+   "start": 472.12,
+   "end": 475.36
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Dann sage ich: Ja. Und jetzt ist er behoben.",
+   "ar": "فسأقول: نعم. وقد صُحح الآن.",
+   "start": 475.71,
+   "end": 479.35
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Das ist der Satz, den sie zitieren werden.",
+   "ar": "هذه هي الجملة التي سيقتبسونها.",
+   "start": 479.7,
+   "end": 482.86
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Ich weiß.",
+   "ar": "أعرف.",
+   "start": 483.21,
+   "end": 484.29
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Und wie viele Fragen erwartest du?",
+   "ar": "وكم سؤالاً تتوقعين؟",
+   "start": 484.64,
+   "end": 487.4
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Neunzehn. Und fünfzehn beantworte ich nicht selbst.",
+   "ar": "تسعة عشر. ولن أجيب عن خمسة عشر بنفسي.",
+   "start": 487.75,
+   "end": 492.39
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Du hast gelernt.",
+   "ar": "لقد تعلمتِ.",
+   "start": 492.74,
+   "end": 494.34
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Und wenn jemand fragt, wer die alte Zahl gemeldet hat?",
+   "ar": "وإن سأل أحد من أبلغ بالرقم القديم؟",
+   "start": 494.69,
+   "end": 498.77
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Dann sagst du: Wir, alle drei.",
+   "ar": "فتقولين: نحن، الثلاثة.",
+   "start": 499.12,
+   "end": 502.52
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Und wenn jemand fragt, wer sie korrigiert hat?",
+   "ar": "وإن سأل من صححه؟",
+   "start": 502.87,
+   "end": 506.07
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Dann sagst du dasselbe.",
+   "ar": "فتقولين الشيء نفسه.",
+   "start": 506.42,
+   "end": 508.5
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Anna zeigt beide Zahlen und dazwischen die Definition.",
+   "ar": "تعرض آنا الرقمين وبينهما التعريف.",
+   "start": 509.5,
+   "end": 514.62
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Sie zeigt nicht die Zahl, sondern die Quote: je länger das Programm läuft, desto höher die Quote.",
+   "ar": "لا تعرض الرقم بل النسبة: كلما طال عمل البرنامج ارتفعت النسبة.",
+   "start": 514.97,
+   "end": 522.09
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Im Vergleich zum Vorjahr sind es acht Prozent mehr, bei gleicher Definition.",
+   "ar": "بالمقارنة بالعام الماضي هناك زيادة ثمانية في المئة بالتعريف نفسه.",
+   "start": 522.44,
+   "end": 528.28
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Gegenüber Dresden liegt Hamburg vorn, aber Dresden hat die schwierigeren Bedingungen.",
+   "ar": "بالمقارنة مع دريسدن تتقدم هامبورغ، لكن ظروف دريسدن أصعب.",
+   "start": 528.63,
+   "end": 535.19
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Auf die Frage nach dem Fehler sagt sie: Ja. Und jetzt ist er behoben.",
+   "ar": "وعلى سؤال الخطأ تقول: نعم. وقد صُحح الآن.",
+   "start": 535.54,
+   "end": 540.74
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 541.74,
+   "end": 546.58
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Frage eins. Warum ist dreihundertachtzig keine Zahl?",
+   "ar": "السؤال الأول. لماذا ثلاثمئة وثمانون ليس رقماً؟",
+   "start": 546.93,
+   "end": 552.49
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Weil darin Anmeldungen, Anwesende und Anfragen zusammenaddiert sind.",
+   "ar": "لأن فيها تُجمع التسجيلات والحاضرون والاستفسارات معاً.",
+   "start": 552.84,
+   "end": 558.8
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wie lautet die neue Definition?",
+   "ar": "السؤال الثاني. وما التعريف الجديد؟",
+   "start": 559.15,
+   "end": 563.43
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Teilnahme heißt: eine Person war bei mindestens einer Veranstaltung anwesend.",
+   "ar": "المشاركة تعني: شخص كان حاضراً في مناسبة واحدة على الأقل.",
+   "start": 563.78,
+   "end": 569.98
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Frage drei. Wie hoch ist die neue Zahl?",
+   "ar": "السؤال الثالث. وكم الرقم الجديد؟",
+   "start": 570.33,
+   "end": 574.37
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Zweihundertvierzehn. Ein Rückgang von dreiundvierzig Prozent, oder eine Bereinigung.",
+   "ar": "مئتان وأربعة عشر. انخفاض بثلاثة وأربعين في المئة، أو تصحيح.",
+   "start": 574.72,
+   "end": 581.96
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Frage vier. Warum zeigt Anna die alte Zahl trotzdem?",
+   "ar": "السؤال الرابع. ولماذا تعرض آنا الرقم القديم مع ذلك؟",
+   "start": 582.31,
+   "end": 587.59
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Weil sie im Raum ist. Wenn sie sie nicht zeigt, fragt jemand danach.",
+   "ar": "لأنه موجود في القاعة. وإن لم تعرضه سأل عنه أحد.",
+   "start": 587.94,
+   "end": 592.42
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Frage fünf. Was ist der einzige Trend, der zählt?",
+   "ar": "السؤال الخامس. وما الاتجاه الوحيد المهم؟",
+   "start": 592.77,
+   "end": 597.65
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Je länger das Programm läuft, desto höher die Quote.",
+   "ar": "كلما طال عمل البرنامج ارتفعت النسبة.",
+   "start": 598.0,
+   "end": 601.92
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 602.92,
+   "end": 607.08
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "die Kennzahl — eine Zahl, mit der man Erfolg messen will.",
+   "ar": "المؤشر — رقم يُقاس به النجاح.",
+   "start": 607.43,
+   "end": 612.07
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "die Grundgesamtheit — die Gruppe, auf die sich eine Zahl bezieht.",
+   "ar": "المجموع الأساسي — المجموعة التي يعود إليها الرقم.",
+   "start": 612.42,
+   "end": 617.38
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "die Quote — der Anteil an der Grundgesamtheit, meist in Prozent.",
+   "ar": "النسبة — الحصة من المجموع الأساسي، غالباً بالمئة.",
+   "start": 617.73,
+   "end": 623.53
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "die Abweichung — der Unterschied zwischen zwei Zahlen.",
+   "ar": "الانحراف — الفرق بين رقمين.",
+   "start": 623.88,
+   "end": 628.52
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "der Rückgang — wenn eine Zahl kleiner wird.",
+   "ar": "الانخفاض — حين يصغر رقم.",
+   "start": 628.87,
+   "end": 633.07
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "die Bereinigung — wenn man falsche Teile aus einer Zahl herausnimmt.",
+   "ar": "التصحيح — حين تُستخرج الأجزاء الخاطئة من رقم.",
+   "start": 633.42,
+   "end": 638.94
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "der Trend — die Richtung, in die sich etwas über Zeit bewegt.",
+   "ar": "الاتجاه — الجهة التي يتحرك إليها شيء مع الوقت.",
+   "start": 639.29,
+   "end": 644.53
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "der Durchschnitt — die Summe geteilt durch die Anzahl.",
+   "ar": "المتوسط — المجموع مقسوماً على العدد.",
+   "start": 644.88,
+   "end": 649.4
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "die Anmeldung — die Absicht, teilzunehmen.",
+   "ar": "التسجيل — نية المشاركة.",
+   "start": 649.75,
+   "end": 653.51
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "die Anwesenheit — die Tatsache, dass jemand da war.",
+   "ar": "الحضور — حقيقة أن أحداً كان هناك.",
+   "start": 653.86,
+   "end": 658.5
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "im Vergleich zu — gegenüber, gemessen an.",
+   "ar": "بالمقارنة مع — قياساً على.",
+   "start": 658.85,
+   "end": 662.81
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "je ... desto — zwei Dinge, die sich gemeinsam verändern.",
+   "ar": "كلما ... كلما — أمران يتغيران معاً.",
+   "start": 663.16,
+   "end": 667.88
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "beheben — einen Fehler beseitigen.",
+   "ar": "يصلح — يزيل خطأً.",
+   "start": 668.23,
+   "end": 671.39
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 672.39,
+   "end": 675.75
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: definiert eine Kennzahl in einem Satz, so dass ein Fremder sie nachrechnen könnte.",
+   "ar": "المهمة الأولى: عرّفوا مؤشراً في جملة واحدة بحيث يستطيع غريب حسابه.",
+   "start": 676.1,
+   "end": 683.5
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit je ... desto.",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بـ «je ... desto».",
+   "start": 683.85,
+   "end": 689.85
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt zwei Sätze mit im Vergleich zu und zwei mit gegenüber.",
+   "ar": "المهمة الثالثة: اكتبوا جملتين بـ «im Vergleich zu» وجملتين بـ «gegenüber».",
+   "start": 690.2,
+   "end": 697.92
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 698.27,
+   "end": 703.95
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: erklärt in zwei Sätzen den Unterschied zwischen Rückgang und Bereinigung.",
+   "ar": "المهمة الخامسة: اشرحوا في جملتين الفرق بين الانخفاض والتصحيح.",
+   "start": 704.3,
+   "end": 712.18
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 712.53,
+   "end": 717.01
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 717.36,
+   "end": 722.6
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Das war «Die Zahlen», die siebte Folge auf Niveau C2.",
+   "ar": "كانت هذه «الأرقام»، الحلقة السابعة في المستوى المتقدم الثاني.",
+   "start": 723.6,
+   "end": 728.16
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge hören zwei Teamleiter auf, miteinander zu sprechen.",
+   "ar": "في الحلقة القادمة يتوقف قائدان لفريقين عن الكلام مع بعضهما.",
+   "start": 728.51,
+   "end": 733.63
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Und Anna sitzt zwischen ihnen, obwohl sie beide versteht.",
+   "ar": "وتجلس آنا بينهما، رغم أنها تفهم الاثنين.",
+   "start": 733.98,
+   "end": 738.26
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 738.61,
+   "end": 743.61
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 743.96,
+   "end": 750.04
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 750.39,
+   "end": 755.11
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 755.46,
+   "end": 760.22
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 760.57,
+   "end": 764.37
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 764.72,
+   "end": 770.08
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 770.43,
+   "end": 773.95
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 774.3,
+   "end": 777.66
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 169,
+  "ver": "4c51b497",
+  "prefix": "de-c2-ep07"
+ }
+}
