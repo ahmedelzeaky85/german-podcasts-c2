@@ -1,0 +1,1424 @@
+{
+ "id": "de-c2-ep09",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 9,
+ "titleEn": "Die Kürzung",
+ "titleAr": "التخفيض",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 773.32,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep09/720.mp4",
+   "bytes": 20237917,
+   "producerVerified": false,
+   "sha256": "eb26d329c2219d2bf3e340cfc058b3bfd9b16450166738a23b40b7beebdb7b83"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep09/480.mp4",
+   "bytes": 14117147,
+   "producerVerified": false,
+   "sha256": "69558872dce181213f1f760ef2a2c3b3a76ba400ebaa168d26164bb14ef4cdc9"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep09/240.mp4",
+   "bytes": 11425476,
+   "producerVerified": false,
+   "sha256": "65fdbcc9176569768367453ec0270ad2e133356df5ba086093f9c8c701623cb0"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep09/ep09.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.92
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge neun.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة التاسعة.",
+   "start": 8.27,
+   "end": 11.55
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Das Ministerium kürzt achtzehn Prozent. Vierhundertzweiunddreißigtausend Euro. Neun Tage Zeit.",
+   "ar": "تقتطع الوزارة ثمانية عشر في المئة. أربعمئة واثنان وثلاثون ألف يورو. تسعة أيام.",
+   "start": 11.9,
+   "end": 19.42
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Kürzung».",
+   "ar": "القصة عنوانها «التخفيض».",
+   "start": 19.77,
+   "end": 22.61
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um vier Möglichkeiten, um eine, die niemand vorschlägt, und um einen Anruf um sieben Uhr abends.",
+   "ar": "الأمر يتعلق بأربعة احتمالات، وبواحد لا يقترحه أحد، وبمكالمة في السابعة مساءً.",
+   "start": 22.96,
+   "end": 31.4
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir die Bedingungskette: wenn, dann, es sei denn, andernfalls.",
+   "ar": "في هذا المستوى نتمرن على سلسلة الشروط: «wenn» و«dann» و«es sei denn» و«andernfalls».",
+   "start": 31.75,
+   "end": 40.35
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 40.7,
+   "end": 45.94
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 46.29,
+   "end": 52.21
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 52.56,
+   "end": 57.68
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 58.68,
+   "end": 61.32
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Der Bescheid ist da. Achtzehn Prozent weniger, ab April.",
+   "ar": "وصل القرار. ثمانية عشر في المئة أقل، من أبريل.",
+   "start": 61.67,
+   "end": 66.55
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Von welcher Summe?",
+   "ar": "من أي مبلغ؟",
+   "start": 66.9,
+   "end": 68.58
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Von zwei Komma vier Millionen. Das sind vierhundertzweiunddreißigtausend.",
+   "ar": "من اثنين فاصلة أربعة مليون. أي أربعمئة واثنان وثلاثون ألفاً.",
+   "start": 68.93,
+   "end": 74.69
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Und wie viel Zeit haben wir?",
+   "ar": "وكم لدينا من وقت؟",
+   "start": 75.04,
+   "end": 77.16
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Neun Tage. Danach gilt der alte Plan, und der ist nicht finanzierbar.",
+   "ar": "تسعة أيام. بعدها تسري الخطة القديمة، وهي غير قابلة للتمويل.",
+   "start": 77.51,
+   "end": 83.03
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Was passiert, wenn wir nichts tun?",
+   "ar": "وماذا يحدث إن لم نفعل شيئاً؟",
+   "start": 83.38,
+   "end": 85.94
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Dann zahlen wir im Mai die letzten Rechnungen und im Juni niemanden mehr.",
+   "ar": "فندفع آخر الفواتير في مايو، ولا ندفع لأحد في يونيو.",
+   "start": 86.29,
+   "end": 91.65
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Also müssen wir in neun Tagen entscheiden, was wir nicht mehr machen.",
+   "ar": "إذاً علينا أن نقرر في تسعة أيام ما لم نعد نفعله.",
+   "start": 92.0,
+   "end": 96.64
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Genau. Und du hast im Januar drei Städte zugesagt.",
+   "ar": "بالضبط. وأنت وعدت في يناير بثلاث مدن.",
+   "start": 96.99,
+   "end": 101.23
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Ich weiß, was ich zugesagt habe.",
+   "ar": "أعرف بما وعدت.",
+   "start": 101.58,
+   "end": 103.86
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Ich erinnere dich nur daran, weil die Zusage in deinem Kopf größer ist als in unserem Konto.",
+   "ar": "أذكّرك فقط لأن الوعد في رأسك أكبر منه في حسابنا.",
+   "start": 104.21,
+   "end": 110.65
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Zeig mir die vier Möglichkeiten.",
+   "ar": "أرني الاحتمالات الأربعة.",
+   "start": 111.0,
+   "end": 113.6
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Erstens: Leipzig schließen. Spart hundertfünfzigtausend.",
+   "ar": "أولاً: إغلاق لايبزيغ. يوفر مئة وخمسون ألفاً.",
+   "start": 113.95,
+   "end": 118.99
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Zweitens?",
+   "ar": "ثانياً؟",
+   "start": 119.34,
+   "end": 120.78
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Das vierte Team streichen. Spart hundertzwanzigtausend.",
+   "ar": "حذف الفريق الرابع. يوفر مئة وعشرين ألفاً.",
+   "start": 121.13,
+   "end": 125.37
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Drittens?",
+   "ar": "ثالثاً؟",
+   "start": 125.72,
+   "end": 126.92
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Material und Räume reduzieren. Spart sechzigtausend.",
+   "ar": "تقليص المواد والغرف. يوفر ستين ألفاً.",
+   "start": 127.27,
+   "end": 131.79
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Und viertens?",
+   "ar": "ورابعاً؟",
+   "start": 132.14,
+   "end": 133.78
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Die Leitungsstelle halbieren. Spart fünfundneunzigtausend.",
+   "ar": "تقليص وظيفة الإدارة إلى النصف. يوفر خمسة وتسعين ألفاً.",
+   "start": 134.13,
+   "end": 138.41
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Und warum schlägst du das nicht vor?",
+   "ar": "ولماذا لا تقترحه أنت؟",
+   "start": 138.76,
+   "end": 141.64
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Weil es deine Stelle ist.",
+   "ar": "لأنها وظيفتك.",
+   "start": 141.99,
+   "end": 144.27
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Es ist eine Zahl wie die anderen drei.",
+   "ar": "إنه رقم كالثلاثة الأخرى.",
+   "start": 144.62,
+   "end": 147.78
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Es ist eine Zahl wie die anderen drei, und es ist die einzige, die dich betrifft.",
+   "ar": "إنه رقم كالثلاثة الأخرى، وهو الوحيد الذي يخصك.",
+   "start": 148.13,
+   "end": 153.53
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Wer hat entschieden, dass es achtzehn Prozent sind?",
+   "ar": "ومن قرر أن تكون ثمانية عشر في المئة؟",
+   "start": 153.88,
+   "end": 157.64
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Eine Stelle, die wir nicht kennen, nach einer Regel, die wir kennen.",
+   "ar": "جهة لا نعرفها، وفق قاعدة نعرفها.",
+   "start": 157.99,
+   "end": 162.95
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Und die Regel?",
+   "ar": "وما القاعدة؟",
+   "start": 163.3,
+   "end": 164.66
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Alle Programme kürzen gleich. Es gibt keinen Grund, der nur uns betrifft.",
+   "ar": "كل البرامج تُقتطع بالتساوي. لا يوجد سبب يخصنا وحدنا.",
+   "start": 165.01,
+   "end": 170.17
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Das ist gerecht und es hilft niemandem.",
+   "ar": "هذا عادل ولا يساعد أحداً.",
+   "start": 170.52,
+   "end": 173.48
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Es ist gerecht, und Gerechtigkeit ist kein Argument in einem Haushalt.",
+   "ar": "إنه عادل، والعدل ليس حجة في ميزانية.",
+   "start": 173.83,
+   "end": 179.75
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Achtzehn Prozent weniger, vierhundertzweiunddreißigtausend Euro, neun Tage Zeit.",
+   "ar": "ثمانية عشر في المئة أقل، وأربعمئة واثنان وثلاثون ألف يورو، وتسعة أيام.",
+   "start": 180.75,
+   "end": 187.63
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Wenn wir nichts tun, zahlen wir im Mai die letzten Rechnungen und im Juni niemanden mehr.",
+   "ar": "إن لم نفعل شيئاً دفعنا آخر الفواتير في مايو، ولا أحد في يونيو.",
+   "start": 187.98,
+   "end": 194.66
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Vier Möglichkeiten: Leipzig schließen, das vierte Team streichen, Material reduzieren, die Leitung halbieren.",
+   "ar": "أربعة احتمالات: إغلاق لايبزيغ، وحذف الفريق الرابع، وتقليص المواد، وتقليص الإدارة.",
+   "start": 195.01,
+   "end": 204.97
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Die vierte Möglichkeit betrifft Anna selbst, und Jonas schlägt sie nicht vor.",
+   "ar": "الاحتمال الرابع يخص آنا نفسها، ولا يقترحه يوناس.",
+   "start": 205.32,
+   "end": 210.92
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Die Zusage im Kopf ist größer als im Konto.",
+   "ar": "الوعد في الرأس أكبر منه في الحساب.",
+   "start": 211.27,
+   "end": 215.35
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 216.35,
+   "end": 218.59
+  },
+  {
+   "n": 46,
+   "speaker": "Jonas",
+   "en": "Wenn wir Leipzig schließen, dann sparen wir hundertfünfzigtausend.",
+   "ar": "إن أغلقنا لايبزيغ نوفر مئة وخمسين ألفاً.",
+   "start": 218.94,
+   "end": 223.34
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Und dann verlieren wir die Zusage für nächstes Jahr.",
+   "ar": "وحينها نخسر الوعد للعام القادم.",
+   "start": 223.69,
+   "end": 227.01
+  },
+  {
+   "n": 48,
+   "speaker": "Jonas",
+   "en": "Es sei denn, wir finden das Geld woanders.",
+   "ar": "إلا أن نجد المال في مكان آخر.",
+   "start": 227.36,
+   "end": 230.24
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Wo?",
+   "ar": "وأين؟",
+   "start": 230.59,
+   "end": 231.75
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Nirgends. Es gibt keine Reserve.",
+   "ar": "لا مكان. لا يوجد احتياطي.",
+   "start": 232.1,
+   "end": 235.3
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Wenn wir das vierte Team streichen, dann verlieren wir Hamburg.",
+   "ar": "إن حذفنا الفريق الرابع نخسر هامبورغ.",
+   "start": 235.65,
+   "end": 239.89
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Andernfalls müssten wir beides behalten und woanders kürzen.",
+   "ar": "وإلا لكان علينا الاحتفاظ بالاثنين والتقليص في مكان آخر.",
+   "start": 240.24,
+   "end": 244.68
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Bleiben sechshunderttausend, die wir nicht haben.",
+   "ar": "فتبقى ستمئة ألف لا نملكها.",
+   "start": 245.03,
+   "end": 248.19
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Sechshunderttausend.",
+   "ar": "ستمئة ألف.",
+   "start": 248.54,
+   "end": 250.86
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Rechne mir die Kombination vor.",
+   "ar": "احسب لي التركيبة.",
+   "start": 251.21,
+   "end": 253.85
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Leipzig halb, viertes Team halb, Material ganz: dreihundertdreißigtausend.",
+   "ar": "لايبزيغ نصفاً، والفريق الرابع نصفاً، والمواد كلها: ثلاثمئة وثلاثون ألفاً.",
+   "start": 254.2,
+   "end": 261.84
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Und die Leitung?",
+   "ar": "والإدارة؟",
+   "start": 262.19,
+   "end": 263.67
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Dann sind wir bei vierhundertfünfundzwanzig.",
+   "ar": "فنصل إلى أربعمئة وخمسة وعشرين.",
+   "start": 264.02,
+   "end": 267.1
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Das sind sieben zu wenig.",
+   "ar": "هذا أقل بسبعة.",
+   "start": 267.45,
+   "end": 269.61
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Sieben zu wenig ist zu wenig.",
+   "ar": "أقل بسبعة هو نقص.",
+   "start": 269.96,
+   "end": 272.92
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Also halbieren wir die Leitung.",
+   "ar": "إذاً نقسّم الإدارة إلى النصف.",
+   "start": 273.27,
+   "end": 275.63
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Nein.",
+   "ar": "لا.",
+   "start": 275.98,
+   "end": 276.98
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Es ist die einzige Möglichkeit, die nichts kaputt macht.",
+   "ar": "إنه الاحتمال الوحيد الذي لا يهدم شيئاً.",
+   "start": 277.33,
+   "end": 281.77
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Es macht dich kaputt.",
+   "ar": "إنه يهدمك أنت.",
+   "start": 282.12,
+   "end": 283.72
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Es macht mich sechs Monate lang zu einer halben Stelle. Das ist nicht dasselbe.",
+   "ar": "يجعلني نصف وظيفة ستة أشهر. وهذا ليس الشيء نفسه.",
+   "start": 284.07,
+   "end": 289.31
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Und wer macht dann die Arbeit?",
+   "ar": "ومن يقوم بالعمل إذن؟",
+   "start": 289.66,
+   "end": 291.98
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Ich, in der anderen Hälfte.",
+   "ar": "أنا، في النصف الآخر.",
+   "start": 292.33,
+   "end": 294.77
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Das ist keine Lösung, das ist eine Verdopplung.",
+   "ar": "هذا ليس حلاً، هذا مضاعفة.",
+   "start": 295.12,
+   "end": 298.6
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Hätten wir im Herbst angefangen, hätten wir jetzt mehr Zeit.",
+   "ar": "لو بدأنا في الخريف لكان لدينا وقت أكثر الآن.",
+   "start": 298.95,
+   "end": 302.91
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Hätten wir. Haben wir nicht.",
+   "ar": "لو بدأنا. لم نبدأ.",
+   "start": 303.26,
+   "end": 305.98
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Wenn ich das vorher gewusst hätte, hätte ich anders geplant.",
+   "ar": "لو عرفت ذلك مسبقاً لخططت بشكل مختلف.",
+   "start": 306.33,
+   "end": 310.49
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Das hätte niemand gewusst.",
+   "ar": "ما كان أحد ليعرف ذلك.",
+   "start": 310.84,
+   "end": 313.28
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Dann bleibt nur, was jetzt möglich ist.",
+   "ar": "إذاً لا يبقى إلا ما هو ممكن الآن.",
+   "start": 313.63,
+   "end": 316.87
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Und was ist möglich?",
+   "ar": "وما هو ممكن؟",
+   "start": 317.22,
+   "end": 319.42
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Vier Möglichkeiten, drei davon zerstören etwas.",
+   "ar": "أربعة احتمالات، ثلاثة منها تهدم شيئاً.",
+   "start": 319.77,
+   "end": 323.77
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Und die vierte?",
+   "ar": "والرابع؟",
+   "start": 324.12,
+   "end": 325.56
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Die vierte kostet mich, und sie zerstört nichts.",
+   "ar": "الرابع يكلّفني أنا، ولا يهدم شيئاً.",
+   "start": 325.91,
+   "end": 329.83
+  },
+  {
+   "n": 78,
+   "speaker": "Jonas",
+   "en": "Das ist die Logik eines Menschen, der zu lange allein gearbeitet hat.",
+   "ar": "هذا منطق إنسان عمل وحيداً وقتاً طويلاً.",
+   "start": 330.18,
+   "end": 334.82
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Das ist die Logik eines Menschen, der die Zahlen gesehen hat.",
+   "ar": "هذا منطق إنسان رأى الأرقام.",
+   "start": 335.17,
+   "end": 339.29
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Wenn wir Leipzig schließen, sparen wir hundertfünfzigtausend, verlieren aber die Zusage für nächstes Jahr.",
+   "ar": "إن أغلقنا لايبزيغ وفرنا مئة وخمسين ألفاً، لكننا نخسر وعد العام القادم.",
+   "start": 340.29,
+   "end": 347.41
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Es sei denn, wir finden das Geld woanders. Aber es gibt keine Reserve.",
+   "ar": "إلا أن نجد المال في مكان آخر. لكن لا يوجد احتياطي.",
+   "start": 347.76,
+   "end": 352.6
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Wenn wir das vierte Team streichen, verlieren wir Hamburg.",
+   "ar": "إن حذفنا الفريق الرابع نخسر هامبورغ.",
+   "start": 352.95,
+   "end": 356.91
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Hätten wir im Herbst angefangen, hätten wir jetzt mehr Zeit.",
+   "ar": "لو بدأنا في الخريف لكان لدينا وقت أكثر الآن.",
+   "start": 357.26,
+   "end": 361.58
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Wenn ich das vorher gewusst hätte, hätte ich anders geplant.",
+   "ar": "لو عرفت ذلك مسبقاً لخططت بشكل مختلف.",
+   "start": 361.93,
+   "end": 366.33
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 367.33,
+   "end": 369.53
+  },
+  {
+   "n": 86,
+   "speaker": "Jonas",
+   "en": "Es ist sieben Uhr abends. Was machst du?",
+   "ar": "السابعة مساءً. ماذا تفعلين؟",
+   "start": 369.88,
+   "end": 373.24
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Ich rufe das Ministerium an.",
+   "ar": "سأتصل بالوزارة.",
+   "start": 373.59,
+   "end": 376.03
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Um sieben Uhr abends?",
+   "ar": "في السابعة مساءً؟",
+   "start": 376.38,
+   "end": 378.54
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Genau um sieben. Um sechs geht niemand ans Telefon, um acht ist es zu spät.",
+   "ar": "في السابعة تماماً. في السادسة لا يجيب أحد، وفي الثامنة يكون الوقت قد فات.",
+   "start": 378.89,
+   "end": 385.13
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Und was sagst du?",
+   "ar": "وماذا تقولين؟",
+   "start": 385.48,
+   "end": 387.64
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Die Wahrheit in vier Sätzen. Und dann eine Frage.",
+   "ar": "الحقيقة في أربع جمل. ثم سؤال.",
+   "start": 387.99,
+   "end": 392.11
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Sag sie mir.",
+   "ar": "قوليها لي.",
+   "start": 392.46,
+   "end": 393.9
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Wir haben achtzehn Prozent weniger. Wir haben vier Möglichkeiten geprüft.",
+   "ar": "لدينا ثمانية عشر في المئة أقل. وفحصنا أربعة احتمالات.",
+   "start": 394.25,
+   "end": 399.25
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Und der dritte Satz?",
+   "ar": "والجملة الثالثة؟",
+   "start": 399.6,
+   "end": 401.68
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Wir kürzen zuerst an unserer eigenen Stelle. Und wir halten Leipzig.",
+   "ar": "نقلّص أولاً في وظيفتنا نحن. ونحتفظ بلايبزيغ.",
+   "start": 402.03,
+   "end": 407.95
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Und die Frage?",
+   "ar": "والسؤال؟",
+   "start": 408.3,
+   "end": 409.86
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Ob es einen Nachtrag gibt, wenn wir sechzig Prozent der Kürzung selbst tragen.",
+   "ar": "هل يوجد ملحق إن تحملنا ستين في المئة من الاقتطاع بأنفسنا.",
+   "start": 410.21,
+   "end": 415.61
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Das ist eine starke Frage.",
+   "ar": "هذا سؤال قوي.",
+   "start": 415.96,
+   "end": 418.24
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Es ist die einzige, die ich stellen kann.",
+   "ar": "إنه السؤال الوحيد الذي أستطيع طرحه.",
+   "start": 418.59,
+   "end": 421.55
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Und wenn sie Nein sagen?",
+   "ar": "وإن قالوا لا؟",
+   "start": 421.9,
+   "end": 423.78
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Dann habe ich in neun Tagen einen Plan, der funktioniert, und einen Grund, warum.",
+   "ar": "فسيكون لديّ في تسعة أيام خطة تعمل، وسبب لوجودها.",
+   "start": 424.13,
+   "end": 430.17
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Und Leipzig?",
+   "ar": "ولايبزيغ؟",
+   "start": 430.52,
+   "end": 432.08
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Leipzig läuft halb. Ein Team statt zwei, ein Raum statt drei.",
+   "ar": "لايبزيغ تعمل بالنصف. فريق واحد بدل اثنين، وغرفة واحدة بدل ثلاث.",
+   "start": 432.43,
+   "end": 437.83
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 438.18,
+   "end": 439.26
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Ich arbeite halb und werde trotzdem gefragt, warum es nicht schneller geht.",
+   "ar": "أعمل نصف الوقت ويُسألني مع ذلك لماذا لا يسير أسرع.",
+   "start": 439.61,
+   "end": 444.25
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Das ist die genaueste Beschreibung dieses Jahres.",
+   "ar": "هذا أدق وصف لهذا العام.",
+   "start": 444.6,
+   "end": 448.48
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Es ist die genaueste Beschreibung des letzten.",
+   "ar": "إنه أدق وصف للعام الماضي.",
+   "start": 448.83,
+   "end": 451.99
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Und der Anruf?",
+   "ar": "والمكالمة؟",
+   "start": 452.34,
+   "end": 453.74
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Der Anruf war um sieben Uhr zwei.",
+   "ar": "المكالمة كانت في السابعة واثنتين.",
+   "start": 454.09,
+   "end": 457.21
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 457.56,
+   "end": 458.6
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Sie sagt, sie müsse es prüfen. Und sie sagt noch etwas.",
+   "ar": "تقول إن عليها فحص الأمر. وتقول شيئاً آخر.",
+   "start": 458.95,
+   "end": 463.79
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Was?",
+   "ar": "ماذا؟",
+   "start": 464.14,
+   "end": 465.18
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Sie sagt: Endlich jemand, der zuerst bei sich selbst kürzt.",
+   "ar": "تقول: أخيراً أحد يقلّص عند نفسه أولاً.",
+   "start": 465.53,
+   "end": 470.13
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Und was heißt das?",
+   "ar": "وماذا يعني ذلك؟",
+   "start": 470.48,
+   "end": 472.68
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Dass sechzig Prozent zurückkommen, wenn wir es schriftlich machen. Vielleicht.",
+   "ar": "أن ستين في المئة ستعود إن قدّمناها كتابةً. ربما.",
+   "start": 473.03,
+   "end": 478.67
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Vielleicht ist besser als nein.",
+   "ar": "«ربما» أفضل من «لا».",
+   "start": 479.02,
+   "end": 481.98
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Vielleicht ist das ganze Geschäft.",
+   "ar": "«ربما» هي المهنة كلها.",
+   "start": 482.33,
+   "end": 485.13
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Und wenn es Nein heißt?",
+   "ar": "وإن كان الجواب لا؟",
+   "start": 485.48,
+   "end": 487.56
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Dann habe ich neun Tage gearbeitet und einen Plan, der auch ohne sie funktioniert.",
+   "ar": "فسأكون قد عملت تسعة أيام، ولديّ خطة تعمل حتى بدونهم.",
+   "start": 487.91,
+   "end": 493.75
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Funktioniert er?",
+   "ar": "وهل تعمل؟",
+   "start": 494.1,
+   "end": 495.54
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Er funktioniert halb. Und halb ist mehr als nichts.",
+   "ar": "تعمل بالنصف. والنصف أكثر من لا شيء.",
+   "start": 495.89,
+   "end": 499.77
+  },
+  {
+   "n": 122,
+   "speaker": "Jonas",
+   "en": "Halb ist auch ein Wort, das du früher nicht benutzt hast.",
+   "ar": "النصف أيضاً كلمة لم تكوني تستخدمينها سابقاً.",
+   "start": 500.12,
+   "end": 504.16
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Früher hatte ich Zeit für ganze Sätze.",
+   "ar": "سابقاً كان لديّ وقت للجمل الكاملة.",
+   "start": 504.51,
+   "end": 507.51
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Anna ruft um sieben Uhr abends an, weil um sechs niemand ans Telefon geht und um acht zu spät ist.",
+   "ar": "تتصل آنا في السابعة مساءً لأن أحداً لا يجيب في السادسة، وفي الثامنة يكون الوقت قد فات.",
+   "start": 508.51,
+   "end": 516.79
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Sie sagt: Wir kürzen zuerst an unserer eigenen Stelle. Und wir halten Leipzig.",
+   "ar": "تقول: نقلّص أولاً في وظيفتنا. ونحتفظ بلايبزيغ.",
+   "start": 517.14,
+   "end": 524.62
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Sie fragt nach einem Nachtrag, wenn sie sechzig Prozent der Kürzung selbst tragen.",
+   "ar": "وتسأل عن ملحق إن تحملوا ستين في المئة من الاقتطاع.",
+   "start": 524.97,
+   "end": 531.37
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Die Antwort ist: Vielleicht. Und vielleicht ist besser als nein.",
+   "ar": "والجواب: ربما. و«ربما» أفضل من «لا».",
+   "start": 531.72,
+   "end": 536.6
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Leipzig läuft halb: ein Team statt zwei, ein Raum statt drei.",
+   "ar": "تعمل لايبزيغ بالنصف: فريق واحد بدل اثنين، وغرفة واحدة بدل ثلاث.",
+   "start": 536.95,
+   "end": 543.11
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 544.11,
+   "end": 548.39
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Frage eins. Wie hoch ist die Kürzung?",
+   "ar": "السؤال الأول. كم مقدار الاقتطاع؟",
+   "start": 548.74,
+   "end": 552.5
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Achtzehn Prozent, vierhundertzweiunddreißigtausend Euro.",
+   "ar": "ثمانية عشر في المئة، أي أربعمئة واثنان وثلاثون ألف يورو.",
+   "start": 552.85,
+   "end": 558.53
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wie viele Tage bleiben für die neue Planung?",
+   "ar": "السؤال الثاني. كم يوماً يبقى للتخطيط الجديد؟",
+   "start": 558.88,
+   "end": 564.08
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Neun Tage.",
+   "ar": "تسعة أيام.",
+   "start": 564.43,
+   "end": 566.19
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Frage drei. Warum schlägt Jonas die vierte Möglichkeit nicht vor?",
+   "ar": "السؤال الثالث. لماذا لا يقترح يوناس الاحتمال الرابع؟",
+   "start": 566.54,
+   "end": 572.82
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Weil es Annas eigene Stelle ist.",
+   "ar": "لأنها وظيفة آنا نفسها.",
+   "start": 573.17,
+   "end": 576.09
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Frage vier. Was sagt Anna am Telefon zuerst?",
+   "ar": "السؤال الرابع. ماذا تقول آنا على الهاتف أولاً؟",
+   "start": 576.44,
+   "end": 580.84
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Wir kürzen zuerst an unserer eigenen Stelle.",
+   "ar": "نقلّص أولاً في وظيفتنا نحن.",
+   "start": 581.19,
+   "end": 584.83
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Frage fünf. Warum ruft sie genau um sieben an?",
+   "ar": "السؤال الخامس. ولماذا تتصل في السابعة تماماً؟",
+   "start": 585.18,
+   "end": 589.66
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Weil um sechs niemand ans Telefon geht und es um acht zu spät ist.",
+   "ar": "لأن أحداً لا يجيب في السادسة، والوقت يكون قد فات في الثامنة.",
+   "start": 590.01,
+   "end": 595.37
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 596.37,
+   "end": 600.69
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "die Kürzung — wenn ein Betrag kleiner gemacht wird.",
+   "ar": "التخفيض — حين يُقلَّل مبلغ.",
+   "start": 601.04,
+   "end": 605.48
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "der Bescheid — das offizielle Schreiben mit einer Entscheidung.",
+   "ar": "القرار الرسمي — الكتاب الرسمي الذي يحمل قراراً.",
+   "start": 605.83,
+   "end": 611.27
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "der Ansatz — der Betrag, der für etwas eingeplant ist.",
+   "ar": "البند — المبلغ المخصص لشيء.",
+   "start": 611.62,
+   "end": 616.34
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "die Umschichtung — Geld von einer Stelle an eine andere legen.",
+   "ar": "إعادة التوزيع — نقل المال من بند إلى آخر.",
+   "start": 616.69,
+   "end": 622.29
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "die Sperre — wenn Geld nicht ausgegeben werden darf.",
+   "ar": "التجميد — حين لا يجوز إنفاق المال.",
+   "start": 622.64,
+   "end": 627.24
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "der Nachtrag — die Ergänzung zu einem Beschluss.",
+   "ar": "الملحق — إضافة إلى قرار.",
+   "start": 627.59,
+   "end": 631.95
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "es sei denn — außer wenn. Eine Bedingung, die alles umdreht.",
+   "ar": "إلا أن — شرط يقلب كل شيء.",
+   "start": 632.3,
+   "end": 638.18
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "andernfalls — wenn nicht, dann auf andere Weise.",
+   "ar": "وإلا — إن لم يكن، فبطريقة أخرى.",
+   "start": 638.53,
+   "end": 643.09
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "streichen — ganz weglassen.",
+   "ar": "يحذف — يستغني كلياً.",
+   "start": 643.44,
+   "end": 646.08
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "die Stelle — hier: die bezahlte Position, nicht der Ort.",
+   "ar": "الوظيفة — هنا: المنصب المدفوع، لا المكان.",
+   "start": 646.43,
+   "end": 652.11
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "die Reserve — Geld, das man für Notfälle behält.",
+   "ar": "الاحتياطي — مال يُحفظ للطوارئ.",
+   "start": 652.46,
+   "end": 656.98
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "finanzierbar — so, dass man es bezahlen kann.",
+   "ar": "قابل للتمويل — بحيث يمكن دفع تكلفته.",
+   "start": 657.33,
+   "end": 661.69
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 662.69,
+   "end": 666.05
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt drei Bedingungsketten mit wenn, dann.",
+   "ar": "المهمة الأولى: اكتبوا ثلاث سلاسل شروط بـ «wenn» و«dann».",
+   "start": 666.4,
+   "end": 673.28
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt zu jeder Kette eine Ausnahme mit es sei denn.",
+   "ar": "المهمة الثانية: اكتبوا مع كل سلسلة استثناءً بـ «es sei denn».",
+   "start": 673.63,
+   "end": 679.83
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: beschreibt vier Möglichkeiten, wie ihr in einem Monat sparen würdet, und was jede kostet.",
+   "ar": "المهمة الثالثة: صفوا أربعة احتمالات للتوفير في شهر، وتكلفة كل منها.",
+   "start": 680.18,
+   "end": 688.58
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 688.93,
+   "end": 694.57
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: schreibt zwei Sätze im Konjunktiv II der Vergangenheit darüber, was ihr früher hättet wissen wollen.",
+   "ar": "المهمة الخامسة: اكتبوا جملتين بصيغة الشرط الثاني الماضي عما كنتم تريدون معرفته أبكر.",
+   "start": 694.92,
+   "end": 703.8
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 704.15,
+   "end": 708.59
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 708.94,
+   "end": 714.14
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Das war «Die Kürzung», die neunte Folge auf Niveau C2.",
+   "ar": "كانت هذه «التخفيض»، الحلقة التاسعة في المستوى المتقدم الثاني.",
+   "start": 715.14,
+   "end": 720.18
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge ruft eine Journalistin an, und sie zitiert einen Satz, den Anna nie gesagt hat.",
+   "ar": "في الحلقة القادمة تتصل صحفية، وتقتبس جملة لم تقلها آنا قط.",
+   "start": 720.53,
+   "end": 727.65
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Anna muss zum ersten Mal über etwas sprechen, das sie nicht kontrollieren kann.",
+   "ar": "وعلى آنا أن تتحدث لأول مرة عن شيء لا تستطيع التحكم فيه.",
+   "start": 728.0,
+   "end": 733.76
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 734.11,
+   "end": 740.15
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 740.5,
+   "end": 745.66
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 746.01,
+   "end": 750.89
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 751.24,
+   "end": 755.96
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 756.31,
+   "end": 760.07
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 760.42,
+   "end": 765.82
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 766.17,
+   "end": 769.77
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 770.12,
+   "end": 773.32
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 171,
+  "ver": "ad080ede",
+  "prefix": "de-c2-ep09"
+ }
+}

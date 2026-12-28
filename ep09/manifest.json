@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep09",
+ "order": 9,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Die Kürzung",
+ "titleAr": "التخفيض",
+ "durationSeconds": 773.32,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20237917,
+   "sha256": "eb26d329c2219d2bf3e340cfc058b3bfd9b16450166738a23b40b7beebdb7b83"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14117147,
+   "sha256": "69558872dce181213f1f760ef2a2c3b3a76ba400ebaa168d26164bb14ef4cdc9"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11425476,
+   "sha256": "65fdbcc9176569768367453ec0270ad2e133356df5ba086093f9c8c701623cb0"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 171,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 171,
+  "ver": "ad080ede",
+  "prefix": "de-c2-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 17432,
+ "arVttSha256": "ee67981f437f4d34adf0c55b07709824d7cc6cc4b83a179b3e15ee9f9b0a33a9",
+ "arabicLatinLines": []
+}
