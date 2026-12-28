@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep05",
+ "order": 5,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Die erste Sitzung",
+ "titleAr": "الجلسة الأولى",
+ "durationSeconds": 777.07,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19958409,
+   "sha256": "b5847b41fa80593ccc0422814af75c91f5e21523f29c980bd90417bd81b8c563"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14065968,
+   "sha256": "24976880524c5c0fb40a2383ae8ffef2324c86afc5f3f0d57309b77b2b363d04"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11495638,
+   "sha256": "df5414ecea93dd542498e92eca205d62442e5b242e9f2f08ec7f768343fbd1aa"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 160,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 160,
+  "ver": "9ecd21c5",
+  "prefix": "de-c2-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 17442,
+ "arVttSha256": "7273fb1de471bb4655e6a5852261c7061a6110472a9ee4382ab36811f6b355ec",
+ "arabicLatinLines": []
+}
