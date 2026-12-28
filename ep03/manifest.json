@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep03",
+ "order": 3,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Der Betriebsrat",
+ "titleAr": "مجلس العمال",
+ "durationSeconds": 780.51,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20366734,
+   "sha256": "e8cbaec633fc5c356149bcb051bfd670892d59c4e01137f11472e7b145bb5d5b"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14234616,
+   "sha256": "a2d02705a9940af324d0654fb1aeffdd25b825b9f4a936efe5baf881c6cebd19"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11586355,
+   "sha256": "82790e48d75aba27d6ed15f7ec82ce8e317831a009579d210db5e41a7813be66"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 156,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 156,
+  "ver": "2ff8c0f8",
+  "prefix": "de-c2-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 17194,
+ "arVttSha256": "de24bc63cce32472e2d3db62a040d832a7ae0c723740af2dae9e3a2e62887c44",
+ "arabicLatinLines": []
+}

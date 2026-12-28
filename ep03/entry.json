@@ -1,0 +1,1282 @@
+{
+ "id": "de-c2-ep03",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 3,
+ "titleEn": "Der Betriebsrat",
+ "titleAr": "مجلس العمال",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 780.51,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.88
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge drei.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة الثالثة.",
+   "start": 8.23,
+   "end": 11.59
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Der Betriebsrat hat geschrieben. Sechs Fragen, eine Frist, und ein Ton, der nichts offen lässt.",
+   "ar": "كتب مجلس العمال. ستة أسئلة، وموعد نهائي، ونبرة لا تترك شيئاً مفتوحاً.",
+   "start": 11.94,
+   "end": 19.26
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der Betriebsrat».",
+   "ar": "القصة عنوانها «مجلس العمال».",
+   "start": 19.61,
+   "end": 22.77
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um sechs Fragen, um eine Anhörung und um einen Modus, den man nicht hört, aber liest.",
+   "ar": "الأمر يتعلق بستة أسئلة، وجلسة استماع، وصيغة لا تُسمع لكن تُقرأ.",
+   "start": 23.12,
+   "end": 30.48
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir die indirekte Rede mit Konjunktiv I: was jemand gesagt hat, ohne dass man ihm das Wort in den Mund legt.",
+   "ar": "في هذا المستوى نتمرن على الكلام غير المباشر بصيغة الشرط الأول: ما قاله أحد دون أن نضع الكلمات في فمه.",
+   "start": 30.83,
+   "end": 40.07
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 40.42,
+   "end": 45.82
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 46.17,
+   "end": 52.09
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 52.44,
+   "end": 58.2
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 59.2,
+   "end": 61.68
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Der Betriebsrat hat eine Stellungnahme geschickt. Sechs Fragen, Frist Freitag.",
+   "ar": "أرسل مجلس العمال رأياً مكتوباً. ستة أسئلة، والموعد الجمعة.",
+   "start": 62.03,
+   "end": 68.43
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Lies mir die erste vor.",
+   "ar": "اقرأ لي الأول.",
+   "start": 68.78,
+   "end": 70.82
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Der Betriebsrat gibt zu bedenken, die Umstellung sei nicht ausreichend vorbereitet.",
+   "ar": "يُنبّه مجلس العمال إلى أن التحول غير مُعدّ إعداداً كافياً.",
+   "start": 71.17,
+   "end": 77.01
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Das ist Konjunktiv I.",
+   "ar": "هذه صيغة الشرط الأول.",
+   "start": 77.36,
+   "end": 79.76
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Das ist der Ton, in dem über uns geschrieben wird, wenn wir nicht dabei sind.",
+   "ar": "هذه هي النبرة التي يُكتب بها عنا حين لا نكون حاضرين.",
+   "start": 80.11,
+   "end": 85.31
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Also darf ich nicht antworten: Nein, das ist falsch.",
+   "ar": "إذاً لا يجوز أن أرد: لا، هذا خطأ.",
+   "start": 85.66,
+   "end": 89.9
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Du darfst. Aber dann steht in der nächsten Stellungnahme, die Leitung habe die Bedenken nicht ernst genommen.",
+   "ar": "يمكنك. لكن في الرأي التالي سيُكتب أن الإدارة لم تأخذ الانتقادات بجدية.",
+   "start": 90.25,
+   "end": 97.45
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Und wenn ich schreibe: Der Hinweis wird geprüft?",
+   "ar": "وإن كتبت: يُجرى النظر في الملاحظة؟",
+   "start": 97.8,
+   "end": 101.36
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Dann steht dort, die Leitung prüfe seit Wochen und habe kein Ergebnis.",
+   "ar": "فسيُكتب أن الإدارة تراجع منذ أسابيع ولا نتيجة.",
+   "start": 101.71,
+   "end": 106.83
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Es gibt also keine Antwort, die nicht gedreht wird.",
+   "ar": "إذاً لا يوجد جواب لا يُقلب.",
+   "start": 107.18,
+   "end": 111.02
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Es gibt keine Antwort, die nicht zitiert wird. Das ist etwas anderes.",
+   "ar": "لا يوجد جواب لا يُقتبس. هذا شيء آخر.",
+   "start": 111.37,
+   "end": 116.53
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Was ist der Unterschied?",
+   "ar": "وما الفرق؟",
+   "start": 116.88,
+   "end": 118.88
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Eine Antwort, die zitiert wird, kann man vorbereiten. Eine, die gedreht wird, nicht.",
+   "ar": "الجواب الذي يُقتبس يمكن التحضير له. وأما الذي يُقلب فلا.",
+   "start": 119.23,
+   "end": 125.51
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Dann lese mir alle sechs vor.",
+   "ar": "اقرأ لي الستة كلها إذن.",
+   "start": 125.86,
+   "end": 128.58
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Zweitens: Der Betriebsrat befürchtet, es werde zu viele befristete Verträge geben.",
+   "ar": "ثانياً: يخشى مجلس العمال أن تكون العقود محددة المدة كثيرة جداً.",
+   "start": 128.93,
+   "end": 135.21
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Wie viele sind es?",
+   "ar": "وكم عددها؟",
+   "start": 135.56,
+   "end": 137.16
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Von achtzehn Stellen sind sechs befristet.",
+   "ar": "من ثماني عشرة وظيفة، ست محددة المدة.",
+   "start": 137.51,
+   "end": 141.23
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Drittens?",
+   "ar": "ثالثاً؟",
+   "start": 141.58,
+   "end": 142.94
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Der Betriebsrat erklärt, man könne drei Stellen intern besetzen.",
+   "ar": "يوضح مجلس العمال أنه يمكن شغل ثلاث وظائف داخلياً.",
+   "start": 143.29,
+   "end": 148.29
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Kann man das?",
+   "ar": "وهل يمكن ذلك؟",
+   "start": 148.64,
+   "end": 149.96
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Zwei ja, eine nein.",
+   "ar": "اثنتان نعم، وواحدة لا.",
+   "start": 150.31,
+   "end": 153.07
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Viertens?",
+   "ar": "رابعاً؟",
+   "start": 153.42,
+   "end": 154.82
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Der Betriebsrat fragt, wer die Verantwortung trage, wenn eine Stadt ausfalle.",
+   "ar": "يسأل مجلس العمال من يتحمل المسؤولية إن توقفت مدينة عن العمل.",
+   "start": 155.17,
+   "end": 161.25
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Das ist die einzige Frage, die ich beantworten kann.",
+   "ar": "هذا السؤال الوحيد الذي أستطيع الإجابة عنه.",
+   "start": 161.6,
+   "end": 165.16
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Und die einzige, deren Antwort niemand hören will.",
+   "ar": "وهو السؤال الوحيد الذي لا يريد أحد سماع جوابه.",
+   "start": 165.51,
+   "end": 169.67
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Ich trage sie. Steht das so drin?",
+   "ar": "أنا أتحملها. هل هذا مكتوب هكذا؟",
+   "start": 170.02,
+   "end": 172.74
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Nein. Es steht: Die Verantwortung sei nicht geklärt.",
+   "ar": "لا. مكتوب: المسؤولية غير واضحة.",
+   "start": 173.09,
+   "end": 178.01
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Dann schreibe ich es hin.",
+   "ar": "فسأكتبها.",
+   "start": 178.36,
+   "end": 180.4
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Überleg dir das. Ein Satz wie dieser wird zwölf Jahre lang zitiert.",
+   "ar": "فكري في الأمر. جملة كهذه تُقتبس اثني عشر عاماً.",
+   "start": 180.75,
+   "end": 185.79
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Dann wird sie wenigstens richtig zitiert.",
+   "ar": "فستُقتبس صحيحة على الأقل.",
+   "start": 186.14,
+   "end": 188.86
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Der Betriebsrat schreibt im Konjunktiv I: Die Umstellung sei nicht vorbereitet.",
+   "ar": "يكتب مجلس العمال بصيغة الشرط الأول: التحول غير مُعدّ.",
+   "start": 189.86,
+   "end": 195.98
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Er befürchtet, es werde zu viele befristete Verträge geben.",
+   "ar": "ويخشى أن تكون العقود محددة المدة كثيرة جداً.",
+   "start": 196.33,
+   "end": 201.01
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Er erklärt, man könne drei Stellen intern besetzen.",
+   "ar": "ويوضح أنه يمكن شغل ثلاث وظائف داخلياً.",
+   "start": 201.36,
+   "end": 205.72
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Er fragt, wer die Verantwortung trage, wenn eine Stadt ausfalle.",
+   "ar": "ويسأل من يتحمل المسؤولية إن توقفت مدينة عن العمل.",
+   "start": 206.07,
+   "end": 210.63
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Der Bericht sagt nicht: Die Verantwortung ist unklar. Er sagt: Sie sei nicht geklärt.",
+   "ar": "لا يقول التقرير: المسؤولية غير واضحة. بل يقول: إنها غير موضحة.",
+   "start": 210.98,
+   "end": 217.26
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 218.26,
+   "end": 220.38
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Wie war es?",
+   "ar": "كيف كان؟",
+   "start": 220.73,
+   "end": 222.01
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Zwei Stunden. Sie waren höflich und sehr genau.",
+   "ar": "ساعتان. كانوا مهذبين ودقيقين جداً.",
+   "start": 222.36,
+   "end": 227.0
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Sag mir, was sie gesagt haben. Nicht was du verstanden hast.",
+   "ar": "قولي لي ما قالوه. لا ما فهمتِه.",
+   "start": 227.35,
+   "end": 231.43
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Der Vorsitzende sagte, die Belegschaft habe Angst vor der Veränderung.",
+   "ar": "قال الرئيس إن العاملين يخافون من التغيير.",
+   "start": 231.78,
+   "end": 237.38
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Gut. Und weiter?",
+   "ar": "جيد. وماذا بعد؟",
+   "start": 237.73,
+   "end": 239.77
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Er sagte, man werde die Anhörung nicht blockieren, aber man werde genau hinsehen.",
+   "ar": "وقال إنهم لن يعرقلوا جلسة الاستماع، لكنهم سيراقبون بدقة.",
+   "start": 240.12,
+   "end": 246.52
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Stopp. Da ist ein Fehler.",
+   "ar": "توقفي. هناك خطأ.",
+   "start": 246.87,
+   "end": 248.87
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Wo?",
+   "ar": "أين؟",
+   "start": 249.22,
+   "end": 250.26
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Man werde. Richtig wäre: man würde.",
+   "ar": "«man werde». الصحيح: «man würde».",
+   "start": 250.61,
+   "end": 254.77
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 255.12,
+   "end": 256.2
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Weil werden im Konjunktiv I im Plural wie im Indikativ aussieht. Also nimmt man den Konjunktiv II.",
+   "ar": "لأن «werden» بصيغة الشرط الأول في الجمع تبدو مثل الصيغة العادية. فنأخذ صيغة الشرط الثاني.",
+   "start": 256.55,
+   "end": 264.91
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Und im Singular?",
+   "ar": "وفي المفرد؟",
+   "start": 265.26,
+   "end": 266.9
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Ich werde, du werdest, er werde. Da ist es eindeutig.",
+   "ar": "«ich werde»، «du werdest»، «er werde». هناك تكون واضحة.",
+   "start": 267.25,
+   "end": 273.13
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Also: Die Belegschaft habe Angst. Man würde nicht blockieren.",
+   "ar": "إذاً: العاملون يخافون. ولن يعرقلوا.",
+   "start": 273.48,
+   "end": 278.32
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Weiter. Was hat die Personalrätin gesagt?",
+   "ar": "واصلي. وماذا قالت ممثلة الموظفين؟",
+   "start": 278.67,
+   "end": 282.63
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Sie sagte, sie hätten im letzten Jahr drei Stellen verloren und keine dazubekommen.",
+   "ar": "قالت إنهم فقدوا ثلاث وظائف في العام الماضي ولم يحصلوا على غيرها.",
+   "start": 282.98,
+   "end": 288.98
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Sie sagte, sie hätten. Das ist Konjunktiv II, und hier ist es richtig.",
+   "ar": "«sie hätten» — هذه صيغة الشرط الثاني، وهي صحيحة هنا.",
+   "start": 289.33,
+   "end": 295.69
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 296.04,
+   "end": 297.32
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Weil haben im Konjunktiv I im Plural auch wie der Indikativ aussieht. Hätten ist eindeutig.",
+   "ar": "لأن «haben» في الشرط الأول والجمع تبدو أيضاً مثل الصيغة العادية. و«hätten» واضحة.",
+   "start": 297.67,
+   "end": 304.91
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Also gilt: Singular im Konjunktiv I, Plural im Konjunktiv II, wenn die Form gleich ist.",
+   "ar": "إذاً القاعدة: المفرد بصيغة الشرط الأول، والجمع بصيغة الشرط الثاني إن تشابهت الصيغة.",
+   "start": 305.26,
+   "end": 312.98
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Und wenn beide gleich sind, nimm den Konjunktiv II. Sonst klingt es wie ein Zitat, das keines ist.",
+   "ar": "وإن تشابهت الاثنتان فخذ صيغة الشرط الثاني. وإلا بدت كاقتباس وليست اقتباساً.",
+   "start": 313.33,
+   "end": 320.49
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Das ist viel Arbeit für einen Buchstaben.",
+   "ar": "هذا عمل كثير من أجل حرف واحد.",
+   "start": 320.84,
+   "end": 323.92
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Es ist der Unterschied zwischen: Er sagt, er sei krank. Und: Er sagt, er ist krank.",
+   "ar": "إنه الفرق بين: يقول إنه مريض. وبين: يقول إنه مريض.",
+   "start": 324.27,
+   "end": 331.31
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Das klingt im Arabischen gleich.",
+   "ar": "هذا يبدو متطابقاً في العربية.",
+   "start": 331.66,
+   "end": 334.22
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Auf Deutsch auch, wenn man nicht zuhört. Im Schriftlichen ist es der ganze Unterschied.",
+   "ar": "وبالألمانية أيضاً إن لم يستمع أحد. وفي الكتابة هو الفرق كله.",
+   "start": 334.57,
+   "end": 341.01
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Indirekte Rede im Konjunktiv I: Der Vorsitzende sagte, die Belegschaft habe Angst.",
+   "ar": "الكلام غير المباشر بصيغة الشرط الأول: قال الرئيس إن العاملين يخافون.",
+   "start": 342.01,
+   "end": 349.53
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Wenn die Form wie im Indikativ aussieht, nimmt man den Konjunktiv II: Man würde nicht blockieren.",
+   "ar": "إن تشابهت الصيغة مع الصيغة العادية نأخذ الشرط الثاني: لن يعرقلوا.",
+   "start": 349.88,
+   "end": 358.0
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Sie sagte, sie hätten drei Stellen verloren.",
+   "ar": "قالت إنهم فقدوا ثلاث وظائف.",
+   "start": 358.35,
+   "end": 361.67
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Er sagt, er sei krank, heißt: Er hat es gesagt, und ich gebe es weiter.",
+   "ar": "«Er sagt, er sei krank» تعني: هو قالها، وأنا أنقلها.",
+   "start": 362.02,
+   "end": 367.14
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Er sagt, er ist krank, heißt: Ich glaube ihm.",
+   "ar": "«Er sagt, er ist krank» تعني: أنا أصدقه.",
+   "start": 367.49,
+   "end": 371.37
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 372.37,
+   "end": 374.37
+  },
+  {
+   "n": 78,
+   "speaker": "Jonas",
+   "en": "Und jetzt schreibst du die Antwort. Sechs Punkte, eine Seite.",
+   "ar": "والآن تكتبين الجواب. ست نقاط، صفحة واحدة.",
+   "start": 374.72,
+   "end": 379.56
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Punkt eins: Die Umstellung ist vorbereitet, und zwar seit sechs Wochen.",
+   "ar": "النقطة الأولى: التحول مُعدّ، وذلك منذ ستة أسابيع.",
+   "start": 379.91,
+   "end": 384.83
+  },
+  {
+   "n": 80,
+   "speaker": "Jonas",
+   "en": "Zu direkt. Schreib: Die Vorbereitung ist eingeleitet und wird dokumentiert.",
+   "ar": "مباشر جداً. اكتبي: التحضير بدأ ويُوثَّق.",
+   "start": 385.18,
+   "end": 391.1
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Das ist derselbe Inhalt, nur leiser.",
+   "ar": "هذا المحتوى نفسه، لكنه أهدأ.",
+   "start": 391.45,
+   "end": 394.89
+  },
+  {
+   "n": 82,
+   "speaker": "Jonas",
+   "en": "Es ist derselbe Inhalt, nur zitierbar.",
+   "ar": "المحتوى نفسه، لكنه قابل للاقتباس.",
+   "start": 395.24,
+   "end": 398.8
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Punkt zwei: Von achtzehn Stellen sind sechs befristet. Drei werden entfristet.",
+   "ar": "النقطة الثانية: من ثماني عشرة وظيفة، ست محددة المدة. وثلاث ستُثبَّت.",
+   "start": 399.15,
+   "end": 406.07
+  },
+  {
+   "n": 84,
+   "speaker": "Jonas",
+   "en": "Kannst du das zusagen?",
+   "ar": "وهل تستطيعين الوعد بذلك؟",
+   "start": 406.42,
+   "end": 408.38
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Ich kann es zusagen, wenn das Ministerium die Mittel freigibt.",
+   "ar": "أستطيع الوعد إن أفرجت الوزارة عن الأموال.",
+   "start": 408.73,
+   "end": 413.65
+  },
+  {
+   "n": 86,
+   "speaker": "Jonas",
+   "en": "Dann schreib es mit der Bedingung. Eine Zusage ohne Bedingung ist ein Versprechen.",
+   "ar": "اكتبيها مع الشرط. الوعد دون شرط وعدٌ مطلق.",
+   "start": 414.0,
+   "end": 419.28
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Punkt drei: Zwei der drei Stellen werden intern besetzt.",
+   "ar": "النقطة الثالثة: وظيفتان من الثلاث ستُشغلان داخلياً.",
+   "start": 419.63,
+   "end": 424.99
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Und die dritte?",
+   "ar": "والثالثة؟",
+   "start": 425.34,
+   "end": 426.82
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Die dritte nicht. Dafür schreibe ich den Grund hin.",
+   "ar": "الثالثة لا. وسأكتب السبب.",
+   "start": 427.17,
+   "end": 430.81
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Gut. Ein Grund ist keine Absage.",
+   "ar": "جيد. السبب ليس رفضاً.",
+   "start": 431.16,
+   "end": 434.08
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Punkt vier: Die Verantwortung liegt bei mir, namentlich.",
+   "ar": "النقطة الرابعة: المسؤولية عليّ، بالاسم.",
+   "start": 434.43,
+   "end": 439.27
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Das ist der Satz, den sie zitieren werden.",
+   "ar": "هذه هي الجملة التي سيقتبسونها.",
+   "start": 439.62,
+   "end": 442.78
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Ich weiß. Deshalb steht sie in Punkt vier und nicht in Punkt sechs.",
+   "ar": "أعرف. ولهذا هي في النقطة الرابعة لا السادسة.",
+   "start": 443.13,
+   "end": 448.01
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Warum nicht sechs?",
+   "ar": "ولماذا لا في السادسة؟",
+   "start": 448.36,
+   "end": 450.0
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Weil man bis Punkt sechs nicht mehr liest.",
+   "ar": "لأن أحداً لا يقرأ إلى النقطة السادسة.",
+   "start": 450.35,
+   "end": 453.67
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Punkt fünf?",
+   "ar": "النقطة الخامسة؟",
+   "start": 454.02,
+   "end": 455.38
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Wir berichten dem Betriebsrat alle zwei Monate, nicht einmal im Jahr.",
+   "ar": "نبلّغ مجلس العمال كل شهرين، لا مرة في العام.",
+   "start": 455.73,
+   "end": 461.01
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Das kostet Zeit.",
+   "ar": "هذا يكلّف وقتاً.",
+   "start": 461.36,
+   "end": 463.4
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Es kostet zwei Stunden alle zwei Monate. Es spart eine Anhörung pro Jahr.",
+   "ar": "يكلّف ساعتين كل شهرين. ويوفر جلسة استماع في العام.",
+   "start": 463.75,
+   "end": 470.11
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Und Punkt sechs?",
+   "ar": "والنقطة السادسة؟",
+   "start": 470.46,
+   "end": 472.22
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Punkt sechs: Ich bitte um eine Rückmeldung bis Ende des Monats.",
+   "ar": "النقطة السادسة: أرجو الرد حتى نهاية الشهر.",
+   "start": 472.57,
+   "end": 477.85
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Das ist der einzige Punkt, in dem du etwas verlangst.",
+   "ar": "جيد جداً. هذه النقطة الوحيدة التي تطلبين فيها شيئاً.",
+   "start": 478.2,
+   "end": 482.4
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Und der einzige, der höflich klingt.",
+   "ar": "والوحيدة التي تبدو مهذبة.",
+   "start": 482.75,
+   "end": 485.91
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Schickst du sie so raus?",
+   "ar": "هل ترسلينها هكذا؟",
+   "start": 486.26,
+   "end": 488.38
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Ja. Aber ich rufe vorher an und sage, dass sie kommt.",
+   "ar": "نعم. لكنني أتصل قبلها وأقول إنها قادمة.",
+   "start": 488.73,
+   "end": 492.57
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 492.92,
+   "end": 493.84
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Weil eine schriftliche Antwort ohne Anruf wie ein Bescheid wirkt.",
+   "ar": "لأن جواباً كتابياً دون اتصال يبدو كقرار رسمي.",
+   "start": 494.19,
+   "end": 499.55
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Anna antwortet in sechs Punkten auf einer Seite.",
+   "ar": "ترد آنا في ست نقاط على صفحة واحدة.",
+   "start": 500.55,
+   "end": 504.75
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Sie sagt zu: Drei Stellen werden entfristet, wenn das Ministerium die Mittel freigibt.",
+   "ar": "توعد بأن ثلاث وظائف ستُثبَّت إن أفرجت الوزارة عن الأموال.",
+   "start": 505.1,
+   "end": 511.58
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Sie sagt ab: Eine Stelle wird nicht intern besetzt, und der Grund steht dabei.",
+   "ar": "وترفض: وظيفة واحدة لن تُشغل داخلياً، والسبب مذكور.",
+   "start": 511.93,
+   "end": 517.45
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Sie schreibt: Die Verantwortung liegt bei mir, namentlich.",
+   "ar": "وتكتب: المسؤولية عليّ، بالاسم.",
+   "start": 517.8,
+   "end": 522.4
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Sie schreibt: Wir berichten alle zwei Monate. Und sie bittet um Rückmeldung bis Monatsende.",
+   "ar": "وتكتب: نبلّغ كل شهرين. وتطلب رداً حتى نهاية الشهر.",
+   "start": 522.75,
+   "end": 529.63
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 530.63,
+   "end": 535.19
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Frage eins. Wie viele Fragen hat der Betriebsrat gestellt?",
+   "ar": "السؤال الأول. كم سؤالاً طرح مجلس العمال؟",
+   "start": 535.54,
+   "end": 540.62
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Sechs, mit Frist bis Freitag.",
+   "ar": "ستة، والموعد حتى الجمعة.",
+   "start": 540.97,
+   "end": 543.89
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Frage zwei. Warum sagt Anna nicht einfach: Das ist falsch?",
+   "ar": "السؤال الثاني. لماذا لا تقول آنا ببساطة: هذا خطأ؟",
+   "start": 544.24,
+   "end": 549.84
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Weil dann in der nächsten Stellungnahme steht, die Leitung habe die Bedenken nicht ernst genommen.",
+   "ar": "لأنه سيُكتب في الرأي التالي أن الإدارة لم تأخذ الانتقادات بجدية.",
+   "start": 550.19,
+   "end": 556.75
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Frage drei. Wann nimmt man den Konjunktiv II statt des Konjunktiv I?",
+   "ar": "السؤال الثالث. متى نأخذ صيغة الشرط الثاني بدل الأول؟",
+   "start": 557.1,
+   "end": 563.82
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Wenn die Form wie im Indikativ aussieht, besonders im Plural.",
+   "ar": "حين تبدو الصيغة مثل الصيغة العادية، خاصة في الجمع.",
+   "start": 564.17,
+   "end": 568.85
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Frage vier. Wie viele der achtzehn Stellen sind befristet?",
+   "ar": "السؤال الرابع. كم وظيفة محددة المدة من ثماني عشرة؟",
+   "start": 569.2,
+   "end": 575.04
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Sechs. Drei davon werden entfristet, wenn die Mittel freigegeben werden.",
+   "ar": "ست. وثلاث منها ستُثبَّت إن أُفرج عن الأموال.",
+   "start": 575.39,
+   "end": 580.31
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Frage fünf. Warum steht der Satz über die Verantwortung in Punkt vier?",
+   "ar": "السؤال الخامس. لماذا جملة المسؤولية في النقطة الرابعة؟",
+   "start": 580.66,
+   "end": 586.94
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Weil man bis Punkt sechs nicht mehr liest.",
+   "ar": "لأن أحداً لا يقرأ إلى النقطة السادسة.",
+   "start": 587.29,
+   "end": 590.37
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 591.37,
+   "end": 595.29
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "der Betriebsrat — die gewählte Vertretung der Belegschaft in einem Betrieb.",
+   "ar": "مجلس العمال — التمثيل المنتخب للعاملين في مؤسسة.",
+   "start": 595.64,
+   "end": 600.96
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "die Belegschaft — alle, die in einem Betrieb arbeiten.",
+   "ar": "العاملون — كل من يعمل في مؤسسة.",
+   "start": 601.31,
+   "end": 606.19
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "die Anhörung — das Recht der Vertretung, vor einer Entscheidung gehört zu werden.",
+   "ar": "جلسة الاستماع — حق التمثيل في أن يُسمع قبل القرار.",
+   "start": 606.54,
+   "end": 613.18
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "die Stellungnahme — die schriftliche Meinung zu einem Vorhaben.",
+   "ar": "الرأي المكتوب — الرأي الخطي في مشروع ما.",
+   "start": 613.53,
+   "end": 618.81
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "zu bedenken geben — auf etwas hinweisen, das man prüfen soll.",
+   "ar": "يُنبّه إلى — يشير إلى أمر يجب النظر فيه.",
+   "start": 619.16,
+   "end": 624.28
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "befristet — auf eine bestimmte Zeit begrenzt.",
+   "ar": "محدد المدة — محصور بزمن معين.",
+   "start": 624.63,
+   "end": 628.99
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "entfristen — aus einem befristeten Vertrag einen unbefristeten machen.",
+   "ar": "تثبيت — تحويل عقد محدد المدة إلى غير محدد.",
+   "start": 629.34,
+   "end": 635.54
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "die Rückmeldung — die Antwort, die zurückkommt.",
+   "ar": "الرد — الجواب الذي يعود إليك.",
+   "start": 635.89,
+   "end": 640.17
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "der Vorsitzende — wer eine Vertretung nach außen führt.",
+   "ar": "الرئيس — من يقود التمثيل نحو الخارج.",
+   "start": 640.52,
+   "end": 645.32
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "namentlich — mit dem Namen genannt.",
+   "ar": "بالاسم — مذكور باسمه.",
+   "start": 645.67,
+   "end": 649.03
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "zitierbar — so formuliert, dass man es wörtlich wiederholen kann.",
+   "ar": "قابل للاقتباس — مصاغ بحيث يمكن تكراره حرفياً.",
+   "start": 649.38,
+   "end": 654.7
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "die Bedenken — die Sorgen, die man vor einer Entscheidung äußert.",
+   "ar": "التحفظات — المخاوف التي تُعبَّر عنها قبل قرار.",
+   "start": 655.05,
+   "end": 660.81
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "blockieren — verhindern, dass etwas weitergeht.",
+   "ar": "يعرقل — يمنع استمرار شيء.",
+   "start": 661.16,
+   "end": 665.36
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 666.36,
+   "end": 669.92
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: gebt drei Sätze einer anderen Person im Konjunktiv I wieder.",
+   "ar": "المهمة الأولى: انقلوا ثلاث جمل لشخص آخر بصيغة الشرط الأول.",
+   "start": 670.27,
+   "end": 676.83
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: prüft bei jedem Satz, ob die Form eindeutig ist, und nehmt sonst den Konjunktiv II.",
+   "ar": "المهمة الثانية: تحققوا في كل جملة إن كانت الصيغة واضحة، وإلا فخذوا الشرط الثاني.",
+   "start": 677.18,
+   "end": 684.94
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt eine Antwort in sechs Punkten auf einer Seite, mit einer Bedingung und einem Grund.",
+   "ar": "المهمة الثالثة: اكتبوا جواباً في ست نقاط على صفحة، مع شرط وسبب.",
+   "start": 685.29,
+   "end": 694.89
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 695.24,
+   "end": 701.16
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: schreibt den Unterschied zwischen Er sagt, er sei krank, und Er sagt, er ist krank, in zwei Sätzen.",
+   "ar": "المهمة الخامسة: اكتبوا الفرق بين «يقول إنه مريض» نقلًا و«يقول إنه مريض» تصديقاً في جملتين.",
+   "start": 701.51,
+   "end": 711.59
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 711.94,
+   "end": 716.86
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 717.21,
+   "end": 722.45
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Das war «Der Betriebsrat», die dritte Folge auf Niveau C2.",
+   "ar": "كانت هذه «مجلس العمال»، الحلقة الثالثة في المستوى المتقدم الثاني.",
+   "start": 723.45,
+   "end": 728.29
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge kommt die Ausschreibung, und mit ihr Regeln, die niemand ändern kann.",
+   "ar": "في الحلقة القادمة تأتي المناقصة، ومعها قواعد لا يستطيع أحد تغييرها.",
+   "start": 728.64,
+   "end": 734.4
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Anna muss zum ersten Mal etwas tun, das sie nicht überzeugt.",
+   "ar": "وعلى آنا أن تفعل لأول مرة شيئاً لا تقتنع به.",
+   "start": 734.75,
+   "end": 739.47
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 739.82,
+   "end": 745.18
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 745.53,
+   "end": 751.49
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 751.84,
+   "end": 756.72
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 757.07,
+   "end": 762.19
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 762.54,
+   "end": 766.54
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 766.89,
+   "end": 772.33
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 772.68,
+   "end": 776.2
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 776.55,
+   "end": 780.51
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 156,
+  "ver": "2ff8c0f8",
+  "prefix": "de-c2-ep03"
+ }
+}
