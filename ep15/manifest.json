@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep15",
+ "order": 15,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Die Eröffnung",
+ "titleAr": "الافتتاح",
+ "durationSeconds": 750.15,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19108815,
+   "sha256": "1d8379c4ad2bfc64129f7f945e57b0285f94509a3361fc2b154ae7c941ed05df"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13446731,
+   "sha256": "870cf6e3fc1795f0c5fddd7395e007b36ec6c7c8f7b2e663bd4fcc790ab649d4"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11001249,
+   "sha256": "2ea6015502beee850a0643ee67bf5e0e55ea2371be4cca66c050f0b76b1f272f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 156,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 156,
+  "ver": "79518b19",
+  "prefix": "de-c2-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 16639,
+ "arVttSha256": "fb4890072451ae86ef677e54ae440e5756dd91f1c39965b59a386df7ce108556",
+ "arabicLatinLines": []
+}

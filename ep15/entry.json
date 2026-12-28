@@ -1,0 +1,1282 @@
+{
+ "id": "de-c2-ep15",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 15,
+ "titleEn": "Die Eröffnung",
+ "titleAr": "الافتتاح",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 750.15,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.32
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge fünfzehn.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة الخامسة عشرة.",
+   "start": 7.67,
+   "end": 11.11
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "In Hamburg wird eröffnet, und Anna hält die Rede. Elf Minuten, ein Saal, neunzig Leute.",
+   "ar": "يُفتتح في هامبورغ، وتلقي آنا الخطاب. إحدى عشرة دقيقة، وقاعة، وتسعون شخصاً.",
+   "start": 11.46,
+   "end": 19.18
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Eröffnung».",
+   "ar": "القصة عنوانها «الافتتاح».",
+   "start": 19.53,
+   "end": 22.17
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um eine Anapher, um ein Trikolon und um den einen Satz, den die Leute behalten.",
+   "ar": "الأمر يتعلق بالتكرار في بداية الجمل، وبثلاثية متوازية، وبالجملة الواحدة التي يحفظها الناس.",
+   "start": 22.52,
+   "end": 29.0
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir Rhetorik: Wiederholung am Satzanfang, drei Glieder in einer Reihe, und der Rhythmus, der eine Rede trägt.",
+   "ar": "في هذا المستوى نتمرن على البلاغة: التكرار في بداية الجملة، وثلاثة عناصر في صف واحد، والإيقاع الذي يحمل الخطاب.",
+   "start": 29.35,
+   "end": 39.23
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 39.58,
+   "end": 44.9
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 45.25,
+   "end": 51.57
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 51.92,
+   "end": 57.6
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 58.6,
+   "end": 61.0
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Elf Minuten. Neunzig Leute. Und du hast vierzehn Zahlen in der Rede.",
+   "ar": "إحدى عشرة دقيقة. وتسعون شخصاً. ولديك أربعة عشر رقماً في الخطاب.",
+   "start": 61.35,
+   "end": 67.19
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Die Zahlen sind das Programm.",
+   "ar": "الأرقام هي البرنامج.",
+   "start": 67.54,
+   "end": 69.94
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Die Zahlen sind der Beweis. Die Rede ist nicht der Beweis.",
+   "ar": "الأرقام هي الدليل. والخطاب ليس الدليل.",
+   "start": 70.29,
+   "end": 74.77
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Was ist die Rede dann?",
+   "ar": "فما الخطاب إذن؟",
+   "start": 75.12,
+   "end": 77.16
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Die Rede ist der Grund, warum jemand zuhört, wenn du danach die Zahlen zeigst.",
+   "ar": "الخطاب هو السبب الذي يجعل أحداً يستمع حين تعرض الأرقام بعدها.",
+   "start": 77.51,
+   "end": 83.23
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Also eine Zahl.",
+   "ar": "إذاً رقم واحد.",
+   "start": 83.58,
+   "end": 85.5
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Eine. Und zwar die, die weh tut.",
+   "ar": "واحد. وهو الرقم الذي يوجع.",
+   "start": 85.85,
+   "end": 89.65
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Zweihundertvierzehn.",
+   "ar": "مئتان وأربعة عشر.",
+   "start": 90.0,
+   "end": 92.12
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Nein. Die Zahl, die weh tut, ist die, die fehlt.",
+   "ar": "لا. الرقم الذي يوجع هو الناقص.",
+   "start": 92.47,
+   "end": 97.35
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Zweiundsiebzig Plätze sind leer.",
+   "ar": "اثنان وسبعون مقعداً فارغاً.",
+   "start": 97.7,
+   "end": 101.06
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Sag das. Und dann sag, was du dagegen tust.",
+   "ar": "قلها. ثم قل ما تفعله حيالها.",
+   "start": 101.41,
+   "end": 104.77
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Und der Anfang?",
+   "ar": "والبداية؟",
+   "start": 105.12,
+   "end": 106.96
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Der Anfang ist zu höflich. Du bedankst dich sechs Mal in zwei Minuten.",
+   "ar": "البداية مهذبة أكثر من اللازم. تشكرين ست مرات في دقيقتين.",
+   "start": 107.31,
+   "end": 112.63
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Man bedankt sich.",
+   "ar": "المرء يشكر.",
+   "start": 112.98,
+   "end": 115.3
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Man bedankt sich einmal, und man bedankt sich am Anfang. Danach sagt man etwas.",
+   "ar": "يشكر المرء مرة واحدة، وفي البداية. وبعدها يقول شيئاً.",
+   "start": 115.65,
+   "end": 122.05
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Zum Beispiel?",
+   "ar": "مثلاً؟",
+   "start": 122.4,
+   "end": 123.76
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Zum Beispiel: Diese Stadt hat uns nicht gebraucht. Wir haben sie gebraucht.",
+   "ar": "مثلاً: هذه المدينة لم تكن بحاجتنا. نحن كنا بحاجتها.",
+   "start": 124.11,
+   "end": 129.99
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Das ist zu stark.",
+   "ar": "هذا قوي جداً.",
+   "start": 130.34,
+   "end": 132.1
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Es ist stark, und es ist wahr. Und es ist der Satz, mit dem du anfängst.",
+   "ar": "إنه قوي، وصحيح. وهو الجملة التي تبدأين بها.",
+   "start": 132.45,
+   "end": 138.13
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Und die Wiederholung?",
+   "ar": "والتكرار؟",
+   "start": 138.48,
+   "end": 140.12
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Drei Sätze, die gleich anfangen. Drei Mal dasselbe Wort am Anfang.",
+   "ar": "ثلاث جمل تبدأ بالشكل نفسه. الكلمة نفسها في البداية ثلاث مرات.",
+   "start": 140.47,
+   "end": 146.03
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Wir haben gesucht. Wir haben gefragt. Wir haben angefangen.",
+   "ar": "بحثنا. وسألنا. وبدأنا.",
+   "start": 146.38,
+   "end": 151.14
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Noch einmal, und langsamer.",
+   "ar": "مرة أخرى، وببطء أكثر.",
+   "start": 151.49,
+   "end": 154.01
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Wir haben gesucht. Wir haben gefragt. Wir haben angefangen.",
+   "ar": "بحثنا. وسألنا. وبدأنا.",
+   "start": 154.36,
+   "end": 158.92
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Jetzt hörst du es selbst.",
+   "ar": "الآن تسمعينها بنفسك.",
+   "start": 159.27,
+   "end": 161.51
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Es klingt wie ein Weg und nicht wie eine Liste.",
+   "ar": "تبدو كطريق، لا كقائمة.",
+   "start": 161.86,
+   "end": 165.5
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Und das dritte Glied ist das kürzeste. Das ist der Trick.",
+   "ar": "والعنصر الثالث هو الأقصر. هذه هي الحيلة.",
+   "start": 165.85,
+   "end": 169.77
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Warum das kürzeste?",
+   "ar": "ولماذا الأقصر؟",
+   "start": 170.12,
+   "end": 172.24
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Weil der Schluss eines Trikolons fällt. Und was fällt, bleibt.",
+   "ar": "لأن خاتمة الثلاثية تسقط. وما يسقط يبقى.",
+   "start": 172.59,
+   "end": 177.75
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Elf Minuten, neunzig Leute, vierzehn Zahlen. Jonas streicht dreizehn davon.",
+   "ar": "إحدى عشرة دقيقة، وتسعون شخصاً، وأربعة عشر رقماً. ويحذف يوناس ثلاثة عشر منها.",
+   "start": 178.75,
+   "end": 186.31
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Die Zahlen sind der Beweis. Die Rede ist der Grund, warum jemand zuhört.",
+   "ar": "الأرقام هي الدليل. والخطاب هو السبب الذي يجعل أحداً يستمع.",
+   "start": 186.66,
+   "end": 192.38
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Die Zahl, die weh tut, ist die, die fehlt: zweiundsiebzig Plätze sind leer.",
+   "ar": "الرقم الذي يوجع هو الناقص: اثنان وسبعون مقعداً فارغاً.",
+   "start": 192.73,
+   "end": 198.69
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Die Anapher: Wir haben gesucht. Wir haben gefragt. Wir haben angefangen.",
+   "ar": "التكرار في البداية: بحثنا. سألنا. بدأنا.",
+   "start": 199.04,
+   "end": 205.88
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Das dritte Glied ist das kürzeste, weil der Schluss eines Trikolons fällt.",
+   "ar": "العنصر الثالث هو الأقصر، لأن خاتمة الثلاثية تسقط.",
+   "start": 206.23,
+   "end": 211.35
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 212.35,
+   "end": 214.51
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Neun Uhr. Der Saal ist voll, die ersten Reihen sind besetzt, hinten stehen zwei Leute.",
+   "ar": "التاسعة. القاعة ممتلئة، والصفوف الأولى مشغولة، وفي الخلف يقف شخصان.",
+   "start": 214.86,
+   "end": 221.7
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Anna steht auf, legt die Karten weg und fängt an.",
+   "ar": "تقف آنا، وتضع البطاقات جانباً، وتبدأ.",
+   "start": 222.05,
+   "end": 226.33
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Diese Stadt hat uns nicht gebraucht. Wir haben sie gebraucht.",
+   "ar": "هذه المدينة لم تكن بحاجتنا. نحن كنا بحاجتها.",
+   "start": 226.68,
+   "end": 230.76
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Im Saal wird es still. Nicht höflich still, sondern überrascht still.",
+   "ar": "يسود الصمت في القاعة. لا صمتاً مهذباً، بل صمتاً مفاجأً.",
+   "start": 231.11,
+   "end": 237.23
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Vor zwei Jahren waren wir zu dritt, in einem Raum, mit einer Idee und keinem Geld.",
+   "ar": "قبل عامين كنا ثلاثة، في غرفة، بفكرة وبلا مال.",
+   "start": 237.58,
+   "end": 243.78
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Jemand lacht kurz auf. Es ist kein böses Lachen.",
+   "ar": "يضحك أحدهم قصيراً. وليس ضحكاً شريراً.",
+   "start": 244.13,
+   "end": 248.29
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Wir haben gesucht. Wir haben gefragt. Wir haben angefangen.",
+   "ar": "بحثنا. وسألنا. وبدأنا.",
+   "start": 248.64,
+   "end": 254.32
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Sie sagt die drei Sätze langsam, und bei jedem wird es ein bisschen stiller.",
+   "ar": "تقول الجمل الثلاث ببطء، ومع كل واحدة يزداد الصمت قليلاً.",
+   "start": 254.67,
+   "end": 259.99
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Heute sind wir in drei Städten. Vierhundert Leute sind gekommen. Zweihundertvierzehn sind geblieben.",
+   "ar": "اليوم نحن في ثلاث مدن. جاء أربعمئة شخص. وبقي مئتان وأربعة عشر.",
+   "start": 260.34,
+   "end": 267.74
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "In der dritten Reihe schreibt jemand mit. In der letzten hört jemand auf zu schreiben.",
+   "ar": "في الصف الثالث يكتب أحدهم. وفي الأخير يتوقف أحدهم عن الكتابة.",
+   "start": 268.09,
+   "end": 273.69
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Und zweiundsiebzig Plätze sind leer.",
+   "ar": "واثنان وسبعون مقعداً فارغاً.",
+   "start": 274.04,
+   "end": 277.32
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Sie sagt die Zahl und wartet. Vier Sekunden. Niemand hustet.",
+   "ar": "تقول الرقم وتنتظر. أربع ثوانٍ. لا أحد يسعل.",
+   "start": 277.67,
+   "end": 284.35
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Die zweiundsiebzig sind nicht die, die nicht gekommen sind. Es sind die, die wir nicht erreicht haben.",
+   "ar": "الاثنان والسبعون ليسوا الذين لم يحضروا. بل الذين لم نصل إليهم.",
+   "start": 284.7,
+   "end": 291.5
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Der Satz steht im Raum, und Anna lässt ihn stehen.",
+   "ar": "تبقى الجملة في القاعة، وتتركها آنا كما هي.",
+   "start": 291.85,
+   "end": 295.89
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Es ist eng hier. Es ist laut. Es ist voll.",
+   "ar": "المكان ضيق هنا. وصاخب. وممتلئ.",
+   "start": 296.24,
+   "end": 300.32
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Beim dritten Mal klingt es wie eine Feststellung, nicht wie eine Entschuldigung.",
+   "ar": "في المرة الثالثة تبدو كتقرير، لا كاعتذار.",
+   "start": 300.67,
+   "end": 305.59
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Ich würde mir wünschen, dass es in einem Jahr zu eng ist.",
+   "ar": "أتمنى أن يكون ضيقاً أكثر بعد عام.",
+   "start": 305.94,
+   "end": 310.1
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Ein paar Leute lachen, und es ist ein anderes Lachen als vorher.",
+   "ar": "يضحك بعض الناس، وهو ضحك مختلف عن الأول.",
+   "start": 310.45,
+   "end": 315.01
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Ich würde mir wünschen, dass wir dann über einen zweiten Saal streiten müssen.",
+   "ar": "أتمنى أن نضطر حينها إلى الجدال على قاعة ثانية.",
+   "start": 315.36,
+   "end": 319.88
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Sie zählt die Wiederholung nicht mehr. Sie braucht sie nicht mehr zu zählen.",
+   "ar": "لم تعد تعدّ التكرار. لم تعد تحتاج إلى عده.",
+   "start": 320.23,
+   "end": 324.99
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Und ich würde mir wünschen, dass niemand hier mehr fragt, ob sich das lohnt.",
+   "ar": "وأتمنى ألا يسأل أحد هنا بعد الآن هل الأمر يستحق.",
+   "start": 325.34,
+   "end": 330.34
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Sie legt die Karten hin, die sie nicht gebraucht hat.",
+   "ar": "تضع البطاقات التي لم تحتجها.",
+   "start": 330.69,
+   "end": 334.21
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Danke. Und willkommen in Hamburg.",
+   "ar": "شكراً. وأهلاً بكم في هامبورغ.",
+   "start": 334.56,
+   "end": 337.4
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Der Applaus dauert elf Sekunden. Sie zählt nicht mit. Jemand anderes zählt mit.",
+   "ar": "يستمر التصفيق إحدى عشرة ثانية. لا تعدّ هي. شخص آخر يعدّ.",
+   "start": 337.75,
+   "end": 344.15
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Sie legt die Karten weg und beginnt mit dem Satz, den Jonas vorgeschlagen hat.",
+   "ar": "تضع البطاقات وتبدأ بالجملة التي اقترحها يوناس.",
+   "start": 345.15,
+   "end": 350.47
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Diese Stadt hat uns nicht gebraucht. Wir haben sie gebraucht.",
+   "ar": "هذه المدينة لم تكن بحاجتنا. نحن كنا بحاجتها.",
+   "start": 350.82,
+   "end": 355.38
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Die Anapher kommt zweimal, und beide Male wird es stiller im Saal.",
+   "ar": "يتكرر التكرار في البداية مرتين، وفي المرتين يزداد الصمت في القاعة.",
+   "start": 355.73,
+   "end": 360.41
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Zweiundsiebzig Plätze sind leer, und sie sagt, es sind die, die wir nicht erreicht haben.",
+   "ar": "اثنان وسبعون مقعداً فارغاً، وتقول إنهم الذين لم نصل إليهم.",
+   "start": 360.76,
+   "end": 367.16
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Das Trikolon: Es ist eng hier. Es ist laut. Es ist voll.",
+   "ar": "الثلاثية: المكان ضيق هنا. وصاخب. وممتلئ.",
+   "start": 367.51,
+   "end": 374.43
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 375.43,
+   "end": 377.47
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Elf Minuten und zwanzig Sekunden.",
+   "ar": "إحدى عشرة دقيقة وعشرون ثانية.",
+   "start": 377.82,
+   "end": 380.82
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Zu lang?",
+   "ar": "طويل جداً؟",
+   "start": 381.17,
+   "end": 382.21
+  },
+  {
+   "n": 78,
+   "speaker": "Jonas",
+   "en": "Genau richtig. Und du hast die Karten nicht gebraucht.",
+   "ar": "بالضبط مناسب. ولم تحتاجي البطاقات.",
+   "start": 382.56,
+   "end": 386.68
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Ich habe sie in der Hand gehalten, damit sie nicht zittern.",
+   "ar": "أمسكتها بيدي حتى لا ترتجف.",
+   "start": 387.03,
+   "end": 390.79
+  },
+  {
+   "n": 80,
+   "speaker": "Jonas",
+   "en": "Hat sie jemand gesehen?",
+   "ar": "وهل رآها أحد؟",
+   "start": 391.14,
+   "end": 393.1
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Nein.",
+   "ar": "لا.",
+   "start": 393.45,
+   "end": 394.53
+  },
+  {
+   "n": 82,
+   "speaker": "Jonas",
+   "en": "Dann hat es funktioniert.",
+   "ar": "إذاً نجح الأمر.",
+   "start": 394.88,
+   "end": 396.96
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Was haben die Leute gesagt?",
+   "ar": "وماذا قال الناس؟",
+   "start": 397.31,
+   "end": 399.47
+  },
+  {
+   "n": 84,
+   "speaker": "Jonas",
+   "en": "Drei haben über die zweiundsiebzig geredet. Zwei über den zweiten Saal.",
+   "ar": "ثلاثة تحدثوا عن الاثنين والسبعين. واثنان عن القاعة الثانية.",
+   "start": 399.82,
+   "end": 405.14
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Und die anderen?",
+   "ar": "والآخرون؟",
+   "start": 405.49,
+   "end": 407.09
+  },
+  {
+   "n": 86,
+   "speaker": "Jonas",
+   "en": "Die anderen haben den ersten Satz wiederholt.",
+   "ar": "الآخرون كرروا الجملة الأولى.",
+   "start": 407.44,
+   "end": 411.04
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Diese Stadt hat uns nicht gebraucht.",
+   "ar": "هذه المدينة لم تكن بحاجتنا.",
+   "start": 411.39,
+   "end": 414.19
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Wort für Wort. Vier Leute, vier Mal, in einer halben Stunde.",
+   "ar": "كلمة بكلمة. أربعة أشخاص، أربع مرات، في نصف ساعة.",
+   "start": 414.54,
+   "end": 420.46
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Das ist der Satz, den ich morgen bereue.",
+   "ar": "هذه هي الجملة التي سأندم عليها غداً.",
+   "start": 420.81,
+   "end": 423.93
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 424.28,
+   "end": 425.4
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Weil er gut klingt und ein bisschen zu wahr ist.",
+   "ar": "لأنها تبدو جيدة وصحيحة أكثر بقليل من اللازم.",
+   "start": 425.75,
+   "end": 429.63
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Zu wahr gibt es nicht.",
+   "ar": "لا وجود لـ«صحيحة أكثر من اللازم».",
+   "start": 429.98,
+   "end": 432.3
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Es gibt zu laut. Und der Satz ist laut.",
+   "ar": "يوجد «عالية أكثر من اللازم». والجملة عالية.",
+   "start": 432.65,
+   "end": 437.29
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Und deshalb wiederholen sie ihn.",
+   "ar": "ولهذا يكررونها.",
+   "start": 437.64,
+   "end": 440.08
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Und deshalb muss ich ihm folgen.",
+   "ar": "ولهذا يجب أن أتبعها بشيء.",
+   "start": 440.43,
+   "end": 443.03
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Womit?",
+   "ar": "بماذا؟",
+   "start": 443.38,
+   "end": 444.58
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Mit dem, was wir nächste Woche tun. Sonst ist es nur ein Satz.",
+   "ar": "بما سنفعله الأسبوع القادم. وإلا فهي مجرد جملة.",
+   "start": 444.93,
+   "end": 449.61
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Das ist der Unterschied zwischen einer Rede und einer Ankündigung.",
+   "ar": "هذا هو الفرق بين خطاب وإعلان.",
+   "start": 449.96,
+   "end": 454.88
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Und was ist der Unterschied?",
+   "ar": "وما الفرق؟",
+   "start": 455.23,
+   "end": 457.79
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Eine Ankündigung hält man, bis der Applaus vorbei ist.",
+   "ar": "الإعلان يُلقى حتى ينتهي التصفيق.",
+   "start": 458.14,
+   "end": 462.14
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Und eine Rede?",
+   "ar": "والخطاب؟",
+   "start": 462.49,
+   "end": 464.37
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Eine Rede hält man, bis die erste Zahl kommt.",
+   "ar": "الخطاب يُلقى حتى يأتي الرقم الأول.",
+   "start": 464.72,
+   "end": 468.28
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 468.63,
+   "end": 469.79
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Dann hörst du auf. Und du bedankst dich bei den Leuten, die die Stühle getragen haben.",
+   "ar": "فتتوقفين. وتشكرين من حملوا الكراسي.",
+   "start": 470.14,
+   "end": 475.62
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Ich habe sie nicht erwähnt.",
+   "ar": "لم أذكرهم.",
+   "start": 475.97,
+   "end": 478.29
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Ich weiß.",
+   "ar": "أعرف.",
+   "start": 478.64,
+   "end": 479.84
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Beim nächsten Mal.",
+   "ar": "في المرة القادمة.",
+   "start": 480.19,
+   "end": 481.63
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Es gibt kein nächstes Mal für diese Rede.",
+   "ar": "لا مرة قادمة لهذا الخطاب.",
+   "start": 481.98,
+   "end": 485.34
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Dann schreibe ich ihnen eine Karte.",
+   "ar": "فسأكتب لهم بطاقة.",
+   "start": 485.69,
+   "end": 488.41
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Elf Minuten und zwanzig Sekunden. Die Karten hat sie gehalten, aber nicht gebraucht.",
+   "ar": "إحدى عشرة دقيقة وعشرون ثانية. أمسكت البطاقات لكنها لم تستخدمها.",
+   "start": 489.41,
+   "end": 496.25
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Vier Leute wiederholen den ersten Satz in einer halben Stunde.",
+   "ar": "أربعة أشخاص يكررون الجملة الأولى في نصف ساعة.",
+   "start": 496.6,
+   "end": 501.2
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Der Satz ist gut und ein bisschen zu wahr, und deshalb muss ihm etwas folgen.",
+   "ar": "الجملة جيدة وصحيحة أكثر بقليل من اللازم، ولهذا يجب أن يتبعها شيء.",
+   "start": 501.55,
+   "end": 507.63
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Eine Ankündigung hält man, bis der Applaus vorbei ist. Eine Rede hält man, bis die erste Zahl kommt.",
+   "ar": "الإعلان يُلقى حتى ينتهي التصفيق. والخطاب يُلقى حتى يأتي الرقم الأول.",
+   "start": 507.98,
+   "end": 515.54
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 516.54,
+   "end": 521.02
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Frage eins. Wie viele Zahlen bleiben in der Rede?",
+   "ar": "السؤال الأول. كم رقماً يبقى في الخطاب؟",
+   "start": 521.37,
+   "end": 525.93
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Eine, die weh tut: zweiundsiebzig Plätze sind leer.",
+   "ar": "رقم واحد يوجع: اثنان وسبعون مقعداً فارغاً.",
+   "start": 526.28,
+   "end": 530.36
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Frage zwei. Was ist eine Anapher?",
+   "ar": "السؤال الثاني. وما التكرار في بداية الجمل؟",
+   "start": 530.71,
+   "end": 534.19
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Drei Sätze, die mit demselben Wort anfangen: Wir haben gesucht, gefragt, angefangen.",
+   "ar": "ثلاث جمل تبدأ بالكلمة نفسها: بحثنا، وسألنا، وبدأنا.",
+   "start": 534.54,
+   "end": 542.58
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Frage drei. Warum ist das dritte Glied das kürzeste?",
+   "ar": "السؤال الثالث. ولماذا العنصر الثالث هو الأقصر؟",
+   "start": 542.93,
+   "end": 548.01
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Weil der Schluss eines Trikolons fällt, und was fällt, bleibt.",
+   "ar": "لأن خاتمة الثلاثية تسقط، وما يسقط يبقى.",
+   "start": 548.36,
+   "end": 553.4
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Frage vier. Warum hält Anna die Karten in der Hand?",
+   "ar": "السؤال الرابع. ولماذا تمسك آنا البطاقات بيدها؟",
+   "start": 553.75,
+   "end": 558.31
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Damit ihre Hände nicht zittern.",
+   "ar": "حتى لا ترتجف يداها.",
+   "start": 558.66,
+   "end": 561.1
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Frage fünf. Was ist der Unterschied zwischen Rede und Ankündigung?",
+   "ar": "السؤال الخامس. وما الفرق بين الخطاب والإعلان؟",
+   "start": 561.45,
+   "end": 567.29
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Die Ankündigung endet mit dem Applaus, die Rede erst mit der ersten Zahl.",
+   "ar": "الإعلان ينتهي بالتصفيق، والخطاب بالرقم الأول.",
+   "start": 567.64,
+   "end": 573.96
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 574.96,
+   "end": 579.0
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "die Eröffnung — der offizielle Anfang eines Angebots.",
+   "ar": "الافتتاح — البداية الرسمية لعرض.",
+   "start": 579.35,
+   "end": 584.43
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "das Grußwort — die kurze Rede am Anfang einer Veranstaltung.",
+   "ar": "كلمة الترحيب — الخطاب القصير في بداية مناسبة.",
+   "start": 584.78,
+   "end": 590.18
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "das Anliegen — das, was man eigentlich will.",
+   "ar": "المقصد — ما يريده المرء فعلاً.",
+   "start": 590.53,
+   "end": 594.49
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "die Zusage — das Versprechen, das man öffentlich gibt.",
+   "ar": "الوعد — الوعد الذي يُعطى علناً.",
+   "start": 594.84,
+   "end": 599.72
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "die Schlussformel — der Satz, mit dem eine Rede endet.",
+   "ar": "الصيغة الختامية — الجملة التي ينتهي بها الخطاب.",
+   "start": 600.07,
+   "end": 605.03
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "die Anapher — die Wiederholung desselben Wortes am Satzanfang.",
+   "ar": "التكرار الافتتاحي — تكرار الكلمة نفسها في بداية الجمل.",
+   "start": 605.38,
+   "end": 610.5
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "das Trikolon — drei Glieder in einer Reihe, das letzte am kürzesten.",
+   "ar": "الثلاثية — ثلاثة عناصر في صف، وآخرها الأقصر.",
+   "start": 610.85,
+   "end": 617.25
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "der Rhythmus — das Muster aus betonten und unbetonten Teilen.",
+   "ar": "الإيقاع — النمط من المقاطع المشددة وغير المشددة.",
+   "start": 617.6,
+   "end": 623.08
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "streichen — hier: aus einem Text herausnehmen.",
+   "ar": "يحذف — هنا: يستخرج من نص.",
+   "start": 623.43,
+   "end": 628.11
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "weh tun — hier: unangenehm, aber wichtig.",
+   "ar": "يوجع — هنا: مزعج لكن مهم.",
+   "start": 628.46,
+   "end": 633.02
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "der Applaus — das Klatschen am Ende.",
+   "ar": "التصفيق — التصفيق في النهاية.",
+   "start": 633.37,
+   "end": 636.93
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "die Ankündigung — was man sagt, bevor man es tut.",
+   "ar": "الإعلان — ما يُقال قبل الفعل.",
+   "start": 637.28,
+   "end": 641.44
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 642.44,
+   "end": 645.72
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt eine Anapher mit drei Sätzen, die gleich anfangen.",
+   "ar": "المهمة الأولى: اكتبوا تكراراً افتتاحياً بثلاث جمل تبدأ بالشكل نفسه.",
+   "start": 646.07,
+   "end": 652.31
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt ein Trikolon, dessen drittes Glied am kürzesten ist.",
+   "ar": "المهمة الثانية: اكتبوا ثلاثية يكون عنصرها الثالث هو الأقصر.",
+   "start": 652.66,
+   "end": 658.18
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: haltet eine Rede von einer Minute über etwas, das euch wichtig ist, laut.",
+   "ar": "المهمة الثالثة: ألقوا خطاباً من دقيقة عن شيء يهمكم، بصوت عالٍ.",
+   "start": 658.53,
+   "end": 666.33
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 666.68,
+   "end": 672.28
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: schreibt den einen Satz, den die Leute von eurer Rede behalten sollen.",
+   "ar": "المهمة الخامسة: اكتبوا الجملة الواحدة التي تريدون أن يحفظها الناس من خطابكم.",
+   "start": 672.63,
+   "end": 679.27
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 679.62,
+   "end": 684.66
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 685.01,
+   "end": 690.17
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Das war «Die Eröffnung», die fünfzehnte Folge auf Niveau C2.",
+   "ar": "كانت هذه «الافتتاح»، الحلقة الخامسة عشرة في المستوى المتقدم الثاني.",
+   "start": 691.17,
+   "end": 696.61
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge vergleichen wir drei Städte, und der Vergleich ist nicht höflich.",
+   "ar": "في الحلقة القادمة نقارن ثلاث مدن، والمقارنة ليست مهذبة.",
+   "start": 696.96,
+   "end": 702.76
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Anna muss zum ersten Mal sagen, welche Stadt besser ist, und warum.",
+   "ar": "وعلى آنا أن تقول لأول مرة أي مدينة أفضل، ولماذا.",
+   "start": 703.11,
+   "end": 708.95
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 709.3,
+   "end": 714.5
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 714.85,
+   "end": 720.89
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 721.24,
+   "end": 726.72
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 727.07,
+   "end": 731.99
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 732.34,
+   "end": 736.3
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 736.65,
+   "end": 741.85
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 742.2,
+   "end": 746.36
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 746.71,
+   "end": 750.15
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 156,
+  "ver": "79518b19",
+  "prefix": "de-c2-ep15"
+ }
+}
