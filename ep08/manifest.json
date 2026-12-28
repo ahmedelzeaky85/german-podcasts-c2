@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep08",
+ "order": 8,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Der Streit",
+ "titleAr": "الخلاف",
+ "durationSeconds": 768.13,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20174800,
+   "sha256": "fbae9b7f88e731da2b04fbbba39b5daa7941b3ef2ff540c9f71c87b03163b513"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14047453,
+   "sha256": "eb6e3f1d64875c02117be94c9617d8c30b8f4b053b468e0cd0533c6247bd81e4"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11341613,
+   "sha256": "f9ead7cdb57dcbc32e6b706c04c2335820fe9fd8cfd9bc34443aa9ed25749264"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 174,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 174,
+  "ver": "cdcc49cd",
+  "prefix": "de-c2-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 17461,
+ "arVttSha256": "f37980abed8a9ce85f77a9ad664d8053b34802d94be2390a788786f049801dfb",
+ "arabicLatinLines": []
+}
