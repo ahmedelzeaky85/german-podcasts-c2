@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep01",
+ "order": 1,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Die Übergabe",
+ "titleAr": "التسليم",
+ "durationSeconds": 834.65,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21776825,
+   "sha256": "d170e242978fdc2c7483e163c8160410f9ca5cb4038ac399b4bf25598e0ece67"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15231491,
+   "sha256": "5ea3043e139f2d11d849741747a7b1293c53ec7b874763abd1656d3dd96b3997"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12347659,
+   "sha256": "37bebfc3f0a3708560dcac2a1f3b39ffb6d8a6c1f356fe89d005a7298dcc2f17"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 174,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 174,
+  "ver": "1e78a534",
+  "prefix": "de-c2-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 17961,
+ "arVttSha256": "bc60237c4f40b377eb7eee787bcdbdfa051274071576ee806f8da8c5f9309aa0",
+ "arabicLatinLines": []
+}

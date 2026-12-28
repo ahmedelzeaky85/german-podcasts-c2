@@ -1,0 +1,1051 @@
+{
+ "episode": "de-c2-ep01",
+ "ext": "mp3",
+ "count": 174,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "bytes": 62445,
+   "duration_sec": 7.72
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "bytes": 29805,
+   "duration_sec": 3.64
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "bytes": 43629,
+   "duration_sec": 5.36
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "bytes": 49005,
+   "duration_sec": 6.04
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "bytes": 25965,
+   "duration_sec": 3.16
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "bytes": 67245,
+   "duration_sec": 8.32
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "bytes": 62061,
+   "duration_sec": 7.68
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "bytes": 46125,
+   "duration_sec": 5.68
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "bytes": 53229,
+   "duration_sec": 6.56
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "bytes": 45741,
+   "duration_sec": 5.64
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "bytes": 20205,
+   "duration_sec": 2.44
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "bytes": 53421,
+   "duration_sec": 6.6
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "bytes": 43629,
+   "duration_sec": 5.36
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "bytes": 40941,
+   "duration_sec": 5.04
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "bytes": 18669,
+   "duration_sec": 2.24
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "bytes": 35949,
+   "duration_sec": 4.4
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "bytes": 32685,
+   "duration_sec": 4.0
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "bytes": 46701,
+   "duration_sec": 5.76
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "bytes": 21741,
+   "duration_sec": 2.64
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "bytes": 28845,
+   "duration_sec": 3.52
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "bytes": 20205,
+   "duration_sec": 2.44
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "bytes": 27309,
+   "duration_sec": 3.32
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "bytes": 25389,
+   "duration_sec": 3.08
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "bytes": 22509,
+   "duration_sec": 2.72
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "bytes": 10029,
+   "duration_sec": 1.16
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "bytes": 38061,
+   "duration_sec": 4.68
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "bytes": 13485,
+   "duration_sec": 1.6
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "bytes": 18669,
+   "duration_sec": 2.24
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "bytes": 28461,
+   "duration_sec": 3.48
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "bytes": 20589,
+   "duration_sec": 2.48
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "bytes": 43245,
+   "duration_sec": 5.32
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "bytes": 19821,
+   "duration_sec": 2.4
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "bytes": 31149,
+   "duration_sec": 3.8
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "bytes": 46701,
+   "duration_sec": 5.76
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "bytes": 27309,
+   "duration_sec": 3.32
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "bytes": 15789,
+   "duration_sec": 1.88
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "bytes": 22509,
+   "duration_sec": 2.72
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "bytes": 18285,
+   "duration_sec": 2.2
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "bytes": 55341,
+   "duration_sec": 6.84
+  },
+  {
+   "n": 40,
+   "speaker": "Jonas",
+   "bytes": 15981,
+   "duration_sec": 1.92
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "bytes": 25005,
+   "duration_sec": 3.04
+  },
+  {
+   "n": 42,
+   "speaker": "Jonas",
+   "bytes": 16365,
+   "duration_sec": 1.96
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "bytes": 36909,
+   "duration_sec": 4.52
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "bytes": 50925,
+   "duration_sec": 6.28
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "bytes": 37869,
+   "duration_sec": 4.64
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "bytes": 58605,
+   "duration_sec": 7.24
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "bytes": 47661,
+   "duration_sec": 5.88
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "bytes": 19245,
+   "duration_sec": 2.32
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "bytes": 41709,
+   "duration_sec": 5.12
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "bytes": 19821,
+   "duration_sec": 2.4
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "bytes": 25005,
+   "duration_sec": 3.04
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "bytes": 23469,
+   "duration_sec": 2.84
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "bytes": 34221,
+   "duration_sec": 4.2
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "bytes": 9261,
+   "duration_sec": 1.08
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "bytes": 41325,
+   "duration_sec": 5.08
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "bytes": 11181,
+   "duration_sec": 1.32
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "bytes": 50541,
+   "duration_sec": 6.24
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "bytes": 25389,
+   "duration_sec": 3.08
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "bytes": 43821,
+   "duration_sec": 5.4
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "bytes": 17325,
+   "duration_sec": 2.08
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "bytes": 41325,
+   "duration_sec": 5.08
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "bytes": 24621,
+   "duration_sec": 3.0
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "bytes": 39789,
+   "duration_sec": 4.88
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "bytes": 14061,
+   "duration_sec": 1.68
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "bytes": 37869,
+   "duration_sec": 4.64
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "bytes": 17709,
+   "duration_sec": 2.12
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "bytes": 59949,
+   "duration_sec": 7.4
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "bytes": 14445,
+   "duration_sec": 1.72
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "bytes": 54189,
+   "duration_sec": 6.68
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "bytes": 18669,
+   "duration_sec": 2.24
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "bytes": 50925,
+   "duration_sec": 6.28
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "bytes": 21549,
+   "duration_sec": 2.6
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "bytes": 34221,
+   "duration_sec": 4.2
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "bytes": 14061,
+   "duration_sec": 1.68
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "bytes": 56301,
+   "duration_sec": 6.96
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "bytes": 11181,
+   "duration_sec": 1.32
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "bytes": 37485,
+   "duration_sec": 4.6
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "bytes": 33261,
+   "duration_sec": 4.08
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "bytes": 28845,
+   "duration_sec": 3.52
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "bytes": 18861,
+   "duration_sec": 2.28
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "bytes": 61101,
+   "duration_sec": 7.56
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "bytes": 47085,
+   "duration_sec": 5.8
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "bytes": 15405,
+   "duration_sec": 1.84
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "bytes": 43245,
+   "duration_sec": 5.32
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "bytes": 36141,
+   "duration_sec": 4.44
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "bytes": 31149,
+   "duration_sec": 3.8
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "bytes": 37869,
+   "duration_sec": 4.64
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "bytes": 67629,
+   "duration_sec": 8.36
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "bytes": 43821,
+   "duration_sec": 5.4
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "bytes": 52461,
+   "duration_sec": 6.48
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "bytes": 61485,
+   "duration_sec": 7.6
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "bytes": 51885,
+   "duration_sec": 6.4
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "bytes": 17901,
+   "duration_sec": 2.16
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "bytes": 38445,
+   "duration_sec": 4.72
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "bytes": 56685,
+   "duration_sec": 7.0
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "bytes": 14829,
+   "duration_sec": 1.76
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "bytes": 14829,
+   "duration_sec": 1.76
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "bytes": 50349,
+   "duration_sec": 6.2
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "bytes": 15789,
+   "duration_sec": 1.88
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "bytes": 26541,
+   "duration_sec": 3.24
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "bytes": 38829,
+   "duration_sec": 4.76
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "bytes": 10029,
+   "duration_sec": 1.16
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "bytes": 31341,
+   "duration_sec": 3.84
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "bytes": 17325,
+   "duration_sec": 2.08
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "bytes": 21165,
+   "duration_sec": 2.56
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "bytes": 29805,
+   "duration_sec": 3.64
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "bytes": 19821,
+   "duration_sec": 2.4
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "bytes": 40365,
+   "duration_sec": 4.96
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "bytes": 20205,
+   "duration_sec": 2.44
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "bytes": 62061,
+   "duration_sec": 7.68
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "bytes": 17901,
+   "duration_sec": 2.16
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "bytes": 46125,
+   "duration_sec": 5.68
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "bytes": 23469,
+   "duration_sec": 2.84
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "bytes": 50541,
+   "duration_sec": 6.24
+  },
+  {
+   "n": 115,
+   "speaker": "Jonas",
+   "bytes": 17901,
+   "duration_sec": 2.16
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "bytes": 51501,
+   "duration_sec": 6.36
+  },
+  {
+   "n": 117,
+   "speaker": "Jonas",
+   "bytes": 24045,
+   "duration_sec": 2.92
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "bytes": 35949,
+   "duration_sec": 4.4
+  },
+  {
+   "n": 119,
+   "speaker": "Jonas",
+   "bytes": 23469,
+   "duration_sec": 2.84
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "bytes": 9645,
+   "duration_sec": 1.12
+  },
+  {
+   "n": 121,
+   "speaker": "Jonas",
+   "bytes": 41325,
+   "duration_sec": 5.08
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "bytes": 22509,
+   "duration_sec": 2.72
+  },
+  {
+   "n": 123,
+   "speaker": "Jonas",
+   "bytes": 10221,
+   "duration_sec": 1.2
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "bytes": 15789,
+   "duration_sec": 1.88
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "bytes": 16941,
+   "duration_sec": 2.04
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "bytes": 35949,
+   "duration_sec": 4.4
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "bytes": 39981,
+   "duration_sec": 4.92
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "bytes": 37485,
+   "duration_sec": 4.6
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "bytes": 61101,
+   "duration_sec": 7.56
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "bytes": 68589,
+   "duration_sec": 8.48
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "bytes": 35949,
+   "duration_sec": 4.4
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "bytes": 46125,
+   "duration_sec": 5.68
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "bytes": 53229,
+   "duration_sec": 6.56
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "bytes": 36525,
+   "duration_sec": 4.48
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "bytes": 44589,
+   "duration_sec": 5.48
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "bytes": 37101,
+   "duration_sec": 4.56
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "bytes": 44589,
+   "duration_sec": 5.48
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "bytes": 45165,
+   "duration_sec": 5.56
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "bytes": 40941,
+   "duration_sec": 5.04
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "bytes": 43629,
+   "duration_sec": 5.36
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "bytes": 48045,
+   "duration_sec": 5.92
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "bytes": 35949,
+   "duration_sec": 4.4
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "bytes": 49389,
+   "duration_sec": 6.08
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "bytes": 37485,
+   "duration_sec": 4.6
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "bytes": 48045,
+   "duration_sec": 5.92
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "bytes": 49389,
+   "duration_sec": 6.08
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "bytes": 49581,
+   "duration_sec": 6.12
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "bytes": 46701,
+   "duration_sec": 5.76
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "bytes": 26925,
+   "duration_sec": 3.28
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "bytes": 40365,
+   "duration_sec": 4.96
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "bytes": 48429,
+   "duration_sec": 5.96
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "bytes": 40749,
+   "duration_sec": 5.0
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "bytes": 43245,
+   "duration_sec": 5.32
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "bytes": 40365,
+   "duration_sec": 4.96
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "bytes": 60141,
+   "duration_sec": 7.44
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "bytes": 27885,
+   "duration_sec": 3.4
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "bytes": 55149,
+   "duration_sec": 6.8
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "bytes": 59565,
+   "duration_sec": 7.36
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "bytes": 61869,
+   "duration_sec": 7.64
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "bytes": 50541,
+   "duration_sec": 6.24
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "bytes": 62061,
+   "duration_sec": 7.68
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "bytes": 40365,
+   "duration_sec": 4.96
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "bytes": 43629,
+   "duration_sec": 5.36
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "bytes": 39789,
+   "duration_sec": 4.88
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "bytes": 51885,
+   "duration_sec": 6.4
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "bytes": 34605,
+   "duration_sec": 4.24
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "bytes": 40941,
+   "duration_sec": 5.04
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "bytes": 47661,
+   "duration_sec": 5.88
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "bytes": 41325,
+   "duration_sec": 5.08
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "bytes": 37101,
+   "duration_sec": 4.56
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "bytes": 32685,
+   "duration_sec": 4.0
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "bytes": 42669,
+   "duration_sec": 5.24
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "bytes": 29229,
+   "duration_sec": 3.56
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "bytes": 28845,
+   "duration_sec": 3.52
+  }
+ ]
+}

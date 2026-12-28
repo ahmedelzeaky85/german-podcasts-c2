@@ -1,0 +1,1448 @@
+{
+ "id": "de-c2-ep01",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 1,
+ "titleEn": "Die Übergabe",
+ "titleAr": "التسليم",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 834.65,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep01/720.mp4",
+   "bytes": 21776825,
+   "producerVerified": false,
+   "sha256": "d170e242978fdc2c7483e163c8160410f9ca5cb4038ac399b4bf25598e0ece67"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep01/480.mp4",
+   "bytes": 15231491,
+   "producerVerified": false,
+   "sha256": "5ea3043e139f2d11d849741747a7b1293c53ec7b874763abd1656d3dd96b3997"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep01/240.mp4",
+   "bytes": 12347659,
+   "producerVerified": false,
+   "sha256": "37bebfc3f0a3708560dcac2a1f3b39ffb6d8a6c1f356fe89d005a7298dcc2f17"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep01/ep01.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.72
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge eins.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة الأولى.",
+   "start": 8.07,
+   "end": 11.71
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Das Programm gehört jetzt Anna. Drei Städte, drei Teams, ein Jahr.",
+   "ar": "البرنامج أصبح لآنا الآن. ثلاث مدن، وثلاثة فرق، وعام واحد.",
+   "start": 12.06,
+   "end": 17.42
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Und der Mann, der sie zwei Jahre lang begleitet hat, arbeitet ab heute für sie.",
+   "ar": "والرجل الذي رافقها عامين يعمل من اليوم تحت إدارتها.",
+   "start": 17.77,
+   "end": 23.81
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Übergabe».",
+   "ar": "القصة عنوانها «التسليم».",
+   "start": 24.16,
+   "end": 27.32
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Es geht um eine Kiste mit viertausend Seiten, um eine E-Mail an ein Ministerium und um elf Verträge.",
+   "ar": "الأمر يتعلق بصندوق فيه أربعة آلاف صفحة، ورسالة إلكترونية إلى وزارة، وأحد عشر عقداً.",
+   "start": 27.67,
+   "end": 35.99
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir nicht mehr Wörter. Wir üben Register: dieselbe Sache, zweimal gesagt.",
+   "ar": "في هذا المستوى لا نتمرن على الكلمات بعد الآن. نتمرن على المستوى اللغوي: الشيء نفسه، مقولاً مرتين.",
+   "start": 36.34,
+   "end": 44.02
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 44.37,
+   "end": 50.05
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 50.4,
+   "end": 56.96
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 57.31,
+   "end": 62.95
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 63.95,
+   "end": 66.39
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Die Kiste steht in deinem Büro. Vierhundertdreißig Seiten, elf Verträge, drei Städte.",
+   "ar": "الصندوق في مكتبك. أربعمئة وثلاثون صفحة، وأحد عشر عقداً، وثلاث مدن.",
+   "start": 66.74,
+   "end": 73.34
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Vierhundertdreißig Seiten für ein Programm, das noch nicht angefangen hat.",
+   "ar": "أربعمئة وثلاثون صفحة لبرنامج لم يبدأ بعد.",
+   "start": 73.69,
+   "end": 79.05
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Für ein Programm, das seit sechs Wochen läuft. Ich habe es kommissarisch geführt.",
+   "ar": "لبرنامج يعمل منذ ستة أسابيع. أدَرْتُه بالوكالة.",
+   "start": 79.4,
+   "end": 84.44
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Und ab heute führe ich es.",
+   "ar": "ومن اليوم أديره أنا.",
+   "start": 84.79,
+   "end": 87.03
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Ab heute bist du die Leitung. Und ich bin dein Stellvertreter.",
+   "ar": "من اليوم أنت المديرة. وأنا نائبك.",
+   "start": 87.38,
+   "end": 91.78
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Das ist derselbe Satz mit einem anderen Wort.",
+   "ar": "هذه الجملة نفسها بكلمة أخرى.",
+   "start": 92.13,
+   "end": 96.13
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Nein. Ein Coach darf dich kritisieren. Ein Stellvertreter muss dich stützen.",
+   "ar": "لا. المدرب يحق له انتقادك. والنائب عليه أن يسندك.",
+   "start": 96.48,
+   "end": 102.24
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Und wenn du mich kritisieren willst?",
+   "ar": "وإن أردت انتقادي؟",
+   "start": 102.59,
+   "end": 105.23
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Dann tue ich es, aber du musst nicht zuhören.",
+   "ar": "فسأفعل، لكن ليس عليك أن تسمعي.",
+   "start": 105.58,
+   "end": 109.1
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Das ist ein schlechter Vertrag.",
+   "ar": "هذا عقد سيئ.",
+   "start": 109.45,
+   "end": 111.89
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Das ist der einzige, den ich anbieten kann.",
+   "ar": "هذا هو العقد الوحيد الذي أستطيع عرضه.",
+   "start": 112.24,
+   "end": 115.56
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Gut. Dann fangen wir mit der Übergabe an.",
+   "ar": "حسناً. لنبدأ بالتسليم إذن.",
+   "start": 115.91,
+   "end": 118.99
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Es gibt keinen Übergabevermerk.",
+   "ar": "لا يوجد محضر تسليم.",
+   "start": 119.34,
+   "end": 122.06
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Wie bitte?",
+   "ar": "ماذا؟",
+   "start": 122.41,
+   "end": 123.57
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Übergaben werden selten dokumentiert. Sie werden erzählt.",
+   "ar": "نادراً ما تُوثَّق عمليات التسليم. بل تُحكى.",
+   "start": 123.92,
+   "end": 128.6
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Dann schreiben wir einen.",
+   "ar": "سنكتب واحداً إذن.",
+   "start": 128.95,
+   "end": 130.55
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Das hat noch niemand gemacht.",
+   "ar": "لم يفعل أحد ذلك من قبل.",
+   "start": 130.9,
+   "end": 133.14
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Das ist kein Argument. Das ist eine Beobachtung.",
+   "ar": "هذه ليست حجة. هذه ملاحظة.",
+   "start": 133.49,
+   "end": 136.97
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Gut. Was soll drinstehen?",
+   "ar": "حسناً. وماذا يجب أن يرد فيه؟",
+   "start": 137.32,
+   "end": 139.8
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Der Bestand. Was da ist, was fehlt, wer was zugesagt hat.",
+   "ar": "القائم. ما هو موجود، وما هو ناقص، ومن وعد بماذا.",
+   "start": 140.15,
+   "end": 145.47
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Und wer es unterschreibt.",
+   "ar": "ومن يوقّعه.",
+   "start": 145.82,
+   "end": 148.22
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Wir beide. Mit Datum und Uhrzeit.",
+   "ar": "كلانا. مع التاريخ والساعة.",
+   "start": 148.57,
+   "end": 152.37
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Du weißt, dass ein unterschriebener Vermerk später gegen dich verwendet werden kann.",
+   "ar": "أنت تعرفين أن محضراً موقّعاً قد يُستخدم ضدك لاحقاً.",
+   "start": 152.72,
+   "end": 158.48
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Ein nicht unterschriebener auch. Nur ohne Datum.",
+   "ar": "وغير الموقّع أيضاً. لكن دون تاريخ.",
+   "start": 158.83,
+   "end": 162.15
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Wo hast du das gelernt?",
+   "ar": "أين تعلمت هذا؟",
+   "start": 162.5,
+   "end": 164.38
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Von dir. In Folge siebzehn.",
+   "ar": "منك. في الحلقة السابعة عشرة.",
+   "start": 164.73,
+   "end": 167.45
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "en": "Ich erinnere mich nicht.",
+   "ar": "لا أتذكر.",
+   "start": 167.8,
+   "end": 170.0
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Du hast gesagt: Eine Bedingung, die niemand aufschreibt, ist keine Bedingung, sondern eine Hoffnung.",
+   "ar": "قلت: الشرط الذي لا يكتبه أحد ليس شرطاً، بل أمل.",
+   "start": 170.35,
+   "end": 177.19
+  },
+  {
+   "n": 40,
+   "speaker": "Jonas",
+   "en": "Das klingt nach mir.",
+   "ar": "هذا يشبه كلامي.",
+   "start": 177.54,
+   "end": 179.46
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Es ist von dir. Ich habe es aufgeschrieben.",
+   "ar": "إنه منك. وقد كتبته.",
+   "start": 179.81,
+   "end": 182.85
+  },
+  {
+   "n": 42,
+   "speaker": "Jonas",
+   "en": "Natürlich hast du das.",
+   "ar": "طبعاً فعلتِ.",
+   "start": 183.2,
+   "end": 185.16
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Ab heute ist Anna die Leitung, und Jonas ist ihr Stellvertreter.",
+   "ar": "من اليوم آنا هي المديرة، ويوناس نائبها.",
+   "start": 186.16,
+   "end": 190.68
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Sie sagt: Ein Coach darf dich kritisieren. Ein Stellvertreter muss dich stützen.",
+   "ar": "يقول: المدرب يحق له انتقادك. والنائب عليه أن يسندك.",
+   "start": 191.03,
+   "end": 197.31
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Es gibt keinen Übergabevermerk. Anna will einen schreiben.",
+   "ar": "لا يوجد محضر تسليم. وتريد آنا كتابة واحد.",
+   "start": 197.66,
+   "end": 202.3
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Der Vermerk enthält den Bestand: was da ist, was fehlt, wer was zugesagt hat.",
+   "ar": "يحتوي المحضر على القائم: ما هو موجود، وما هو ناقص، ومن وعد بماذا.",
+   "start": 202.65,
+   "end": 209.89
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Eine Bedingung, die niemand aufschreibt, ist keine Bedingung, sondern eine Hoffnung.",
+   "ar": "الشرط الذي لا يكتبه أحد ليس شرطاً، بل أملاً.",
+   "start": 210.24,
+   "end": 216.12
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 217.12,
+   "end": 219.44
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Das Ministerium wartet auf eine Rückmeldung zum Mittelabruf.",
+   "ar": "الوزارة تنتظر رداً بخصوص صرف الأموال.",
+   "start": 219.79,
+   "end": 224.91
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Ich schreibe heute Nachmittag.",
+   "ar": "سأكتب بعد الظهر.",
+   "start": 225.26,
+   "end": 227.66
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Darf ich vorher sehen, was du schreibst?",
+   "ar": "هل لي أن أرى ما ستكتبينه قبل ذلك؟",
+   "start": 228.01,
+   "end": 231.05
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Du bist mein Stellvertreter. Du darfst.",
+   "ar": "أنت نائبي. لك ذلك.",
+   "start": 231.4,
+   "end": 234.24
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Ich würde Sie bitten, den ersten Satz noch einmal zu lesen.",
+   "ar": "أود أن أطلب منك قراءة الجملة الأولى مرة أخرى.",
+   "start": 234.59,
+   "end": 238.79
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 239.14,
+   "end": 240.22
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Weil da steht: Wir haben die Unterlagen geprüft und kommen zu dem Ergebnis.",
+   "ar": "لأن فيها: لقد راجعنا المستندات ووصلنا إلى النتيجة.",
+   "start": 240.57,
+   "end": 245.65
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Das ist wahr.",
+   "ar": "هذا صحيح.",
+   "start": 246.0,
+   "end": 247.32
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Das ist wahr, und es klingt wie eine Person. Ein Ministerium liest keine Personen.",
+   "ar": "هذا صحيح، ويبدو كلام شخص. والوزارة لا تقرأ كلام أشخاص.",
+   "start": 247.67,
+   "end": 253.91
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Wie klingt ein Ministerium?",
+   "ar": "وكيف تتكلم الوزارة؟",
+   "start": 254.26,
+   "end": 257.34
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Nach Prüfung der Unterlagen wird festgestellt, dass die Voraussetzungen vorliegen.",
+   "ar": "بعد مراجعة المستندات يُتبيَّن أن الشروط متوفرة.",
+   "start": 257.69,
+   "end": 263.09
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Da ist kein Handelnder drin.",
+   "ar": "لا يوجد فاعل في هذه الجملة.",
+   "start": 263.44,
+   "end": 265.52
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Richtig. Und deshalb kann niemand zur Verantwortung gezogen werden.",
+   "ar": "صحيح. ولهذا لا يمكن تحميل أحد المسؤولية.",
+   "start": 265.87,
+   "end": 270.95
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Also schreibe ich ohne Handelnden.",
+   "ar": "أكتب إذن بلا فاعل.",
+   "start": 271.3,
+   "end": 274.3
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Du schreibst mit einem Handelnden, der nicht genannt wird. Das ist der Unterschied.",
+   "ar": "تكتبين بفاعل غير مذكور. هذا هو الفرق.",
+   "start": 274.65,
+   "end": 279.53
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Das ist dasselbe.",
+   "ar": "هذا هو الشيء نفسه.",
+   "start": 279.88,
+   "end": 281.56
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Nein. Es ist derselbe Effekt mit einer anderen Absicht.",
+   "ar": "لا. إنه الأثر نفسه بنيّة أخرى.",
+   "start": 281.91,
+   "end": 286.55
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Dann schreib mir die zwei Sätze.",
+   "ar": "اكتب لي الجملتين إذن.",
+   "start": 286.9,
+   "end": 289.02
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Erstens: Nach Prüfung der Unterlagen wird festgestellt, dass die Voraussetzungen vorliegen.",
+   "ar": "أولاً: بعد مراجعة المستندات يُتبيَّن أن الشروط متوفرة.",
+   "start": 289.37,
+   "end": 296.77
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Und zweitens?",
+   "ar": "وثانياً؟",
+   "start": 297.12,
+   "end": 298.84
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Zweitens: Die Mittel werden nach Vorlage des Verwendungsnachweises zur Auszahlung gebracht.",
+   "ar": "ثانياً: تُصرف الأموال بعد تقديم إثبات الاستخدام.",
+   "start": 299.19,
+   "end": 305.87
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Zur Auszahlung gebracht.",
+   "ar": "تُصرف.",
+   "start": 306.22,
+   "end": 308.46
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Das ist ein Funktionsverbgefüge. Es tut so, als wäre das Verb ein Gegenstand.",
+   "ar": "هذا تركيب فعلي اسمي. يتصرف كأن الفعل شيء مادي.",
+   "start": 308.81,
+   "end": 315.09
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Und wie sagt man es als Mensch?",
+   "ar": "وكيف يقولها الإنسان؟",
+   "start": 315.44,
+   "end": 318.04
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Wir zahlen aus, sobald der Verwendungsnachweis da ist.",
+   "ar": "نصرف بمجرد وصول إثبات الاستخدام.",
+   "start": 318.39,
+   "end": 322.59
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Das ist kürzer.",
+   "ar": "هذا أقصر.",
+   "start": 322.94,
+   "end": 324.62
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Kürzer, klarer, und im Ministerium unhöflich. Register ist keine Frage der Länge.",
+   "ar": "أقصر وأوضح، وغير مهذب في الوزارة. المستوى اللغوي ليس مسألة طول.",
+   "start": 324.97,
+   "end": 331.93
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Sondern?",
+   "ar": "وما هو إذن؟",
+   "start": 332.28,
+   "end": 333.6
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Eine Frage dessen, was der Leser für selbstverständlich hält.",
+   "ar": "بل مسألة ما يعتبره القارئ أمراً بديهياً.",
+   "start": 333.95,
+   "end": 338.55
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Und wenn ich schreibe: Wir bitten um Berücksichtigung?",
+   "ar": "وإن كتبت: نرجو المراعاة؟",
+   "start": 338.9,
+   "end": 342.98
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Dann bittest du um etwas, das nicht deine Sache ist.",
+   "ar": "فأنت تطلبين شيئاً ليس من شأنك.",
+   "start": 343.33,
+   "end": 346.85
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Und wie ist es meine Sache?",
+   "ar": "وكيف يكون من شأني؟",
+   "start": 347.2,
+   "end": 349.48
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Wir bitten darum, dass die Frist berücksichtigt wird. Und dahinter, in einem Satz: Wir brauchen zwei Wochen.",
+   "ar": "نرجو مراعاة الموعد. وبعدها، في جملة واحدة: نحن بحاجة إلى أسبوعين.",
+   "start": 349.83,
+   "end": 357.39
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Dann schreibe ich den ersten Absatz wie ein Ministerium und den letzten wie ein Mensch.",
+   "ar": "سأكتب الفقرة الأولى كلغة الوزارة، والأخيرة كلغة إنسان.",
+   "start": 357.74,
+   "end": 363.54
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Warum den letzten?",
+   "ar": "ولماذا الأخيرة؟",
+   "start": 363.89,
+   "end": 365.73
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Weil am Ende die Bitte steht. Und Bitten versteht man nur als Mensch.",
+   "ar": "لأن الطلب في النهاية. والطلبات لا يفهمها إلا الإنسان.",
+   "start": 366.08,
+   "end": 371.4
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Das ist die beste Zeile, die du in diesem Jahr geschrieben hast.",
+   "ar": "هذا أفضل سطر كتبته هذا العام.",
+   "start": 371.75,
+   "end": 376.19
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Ich schreibe sie ab. Von wem, weiß ich nicht mehr.",
+   "ar": "سأنسخه. لا أعرف ممن.",
+   "start": 376.54,
+   "end": 380.34
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Anna schreibt an das Ministerium und lernt zwei Register.",
+   "ar": "تكتب آنا إلى الوزارة وتتعلم مستويين لغويين.",
+   "start": 381.34,
+   "end": 385.98
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Ein Ministerium schreibt: Nach Prüfung der Unterlagen wird festgestellt, dass die Voraussetzungen vorliegen.",
+   "ar": "تكتب الوزارة: بعد مراجعة المستندات يُتبيَّن أن الشروط متوفرة.",
+   "start": 386.33,
+   "end": 394.69
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Ein Mensch schreibt: Wir zahlen aus, sobald der Verwendungsnachweis da ist.",
+   "ar": "ويكتب الإنسان: نصرف بمجرد وصول إثبات الاستخدام.",
+   "start": 395.04,
+   "end": 400.44
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Funktionsverbgefüge: zur Auszahlung bringen heißt auszahlen.",
+   "ar": "التركيب الفعلي الاسمي: «zur Auszahlung bringen» يعني «auszahlen».",
+   "start": 400.79,
+   "end": 407.27
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "In Kenntnis setzen heißt informieren. Zur Verfügung stellen heißt geben.",
+   "ar": "«in Kenntnis setzen» يعني «informieren». و«zur Verfügung stellen» يعني «geben».",
+   "start": 407.62,
+   "end": 415.22
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Register ist keine Frage der Länge, sondern dessen, was der Leser für selbstverständlich hält.",
+   "ar": "المستوى اللغوي ليس مسألة طول، بل مسألة ما يعتبره القارئ بديهياً.",
+   "start": 415.57,
+   "end": 421.97
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 422.97,
+   "end": 425.13
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Ich gehe den Bestand durch. Elf Verträge, drei Städte.",
+   "ar": "أراجع القائم. أحد عشر عقداً، وثلاث مدن.",
+   "start": 425.48,
+   "end": 430.2
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Vier für Dresden, vier für Hamburg, drei für Leipzig.",
+   "ar": "أربعة لدريسدن، وأربعة لهامبورغ، وثلاثة لايبزيغ.",
+   "start": 430.55,
+   "end": 437.55
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Ich finde sieben.",
+   "ar": "أجد سبعة.",
+   "start": 437.9,
+   "end": 439.66
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Zähl noch einmal.",
+   "ar": "اعدّي مرة أخرى.",
+   "start": 440.01,
+   "end": 441.77
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Sieben. Vier für Dresden, drei für Hamburg. Für Leipzig: keiner.",
+   "ar": "سبعة. أربعة لدريسدن، وثلاثة لهامبورغ. ولايبزيغ: لا شيء.",
+   "start": 442.12,
+   "end": 448.32
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Das kann nicht sein.",
+   "ar": "هذا مستحيل.",
+   "start": 448.67,
+   "end": 450.55
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Es ist nicht möglich. Es ist der Bestand.",
+   "ar": "ليس مستحيلاً. هذا هو القائم.",
+   "start": 450.9,
+   "end": 454.14
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Die Verträge für Leipzig sind unterschrieben worden. Ich war dabei.",
+   "ar": "عقود لايبزيغ وُقّعت. كنت حاضراً.",
+   "start": 454.49,
+   "end": 459.25
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Von wem?",
+   "ar": "وممن؟",
+   "start": 459.6,
+   "end": 460.76
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Von der Vergabestelle und von Herrn Bender.",
+   "ar": "من جهة المنح ومن السيد بندر.",
+   "start": 461.11,
+   "end": 464.95
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Und wo sind sie jetzt?",
+   "ar": "وأين هي الآن؟",
+   "start": 465.3,
+   "end": 467.38
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Ich nehme an, in seinem Ordner.",
+   "ar": "أفترض أنها في ملفه.",
+   "start": 467.73,
+   "end": 470.29
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "In seinem Ordner heißt: nicht in unserem.",
+   "ar": "في ملفه يعني: ليس في ملفنا.",
+   "start": 470.64,
+   "end": 474.28
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Ich rufe ihn morgen an.",
+   "ar": "سأتصل به غداً.",
+   "start": 474.63,
+   "end": 477.03
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Du rufst ihn heute an. Und du schreibst danach eine Notiz.",
+   "ar": "تتصل به اليوم. ثم تكتب ملاحظة بعد ذلك.",
+   "start": 477.38,
+   "end": 482.34
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Eine Notiz für wen?",
+   "ar": "ملاحظة لمن؟",
+   "start": 482.69,
+   "end": 485.13
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Für den Vermerk. Leipzig, drei Verträge, unterschrieben, nicht im Bestand.",
+   "ar": "من أجل المحضر. لايبزيغ، ثلاثة عقود، موقّعة، غير موجودة في القائم.",
+   "start": 485.48,
+   "end": 493.16
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Und wenn er sie nicht findet?",
+   "ar": "وإن لم يجدها؟",
+   "start": 493.51,
+   "end": 495.67
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Dann hat das Programm drei Wochen vor dem Start keine Verträge in einer Stadt.",
+   "ar": "فسيكون البرنامج قبل ثلاثة أسابيع من البداية بلا عقود في مدينة.",
+   "start": 496.02,
+   "end": 501.7
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Und bis wann soll der Vermerk fertig sein?",
+   "ar": "وإلى متى يجب أن يكون المحضر جاهزاً؟",
+   "start": 502.05,
+   "end": 504.89
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Es gibt keine Frist. Also setze ich eine: Freitag, zwölf Uhr, unterschrieben.",
+   "ar": "لا يوجد موعد. لذا أضع موعداً: الجمعة، الثانية عشرة، موقّعاً.",
+   "start": 505.24,
+   "end": 511.48
+  },
+  {
+   "n": 115,
+   "speaker": "Jonas",
+   "en": "Das ist ein Problem.",
+   "ar": "هذه مشكلة.",
+   "start": 511.83,
+   "end": 513.99
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Das ist ein Befund. Probleme entstehen erst, wenn man sie löst, ohne sie zu nennen.",
+   "ar": "هذا نتيجة فحص. المشكلات تبدأ حين نحلها دون أن نسمّيها.",
+   "start": 514.34,
+   "end": 520.7
+  },
+  {
+   "n": 117,
+   "speaker": "Jonas",
+   "en": "Du redest plötzlich wie ein Prüfvermerk.",
+   "ar": "أنت تتكلمين فجأة كلغة محضر تدقيق.",
+   "start": 521.05,
+   "end": 523.97
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Ich rede wie jemand, der in neun Monaten unterschreiben muss.",
+   "ar": "أتحدث كمن عليها أن توقّع بعد تسعة أشهر.",
+   "start": 524.32,
+   "end": 528.72
+  },
+  {
+   "n": 119,
+   "speaker": "Jonas",
+   "en": "Und das ist der Unterschied zwischen uns beiden.",
+   "ar": "وهذا هو الفرق بيننا.",
+   "start": 529.07,
+   "end": 531.91
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Welcher?",
+   "ar": "أي فرق؟",
+   "start": 532.26,
+   "end": 533.38
+  },
+  {
+   "n": 121,
+   "speaker": "Jonas",
+   "en": "Ich hätte die Kiste aufgemacht und gehofft. Du machst sie auf und zählst.",
+   "ar": "كنت سأفتح الصندوق وأتمنى. وأنت تفتحينه وتعدّين.",
+   "start": 533.73,
+   "end": 538.81
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Jahre lang gehofft.",
+   "ar": "تمنيت طويلاً عامين كاملين.",
+   "start": 539.16,
+   "end": 541.88
+  },
+  {
+   "n": 123,
+   "speaker": "Jonas",
+   "en": "Ich weiß.",
+   "ar": "أعرف.",
+   "start": 542.23,
+   "end": 543.43
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Jetzt zähle ich.",
+   "ar": "الآن أعدّ.",
+   "start": 543.78,
+   "end": 545.66
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Dann zählen wir zusammen.",
+   "ar": "فلنعدّ معاً إذن.",
+   "start": 546.01,
+   "end": 548.05
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Im Bestand sind sieben Verträge. Für Leipzig: keiner.",
+   "ar": "في القائم سبعة عقود. ولايبزيغ: لا شيء.",
+   "start": 549.05,
+   "end": 553.45
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Die Verträge sind unterschrieben worden, aber sie liegen nicht in der Akte.",
+   "ar": "العقود وُقّعت، لكنها ليست في الملف.",
+   "start": 553.8,
+   "end": 558.72
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Anna sagt: In seinem Ordner heißt: nicht in unserem.",
+   "ar": "تقول آنا: في ملفه يعني: ليس في ملفنا.",
+   "start": 559.07,
+   "end": 563.67
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Sie sagt: Das ist ein Befund. Probleme entstehen erst, wenn man sie löst, ohne sie zu nennen.",
+   "ar": "تقول: هذه نتيجة فحص. المشكلات تبدأ حين نحلها دون أن نسمّيها.",
+   "start": 564.02,
+   "end": 571.58
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Der Vermerk bekommt eine Zeile: Leipzig, drei Verträge, unterschrieben, nicht im Bestand.",
+   "ar": "يحصل المحضر على سطر: لايبزيغ، ثلاثة عقود، موقّعة، غير موجودة في القائم.",
+   "start": 571.93,
+   "end": 580.41
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 581.41,
+   "end": 585.81
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Frage eins. Warum schreibt Anna einen Übergabevermerk?",
+   "ar": "السؤال الأول. لماذا تكتب آنا محضر تسليم؟",
+   "start": 586.16,
+   "end": 591.84
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Weil eine Bedingung, die niemand aufschreibt, keine Bedingung ist, sondern eine Hoffnung.",
+   "ar": "لأن الشرط الذي لا يكتبه أحد ليس شرطاً، بل أملاً.",
+   "start": 592.19,
+   "end": 598.75
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wie viele Verträge liegen im Bestand?",
+   "ar": "السؤال الثاني. كم عقداً في القائم؟",
+   "start": 599.1,
+   "end": 603.58
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Sieben. Vier für Dresden, drei für Hamburg, keiner für Leipzig.",
+   "ar": "سبعة. أربعة لدريسدن، وثلاثة لهامبورغ، ولا شيء لايبزيغ.",
+   "start": 603.93,
+   "end": 609.41
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Frage drei. Was heißt zur Auszahlung bringen?",
+   "ar": "السؤال الثالث. ماذا يعني «zur Auszahlung bringen»؟",
+   "start": 609.76,
+   "end": 614.32
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Auszahlen. Es ist ein Funktionsverbgefüge und klingt amtlich.",
+   "ar": "أن تصرف. إنه تركيب فعلي اسمي ويبدو رسمياً.",
+   "start": 614.67,
+   "end": 620.15
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Frage vier. Warum schreibt Anna den letzten Absatz wie ein Mensch?",
+   "ar": "السؤال الرابع. لماذا تكتب آنا الفقرة الأخيرة كلغة إنسان؟",
+   "start": 620.5,
+   "end": 626.06
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Weil dort die Bitte steht, und Bitten versteht man nur als Mensch.",
+   "ar": "لأن الطلب فيها، والطلبات لا يفهمها إلا الإنسان.",
+   "start": 626.41,
+   "end": 631.45
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Frage fünf. Was ist der Unterschied zwischen Anna und Jonas?",
+   "ar": "السؤال الخامس. ما الفرق بين آنا ويوناس؟",
+   "start": 631.8,
+   "end": 637.16
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Er hätte die Kiste aufgemacht und gehofft. Sie macht sie auf und zählt.",
+   "ar": "كان سيفتح الصندوق ويتمنى. وهي تفتحه وتعدّ.",
+   "start": 637.51,
+   "end": 643.43
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 644.43,
+   "end": 648.83
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "der Übergabevermerk — ein kurzes Dokument, das festhält, was übergeben wird.",
+   "ar": "محضر التسليم — مستند قصير يثبّت ما يجري تسليمه.",
+   "start": 649.18,
+   "end": 655.26
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "der Bestand — alles, was tatsächlich vorhanden ist.",
+   "ar": "القائم — كل ما هو موجود فعلاً.",
+   "start": 655.61,
+   "end": 660.21
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "der Mittelabruf — die Anforderung von Geld, das schon bewilligt ist.",
+   "ar": "طلب صرف الأموال — طلب المال الذي تمت الموافقة عليه مسبقاً.",
+   "start": 660.56,
+   "end": 666.48
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "der Verwendungsnachweis — der Beleg, dass das Geld richtig ausgegeben wurde.",
+   "ar": "إثبات الاستخدام — ما يثبت أن المال أُنفق بشكل صحيح.",
+   "start": 666.83,
+   "end": 672.91
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "die Vergabestelle — die Stelle, die Aufträge offiziell vergibt.",
+   "ar": "جهة المنح — الجهة التي تمنح العقود رسمياً.",
+   "start": 673.26,
+   "end": 679.38
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "zur Auszahlung bringen — auszahlen. Ein Funktionsverbgefüge.",
+   "ar": "«zur Auszahlung bringen» — أن تصرف. تركيب فعلي اسمي.",
+   "start": 679.73,
+   "end": 685.49
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "in Kenntnis setzen — informieren.",
+   "ar": "«in Kenntnis setzen» — أن تُعلم.",
+   "start": 685.84,
+   "end": 689.12
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "zur Verfügung stellen — geben oder bereitstellen.",
+   "ar": "«zur Verfügung stellen» — أن تمنح أو تهيّئ.",
+   "start": 689.47,
+   "end": 694.43
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "der Befund — das Ergebnis einer Prüfung, ohne Bewertung.",
+   "ar": "نتيجة الفحص — حصيلة التدقيق دون تقييم.",
+   "start": 694.78,
+   "end": 700.74
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "die Voraussetzung — was erfüllt sein muss, bevor etwas gilt.",
+   "ar": "الشرط المسبق — ما يجب توفره قبل أن يسري شيء.",
+   "start": 701.09,
+   "end": 706.09
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "kommissarisch — vorübergehend, ohne endgültige Bestellung.",
+   "ar": "بالوكالة — مؤقتاً ودون تعيين نهائي.",
+   "start": 706.44,
+   "end": 711.76
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "der Stellvertreter — wer eine Leitung vertritt, wenn sie fehlt.",
+   "ar": "النائب — من ينوب عن الإدارة في غيابها.",
+   "start": 712.11,
+   "end": 717.07
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "das Register — die Ebene der Sprache: amtlich, persönlich, ironisch.",
+   "ar": "المستوى اللغوي — طبقة اللغة: رسمية، شخصية، ساخرة.",
+   "start": 717.42,
+   "end": 724.86
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 725.86,
+   "end": 729.26
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt einen Satz amtlich und denselben Satz als Mensch.",
+   "ar": "المهمة الأولى: اكتبوا جملة باللغة الرسمية والجملة نفسها كلغة إنسان.",
+   "start": 729.61,
+   "end": 736.41
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt fünf Funktionsverbgefüge auf und dazu das einfache Verb.",
+   "ar": "المهمة الثانية: اكتبوا خمسة تراكيب فعلية اسمية ومعها الفعل البسيط.",
+   "start": 736.76,
+   "end": 744.12
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: bittet eine Person um etwas, mit Konjunktiv II und ohne Befehl.",
+   "ar": "المهمة الثالثة: اطلبوا من شخص شيئاً بصيغة الشرط الثاني ودون أمر.",
+   "start": 744.47,
+   "end": 752.11
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 752.46,
+   "end": 758.7
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: beschreibt den Unterschied zwischen Befund und Problem in zwei Sätzen.",
+   "ar": "المهمة الخامسة: صفوا الفرق بين نتيجة الفحص والمشكلة في جملتين.",
+   "start": 759.05,
+   "end": 766.73
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 767.08,
+   "end": 772.04
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 772.39,
+   "end": 777.75
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Das war «Die Übergabe», die erste Folge auf Niveau C2.",
+   "ar": "كانت هذه «التسليم»، الحلقة الأولى في المستوى المتقدم الثاني.",
+   "start": 778.75,
+   "end": 783.63
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge kommen die drei Teams zusammen, und keines arbeitet wie das andere.",
+   "ar": "في الحلقة القادمة تجتمع الفرق الثلاثة، ولا يعمل أي منها مثل الآخر.",
+   "start": 783.98,
+   "end": 790.38
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Anna muss einen Standard finden, den alle drei aushalten.",
+   "ar": "وعلى آنا أن تجد معياراً تتحمله الفرق الثلاثة.",
+   "start": 790.73,
+   "end": 794.97
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 795.32,
+   "end": 800.36
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 800.71,
+   "end": 806.59
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 806.94,
+   "end": 812.02
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 812.37,
+   "end": 816.93
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 817.28,
+   "end": 821.28
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 821.63,
+   "end": 826.87
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 827.22,
+   "end": 830.78
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 831.13,
+   "end": 834.65
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 174,
+  "ver": "1e78a534",
+  "prefix": "de-c2-ep01"
+ }
+}
