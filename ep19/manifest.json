@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep19",
+ "order": 19,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Die Bilanz",
+ "titleAr": "الحصيلة",
+ "durationSeconds": 752.16,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19636836,
+   "sha256": "8f809faa37ea0bebb21d65eaf2930654ce688f9926ce0936a0450e20f751b216"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13714867,
+   "sha256": "f07d3ff14c867f203d37a19d0a2496fdc450e6db6f32fc6bbd54461c1e700c52"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11123394,
+   "sha256": "087086ab84b2d6fa1c40fd1f44abf73d6f12eb06a24a3a54079d185f578bce7a"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 159,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 159,
+  "ver": "9dc5c7f6",
+  "prefix": "de-c2-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 16844,
+ "arVttSha256": "427cc865a78fffedc96fd478a8afb26f94dc6c8e842099413e28d84d0da834b6",
+ "arabicLatinLines": []
+}

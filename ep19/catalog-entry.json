@@ -1,0 +1,1328 @@
+{
+ "id": "de-c2-ep19",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 19,
+ "titleEn": "Die Bilanz",
+ "titleAr": "الحصيلة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 752.16,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep19/720.mp4",
+   "bytes": 19636836,
+   "producerVerified": false,
+   "sha256": "8f809faa37ea0bebb21d65eaf2930654ce688f9926ce0936a0450e20f751b216"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep19/480.mp4",
+   "bytes": 13714867,
+   "producerVerified": false,
+   "sha256": "f07d3ff14c867f203d37a19d0a2496fdc450e6db6f32fc6bbd54461c1e700c52"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep19/240.mp4",
+   "bytes": 11123394,
+   "producerVerified": false,
+   "sha256": "087086ab84b2d6fa1c40fd1f44abf73d6f12eb06a24a3a54079d185f578bce7a"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep19/ep19.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.44
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge neunzehn.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة التاسعة عشرة.",
+   "start": 7.79,
+   "end": 11.43
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Der Jahresbericht ist fällig. Vierzig Seiten, zwölf Abschnitte, und alles in Zahlen.",
+   "ar": "التقرير السنوي مستحق. أربعون صفحة، واثنا عشر قسماً، وكل ذلك بالأرقام.",
+   "start": 11.78,
+   "end": 18.58
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Bilanz».",
+   "ar": "القصة عنوانها «الحصيلة».",
+   "start": 18.93,
+   "end": 22.17
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um eine Vorlage, um drei Absätze, die nicht hineinpassen, und um die Frage, was Verdichtung bedeutet.",
+   "ar": "الأمر يتعلق بنموذج، وبثلاث فقرات لا تتناسب معه، وبسؤال: ماذا يعني التكثيف.",
+   "start": 22.52,
+   "end": 31.2
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir die Verdichtung: denselben Inhalt in weniger Sätzen, ohne dass etwas verloren geht.",
+   "ar": "في هذا المستوى نتمرن على التكثيف: المحتوى نفسه في جمل أقل دون أن يضيع شيء.",
+   "start": 31.55,
+   "end": 39.95
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 40.3,
+   "end": 45.7
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 46.05,
+   "end": 52.33
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 52.68,
+   "end": 58.12
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 59.12,
+   "end": 61.76
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Die Vorlage vom Ministerium. Vierzig Seiten, zwölf Abschnitte.",
+   "ar": "النموذج من الوزارة. أربعون صفحة، واثنا عشر قسماً.",
+   "start": 62.11,
+   "end": 68.07
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Und was steht in den zwölf Abschnitten?",
+   "ar": "وماذا في الأقسام الاثني عشر؟",
+   "start": 68.42,
+   "end": 71.06
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Zahlen. Ergebnis, Aufwand, Ertrag, Kennzahlen, Abweichungen.",
+   "ar": "أرقام. النتيجة، والجهد، والعائد، والمؤشرات، والانحرافات.",
+   "start": 71.41,
+   "end": 79.33
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Und Wirkung?",
+   "ar": "والأثر؟",
+   "start": 79.68,
+   "end": 81.12
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Abschnitt neun. Ein Absatz.",
+   "ar": "القسم التاسع. فقرة واحدة.",
+   "start": 81.47,
+   "end": 84.55
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Ein Absatz für das, wofür wir das Ganze machen.",
+   "ar": "فقرة واحدة لما نفعله كل هذا من أجله.",
+   "start": 84.9,
+   "end": 88.74
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Ein Absatz.",
+   "ar": "فقرة واحدة.",
+   "start": 89.09,
+   "end": 90.73
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Wie viele Seiten hat das Ministerium für die Zahlen?",
+   "ar": "وكم صفحة خصصتها الوزارة للأرقام؟",
+   "start": 91.08,
+   "end": 94.96
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Neununddreißig.",
+   "ar": "تسع وثلاثون.",
+   "start": 95.31,
+   "end": 97.43
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Dann schreibe ich vierzig Seiten Zahlen und einen Absatz, der alles trägt.",
+   "ar": "فسأكتب أربعين صفحة أرقام وفقرة تحمل كل شيء.",
+   "start": 97.78,
+   "end": 103.82
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "So funktioniert die Vorlage nicht.",
+   "ar": "النموذج لا يعمل هكذا.",
+   "start": 104.17,
+   "end": 106.89
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Ich weiß, wie die Vorlage funktioniert.",
+   "ar": "أعرف كيف يعمل النموذج.",
+   "start": 107.24,
+   "end": 110.0
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Und trotzdem?",
+   "ar": "ومع ذلك؟",
+   "start": 110.35,
+   "end": 111.87
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Und trotzdem. Weil der Absatz neun der einzige ist, den jemand im nächsten Jahr liest.",
+   "ar": "ومع ذلك. لأن الفقرة التاسعة هي الوحيدة التي سيقرؤها أحد العام القادم.",
+   "start": 112.22,
+   "end": 119.02
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Das ist eine Behauptung.",
+   "ar": "هذا ادعاء.",
+   "start": 119.37,
+   "end": 121.49
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Das ist eine Beobachtung. Frag mich, was ich vom Bericht des letzten Jahres behalten habe.",
+   "ar": "هذه ملاحظة. اسألني ماذا حفظت من تقرير العام الماضي.",
+   "start": 121.84,
+   "end": 128.32
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Was hast du behalten?",
+   "ar": "وماذا حفظت؟",
+   "start": 128.67,
+   "end": 130.71
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Einen Satz: In Hamburg fehlt eine zweite Kraft.",
+   "ar": "جملة واحدة: في هامبورغ ينقص شخص ثانٍ.",
+   "start": 131.06,
+   "end": 136.26
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Und die Zahlen?",
+   "ar": "والأرقام؟",
+   "start": 136.61,
+   "end": 138.41
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Keine.",
+   "ar": "لا شيء.",
+   "start": 138.76,
+   "end": 139.84
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Dann schreib den Absatz neun zuerst.",
+   "ar": "فاكتبي الفقرة التاسعة أولاً.",
+   "start": 140.19,
+   "end": 143.31
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Und danach die neununddreißig Seiten?",
+   "ar": "وبعدها التسع والثلاثين صفحة؟",
+   "start": 143.66,
+   "end": 146.54
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Danach die neununddreißig Seiten.",
+   "ar": "بعدها التسع والثلاثين صفحة.",
+   "start": 146.89,
+   "end": 149.65
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Vierzig Seiten, zwölf Abschnitte. Neununddreißig Seiten Zahlen, ein Absatz Wirkung.",
+   "ar": "أربعون صفحة، واثنا عشر قسماً. تسع وثلاثون صفحة أرقام، وفقرة واحدة للأثر.",
+   "start": 150.65,
+   "end": 158.49
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Abschnitt neun ist der einzige, den jemand im nächsten Jahr liest.",
+   "ar": "القسم التاسع هو الوحيد الذي سيقرؤه أحد العام القادم.",
+   "start": 158.84,
+   "end": 164.28
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Vom Bericht des letzten Jahres ist ein Satz geblieben: In Hamburg fehlt eine zweite Kraft.",
+   "ar": "من تقرير العام الماضي بقيت جملة: في هامبورغ ينقص شخص ثانٍ.",
+   "start": 164.63,
+   "end": 171.39
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Also schreibt sie den Absatz neun zuerst und die Zahlen danach.",
+   "ar": "فيكتب القسم التاسع أولاً، والأرقام بعده.",
+   "start": 171.74,
+   "end": 177.18
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 178.18,
+   "end": 180.5
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Absatz neun, erste Fassung. Lies vor.",
+   "ar": "القسم التاسع، المسودة الأولى. اقرئي.",
+   "start": 180.85,
+   "end": 185.05
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Das Programm hat im ersten Jahr dreihundertachtzig Menschen erreicht und zweihundertvierzehn gehalten.",
+   "ar": "وصل البرنامج في عامه الأول إلى ثلاثمئة وثمانين شخصاً، وأبقى مئتين وأربعة عشر.",
+   "start": 185.4,
+   "end": 192.68
+  },
+  {
+   "n": 41,
+   "speaker": "Jonas",
+   "en": "Das sind Zahlen. Absatz neun soll keine Zahlen haben.",
+   "ar": "هذه أرقام. القسم التاسع لا يجب أن يحتوي أرقاماً.",
+   "start": 193.03,
+   "end": 197.55
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Zweite Fassung: Menschen kommen mit einer Absicht und bleiben wegen einer Person.",
+   "ar": "المسودة الثانية: يأتي الناس بنيّة، ويبقون بسبب شخص.",
+   "start": 197.9,
+   "end": 204.54
+  },
+  {
+   "n": 43,
+   "speaker": "Jonas",
+   "en": "Das ist gut.",
+   "ar": "هذا جيد.",
+   "start": 204.89,
+   "end": 206.09
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Und das ist der Grund, warum es nicht in die Vorlage passt.",
+   "ar": "وهذا هو السبب في أنه لا يتناسب مع النموذج.",
+   "start": 206.44,
+   "end": 210.28
+  },
+  {
+   "n": 45,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 210.63,
+   "end": 211.79
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Weil es nicht prüfbar ist. Man kann es nicht nachrechnen.",
+   "ar": "لأنه غير قابل للتحقق. لا يمكن حسابه.",
+   "start": 212.14,
+   "end": 216.54
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Und trotzdem ist es wahr.",
+   "ar": "ومع ذلك هو صحيح.",
+   "start": 216.89,
+   "end": 219.09
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Und trotzdem ist es wahr. Der Bericht hat keinen Platz für Sätze, die wahr sind, aber nicht prüfbar.",
+   "ar": "ومع ذلك هو صحيح. والتقرير لا مكان فيه لجمل صحيحة لكنها غير قابلة للتحقق.",
+   "start": 219.44,
+   "end": 227.24
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Dann mach sie prüfbar.",
+   "ar": "فاجعليها قابلة للتحقق.",
+   "start": 227.59,
+   "end": 229.31
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Wie?",
+   "ar": "كيف؟",
+   "start": 229.66,
+   "end": 230.74
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Schreib dazu, wie du es weißt. Ein Satz, eine Quelle.",
+   "ar": "اكتبي معها كيف تعرفينها. جملة، ومصدر.",
+   "start": 231.09,
+   "end": 235.69
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Menschen kommen mit einer Absicht und bleiben wegen einer Person. Grundlage: hundertsechzig Abschlussgespräche.",
+   "ar": "يأتي الناس بنيّة ويبقون بسبب شخص. الأساس: مئة وستون مقابلة ختامية.",
+   "start": 236.04,
+   "end": 244.16
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Jetzt ist es prüfbar und wahr.",
+   "ar": "الآن هي قابلة للتحقق وصحيحة.",
+   "start": 244.51,
+   "end": 247.79
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Und was mache ich mit dem, was gar nicht passt?",
+   "ar": "وماذا أفعل بما لا يتناسب إطلاقاً؟",
+   "start": 248.14,
+   "end": 251.38
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Was passt nicht?",
+   "ar": "وما الذي لا يتناسب؟",
+   "start": 251.73,
+   "end": 253.69
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Dass Reuter gegangen ist. Dass zweiundsiebzig Plätze leer sind. Dass eine Zahl falsch war.",
+   "ar": "أن رويتر رحلت. وأن اثنين وسبعين مقعداً فارغة. وأن رقماً كان خاطئاً.",
+   "start": 254.04,
+   "end": 261.24
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Das passt in Abschnitt elf. Abweichungen.",
+   "ar": "هذا يناسب القسم الحادي عشر. الانحرافات.",
+   "start": 261.59,
+   "end": 265.47
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Abweichungen sind Zahlen, die nicht stimmen. Das hier sind Entscheidungen.",
+   "ar": "الانحرافات أرقام غير صحيحة. وهذا قرارات.",
+   "start": 265.82,
+   "end": 270.62
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Dann schreib es in Abschnitt elf und nenne es nicht Abweichung.",
+   "ar": "فاكتبيه في القسم الحادي عشر ولا تسميه انحرافاً.",
+   "start": 270.97,
+   "end": 275.65
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Man kann einen Abschnitt nicht umbenennen.",
+   "ar": "لا يمكن تغيير اسم قسم.",
+   "start": 276.0,
+   "end": 279.2
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Man kann es in Klammern schreiben.",
+   "ar": "يمكن كتابته بين قوسين.",
+   "start": 279.55,
+   "end": 282.15
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Das ist ein Trick.",
+   "ar": "هذه حيلة.",
+   "start": 282.5,
+   "end": 284.18
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Es ist der einzige Trick, den ich kenne, und er funktioniert seit zwanzig Jahren.",
+   "ar": "إنها الحيلة الوحيدة التي أعرفها، وهي تعمل منذ عشرين عاماً.",
+   "start": 284.53,
+   "end": 289.77
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Und Abschnitt zwölf? Der fehlt mir noch.",
+   "ar": "والقسم الثاني عشر؟ لا يزال ناقصاً.",
+   "start": 290.12,
+   "end": 293.72
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Empfehlungen. Drei Stück, an das Ministerium.",
+   "ar": "التوصيات. ثلاث، إلى الوزارة.",
+   "start": 294.07,
+   "end": 298.19
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Was empfehle ich?",
+   "ar": "وماذا أوصي؟",
+   "start": 298.54,
+   "end": 300.3
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Das musst du entscheiden. Und es sollte etwas sein, das sie nicht hören wollen.",
+   "ar": "هذا قرارك. ويجب أن يكون شيئاً لا يريدون سماعه.",
+   "start": 300.65,
+   "end": 305.77
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Dann empfehle ich weniger Städte.",
+   "ar": "إذاً أوصي بمدن أقل.",
+   "start": 306.12,
+   "end": 308.88
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Weniger?",
+   "ar": "أقل؟",
+   "start": 309.23,
+   "end": 310.43
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Weniger Städte, mehr Geld pro Stadt. Vier Städte mit drei Budgets sind vier halbe Programme.",
+   "ar": "مدن أقل، ومال أكثر لكل مدينة. أربع مدن بثلاث ميزانيات تعني أربعة برامج نصف.",
+   "start": 310.78,
+   "end": 319.02
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Das ist gegen den Plan des Ministeriums.",
+   "ar": "هذا ضد خطة الوزارة.",
+   "start": 319.37,
+   "end": 322.61
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Es ist gegen den Plan und für das Programm.",
+   "ar": "إنه ضد الخطة ولصالح البرنامج.",
+   "start": 322.96,
+   "end": 326.6
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Und die zweite Empfehlung?",
+   "ar": "والتوصية الثانية؟",
+   "start": 326.95,
+   "end": 329.15
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Eine zweite Kraft pro Stadt, dauerhaft, nicht projektweise.",
+   "ar": "شخص ثانٍ في كل مدينة، بشكل دائم، لا بمشروع.",
+   "start": 329.5,
+   "end": 334.1
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Und die dritte?",
+   "ar": "والثالثة؟",
+   "start": 334.45,
+   "end": 335.89
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Ein Zählverfahren, das für alle gilt, und ein Bericht, der es beschreibt.",
+   "ar": "إجراء عد ينطبق على الجميع، وتقرير يصفه.",
+   "start": 336.24,
+   "end": 341.84
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Menschen kommen mit einer Absicht und bleiben wegen einer Person.",
+   "ar": "يأتي الناس بنيّة ويبقون بسبب شخص.",
+   "start": 342.84,
+   "end": 347.52
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Der Satz ist wahr, aber nicht prüfbar. Also schreibt sie die Grundlage dazu: hundertsechzig Abschlussgespräche.",
+   "ar": "الجملة صحيحة لكنها غير قابلة للتحقق. فتكتب أساسها: مئة وستون مقابلة ختامية.",
+   "start": 347.87,
+   "end": 356.79
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Was nicht in die Vorlage passt: Reuters Abschied, die zweiundsiebzig leeren Plätze, die falsche Zahl.",
+   "ar": "ما لا يتناسب مع النموذج: رحيل رويتر، والاثنان والسبعون مقعداً الفارغة، والرقم الخاطئ.",
+   "start": 357.14,
+   "end": 365.58
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Das sind keine Abweichungen, das sind Entscheidungen.",
+   "ar": "هذه ليست انحرافات، بل قرارات.",
+   "start": 365.93,
+   "end": 369.69
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 370.69,
+   "end": 372.85
+  },
+  {
+   "n": 82,
+   "speaker": "Jonas",
+   "en": "Vierzehn Seiten. Und im Anhang vierzig.",
+   "ar": "أربع عشرة صفحة. وفي الملحق أربعون.",
+   "start": 373.2,
+   "end": 377.28
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Vierzehn Seiten, davon zwei Abschnitt neun.",
+   "ar": "أربع عشرة صفحة، منها صفحتان للقسم التاسع.",
+   "start": 377.63,
+   "end": 381.79
+  },
+  {
+   "n": 84,
+   "speaker": "Jonas",
+   "en": "Das ist gegen die Vorlage.",
+   "ar": "هذا مخالف للنموذج.",
+   "start": 382.14,
+   "end": 384.26
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Es ist innerhalb der Vorlage. Die Vorlage sagt nichts über die Länge von Abschnitt neun.",
+   "ar": "إنه داخل النموذج. النموذج لا يحدد طول القسم التاسع.",
+   "start": 384.61,
+   "end": 390.25
+  },
+  {
+   "n": 86,
+   "speaker": "Jonas",
+   "en": "Sie sagt: ein Absatz.",
+   "ar": "يقول: فقرة واحدة.",
+   "start": 390.6,
+   "end": 392.96
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Ein Absatz, zwei Seiten. Ein Absatz ist keine Länge, es ist eine Form.",
+   "ar": "فقرة، صفحتان. الفقرة ليست طولاً، بل شكلاً.",
+   "start": 393.31,
+   "end": 398.95
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Das wird jemand merken.",
+   "ar": "سيجد أحد ذلك.",
+   "start": 399.3,
+   "end": 401.34
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Dann hat er den Bericht gelesen. Das wäre neu.",
+   "ar": "فيكون قد قرأ التقرير. وهذا جديد.",
+   "start": 401.69,
+   "end": 405.21
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Und die drei Sätze, die nicht passen?",
+   "ar": "والجمل الثلاث التي لا تتناسب؟",
+   "start": 405.56,
+   "end": 408.52
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Stehen in Abschnitt elf, in Klammern, mit Datum.",
+   "ar": "في القسم الحادي عشر، بين قوسين، مع التاريخ.",
+   "start": 408.87,
+   "end": 412.99
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Lies mir den ersten vor.",
+   "ar": "اقرئي لي الأول.",
+   "start": 413.34,
+   "end": 415.22
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Eine Teamleiterin hat das Programm verlassen, weil sie nicht mehr die Erste war. (Anmerkung der Leitung.)",
+   "ar": "في هذا العام تركت قائدة فريق البرنامج لأنها لم تكن الأولى بعد. (ملاحظة الإدارة، دون تقييم.)",
+   "start": 415.57,
+   "end": 422.73
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Der Klammerzusatz rettet den Satz.",
+   "ar": "الإضافة بين القوسين تنقذ الجملة.",
+   "start": 423.08,
+   "end": 426.76
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Der Klammerzusatz sagt: Das ist meine Meinung, und ich stehe dazu.",
+   "ar": "الإضافة بين القوسين تقول: هذا رأيي، وأنا أتحمله.",
+   "start": 427.11,
+   "end": 432.35
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Und der zweite?",
+   "ar": "والثاني؟",
+   "start": 432.7,
+   "end": 434.54
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Zweiundsiebzig Plätze blieben im Jahr leer. Sie sind der Grund für die Vorstudie in München. (Anmerkung der Leitung.)",
+   "ar": "بقي اثنان وسبعون مقعداً فارغاً خلال العام. وهي سبب الدراسة الأولية في ميونيخ. (ملاحظة الإدارة.)",
+   "start": 434.89,
+   "end": 443.97
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Und der dritte?",
+   "ar": "والثالث؟",
+   "start": 444.32,
+   "end": 445.84
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Eine gemeldete Zahl war falsch und wurde auf eigenen Hinweis berichtigt. (Anmerkung der Leitung.)",
+   "ar": "رقم مُبلَّغ عنه كان خاطئاً وصُحح بناءً على إشارة منّا. (ملاحظة الإدارة.)",
+   "start": 446.19,
+   "end": 452.99
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Der dritte ist der wichtigste.",
+   "ar": "الثالث هو الأهم.",
+   "start": 453.34,
+   "end": 455.82
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 456.17,
+   "end": 457.25
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Weil er sagt: Wir melden unsere Fehler selbst. Und weil das im nächsten Jahr niemand mehr bestreiten kann.",
+   "ar": "لأنه يقول: نبلّغ بأخطائنا بأنفسنا. ولأن أحداً لا يستطيع نفي ذلك بعد عام.",
+   "start": 457.6,
+   "end": 465.24
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Und wenn sie die Klammern streichen?",
+   "ar": "وإن حذفوا الأقواس؟",
+   "start": 465.59,
+   "end": 467.87
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Dann steht der Satz ohne Bewertung da. Das ist auch in Ordnung.",
+   "ar": "فتبقى الجملة دون تقييم. وهذا مقبول أيضاً.",
+   "start": 468.22,
+   "end": 472.94
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Es ist nicht dasselbe.",
+   "ar": "ليس الشيء نفسه.",
+   "start": 473.29,
+   "end": 475.57
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Und wann geht der Bericht raus?",
+   "ar": "ومتى يُرسل التقرير؟",
+   "start": 475.92,
+   "end": 477.92
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Freitag. Um zwölf.",
+   "ar": "الجمعة. في الثانية عشرة.",
+   "start": 478.27,
+   "end": 480.51
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Und wenn sie die Empfehlung ablehnen?",
+   "ar": "وإن رفضوا التوصية؟",
+   "start": 480.86,
+   "end": 483.5
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Dann steht sie im Bericht, und in einem Jahr steht sie wieder drin.",
+   "ar": "فتبقى في التقرير، وتبقى فيه بعد عام أيضاً.",
+   "start": 483.85,
+   "end": 488.25
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "So lange?",
+   "ar": "كل هذه المدة؟",
+   "start": 488.6,
+   "end": 489.92
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Empfehlungen verschwinden nicht. Sie werden nur nicht gelesen.",
+   "ar": "التوصيات لا تختفي. بل لا تُقرأ فقط.",
+   "start": 490.27,
+   "end": 494.31
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Nein. Aber es ist mehr als nichts.",
+   "ar": "لا. لكنه أكثر من لا شيء.",
+   "start": 494.66,
+   "end": 497.9
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Vierzehn Seiten, davon zwei für Abschnitt neun, und vierzig Seiten im Anhang.",
+   "ar": "أربع عشرة صفحة، منها اثنتان للقسم التاسع، وأربعون في الملحق.",
+   "start": 498.9,
+   "end": 505.62
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Ein Absatz ist keine Länge, es ist eine Form.",
+   "ar": "الفقرة ليست طولاً، بل شكلاً.",
+   "start": 505.97,
+   "end": 510.37
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Die drei Sätze stehen in Abschnitt elf, in Klammern, mit Datum und dem Zusatz: Anmerkung der Leitung.",
+   "ar": "الجمل الثلاث في القسم الحادي عشر، بين قوسين، بالتاريخ وبإضافة: ملاحظة الإدارة.",
+   "start": 510.72,
+   "end": 518.76
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Eine gemeldete Zahl war falsch und wurde auf eigenen Hinweis berichtigt.",
+   "ar": "رقم مُبلَّغ عنه كان خاطئاً وصُحح بناءً على إشارة منّا.",
+   "start": 519.11,
+   "end": 524.35
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 525.35,
+   "end": 529.63
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Frage eins. Wie viele Seiten hat die Vorlage, und wie viele Seiten Wirkung?",
+   "ar": "السؤال الأول. كم صفحة في النموذج، وكم صفحة للأثر؟",
+   "start": 529.98,
+   "end": 536.66
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Vierzig Seiten, davon ein Absatz für die Wirkung.",
+   "ar": "أربعون صفحة، منها فقرة واحدة للأثر.",
+   "start": 537.01,
+   "end": 541.17
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Frage zwei. Warum passt der Satz über die Menschen nicht in die Vorlage?",
+   "ar": "السؤال الثاني. ولماذا لا تتناسب جملة الناس مع النموذج؟",
+   "start": 541.52,
+   "end": 547.76
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Weil er wahr, aber nicht prüfbar ist.",
+   "ar": "لأنها صحيحة لكنها غير قابلة للتحقق.",
+   "start": 548.11,
+   "end": 551.19
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Frage drei. Wie macht Anna ihn prüfbar?",
+   "ar": "السؤال الثالث. وكيف تجعلها قابلة للتحقق؟",
+   "start": 551.54,
+   "end": 555.66
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Sie nennt die Grundlage: hundertsechzig Abschlussgespräche.",
+   "ar": "بذكر الأساس: مئة وستون مقابلة ختامية.",
+   "start": 556.01,
+   "end": 560.93
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Frage vier. Wohin schreibt sie die drei Sätze, die nicht passen?",
+   "ar": "السؤال الرابع. وأين تكتب الجمل الثلاث غير المتناسبة؟",
+   "start": 561.28,
+   "end": 566.76
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "In Abschnitt elf, in Klammern, mit dem Zusatz: Anmerkung der Leitung.",
+   "ar": "في القسم الحادي عشر، بين قوسين، مع إضافة: ملاحظة الإدارة.",
+   "start": 567.11,
+   "end": 572.87
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Frage fünf. Warum ist der dritte Satz der wichtigste?",
+   "ar": "السؤال الخامس. ولماذا الجملة الثالثة هي الأهم؟",
+   "start": 573.22,
+   "end": 578.14
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Weil sie sagt: Wir melden unsere Fehler selbst.",
+   "ar": "لأنها تقول: نبلّغ بأخطائنا بأنفسنا.",
+   "start": 578.49,
+   "end": 582.09
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 583.09,
+   "end": 587.13
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "die Bilanz — die Zusammenfassung am Ende eines Zeitraums.",
+   "ar": "الحصيلة — الخلاصة في نهاية فترة.",
+   "start": 587.48,
+   "end": 592.84
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "das Ergebnis — was am Ende herauskommt.",
+   "ar": "النتيجة — ما يخرج في النهاية.",
+   "start": 593.19,
+   "end": 597.19
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "die Wirkung — was eine Maßnahme bei Menschen auslöst.",
+   "ar": "الأثر — ما يحدثه إجراء عند الناس.",
+   "start": 597.54,
+   "end": 602.14
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "der Aufwand — was man einsetzt: Zeit, Geld, Arbeit.",
+   "ar": "الجهد — ما يُستثمر: وقتاً ومالاً وعملاً.",
+   "start": 602.49,
+   "end": 608.13
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "der Ertrag — was dabei herauskommt, gemessen.",
+   "ar": "العائد — ما ينتج عن ذلك، مقاساً.",
+   "start": 608.48,
+   "end": 612.6
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "die Empfehlung — was man anderen nahelegt.",
+   "ar": "التوصية — ما يُقترح على الآخرين.",
+   "start": 612.95,
+   "end": 616.91
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "die Verdichtung — derselbe Inhalt in weniger Sätzen.",
+   "ar": "التكثيف — المحتوى نفسه في جمل أقل.",
+   "start": 617.26,
+   "end": 621.82
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "prüfbar — so, dass ein anderer es nachrechnen kann.",
+   "ar": "قابل للتحقق — بحيث يستطيع آخر حسابه.",
+   "start": 622.17,
+   "end": 626.61
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "die Grundlage — worauf eine Aussage beruht.",
+   "ar": "الأساس — ما تستند إليه عبارة.",
+   "start": 626.96,
+   "end": 631.16
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "die Abweichung — der Unterschied zum Plan.",
+   "ar": "الانحراف — الفرق عن الخطة.",
+   "start": 631.51,
+   "end": 635.11
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "die Klammer — das Zeichen, das eine Anmerkung einschließt.",
+   "ar": "القوسان — العلامة التي تحصر ملاحظة.",
+   "start": 635.46,
+   "end": 640.02
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "bestreiten — sagen, dass etwas nicht stimmt.",
+   "ar": "ينفي — يقول إن شيئاً غير صحيح.",
+   "start": 640.37,
+   "end": 644.93
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 645.93,
+   "end": 649.25
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: verdichtet einen Absatz von fünf Sätzen auf zwei, ohne etwas zu verlieren.",
+   "ar": "المهمة الأولى: كثفوا فقرة من خمس جمل إلى جملتين دون فقدان شيء.",
+   "start": 649.6,
+   "end": 656.48
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt einen Satz, der wahr, aber nicht prüfbar ist, und dazu die Grundlage.",
+   "ar": "المهمة الثانية: اكتبوا جملة صحيحة لكنها غير قابلة للتحقق، ومعها الأساس.",
+   "start": 656.83,
+   "end": 664.63
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt drei Anmerkungen in Klammern zu einem Bericht.",
+   "ar": "المهمة الثالثة: اكتبوا ثلاث ملاحظات بين قوسين لتقرير.",
+   "start": 664.98,
+   "end": 670.54
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 670.89,
+   "end": 676.37
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: schreibt den einen Satz, den jemand von eurem Jahr behalten soll.",
+   "ar": "المهمة الخامسة: اكتبوا الجملة الواحدة التي تريدون أن يحفظها أحد عن عامكم.",
+   "start": 676.72,
+   "end": 683.24
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 683.59,
+   "end": 688.59
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 688.94,
+   "end": 694.02
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Das war «Die Bilanz», die neunzehnte Folge auf Niveau C2.",
+   "ar": "كانت هذه «الحصيلة»، الحلقة التاسعة عشرة في المستوى المتقدم الثاني.",
+   "start": 695.02,
+   "end": 700.9
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge ist es die letzte. Anna übergibt das Programm, und die Reihe endet.",
+   "ar": "في الحلقة القادمة تكون الأخيرة. تسلّم آنا البرنامج، وتنتهي السلسلة.",
+   "start": 701.25,
+   "end": 707.81
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Und der Satz aus der letzten C1-Folge kommt zurück.",
+   "ar": "وتعود الجملة من آخر حلقة في المستوى المتقدم الأول.",
+   "start": 708.16,
+   "end": 712.56
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 712.91,
+   "end": 717.95
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 718.3,
+   "end": 724.62
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 724.97,
+   "end": 729.37
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 729.72,
+   "end": 734.24
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 734.59,
+   "end": 738.19
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 738.54,
+   "end": 744.02
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 744.37,
+   "end": 748.29
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 748.64,
+   "end": 752.16
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 159,
+  "ver": "9dc5c7f6",
+  "prefix": "de-c2-ep19"
+ }
+}
