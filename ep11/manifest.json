@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep11",
+ "order": 11,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Der Fehler im Bericht",
+ "titleAr": "الخطأ في التقرير",
+ "durationSeconds": 780.89,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20679252,
+   "sha256": "c8eb5c8a33207d59a04579c5c6e04f5b9ce3cfe053f596905b7d46ad24211b2c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14336457,
+   "sha256": "7f4724aac97756e3fe564abecc5169fb33b9bc664fb8b26819395907ed822853"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11577118,
+   "sha256": "da90d56594e4c839c5dd4af377d98a8a7f72da5d17f7c226bbaecf6680a1c8a3"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 170,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 170,
+  "ver": "ae8337f9",
+  "prefix": "de-c2-ep11"
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 16972,
+ "arVttSha256": "908b109a4ae9d1c9e5178f33fc85afff3aee6733811bf1aef07663074ea3547e",
+ "arabicLatinLines": []
+}

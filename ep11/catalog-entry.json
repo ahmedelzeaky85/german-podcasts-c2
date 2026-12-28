@@ -1,0 +1,1416 @@
+{
+ "id": "de-c2-ep11",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 11,
+ "titleEn": "Der Fehler im Bericht",
+ "titleAr": "الخطأ في التقرير",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 780.89,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep11/720.mp4",
+   "bytes": 20679252,
+   "producerVerified": false,
+   "sha256": "c8eb5c8a33207d59a04579c5c6e04f5b9ce3cfe053f596905b7d46ad24211b2c"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep11/480.mp4",
+   "bytes": 14336457,
+   "producerVerified": false,
+   "sha256": "7f4724aac97756e3fe564abecc5169fb33b9bc664fb8b26819395907ed822853"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep11/240.mp4",
+   "bytes": 11577118,
+   "producerVerified": false,
+   "sha256": "da90d56594e4c839c5dd4af377d98a8a7f72da5d17f7c226bbaecf6680a1c8a3"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep11/ep11.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.96
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge elf.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة الحادية عشرة.",
+   "start": 7.31,
+   "end": 11.07
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "In der Akte des Ministeriums steht eine Zahl, die Anna unterschrieben hat. Und die Zahl ist falsch.",
+   "ar": "في ملف الوزارة رقم وقّعته آنا. والرقم خاطئ.",
+   "start": 11.42,
+   "end": 18.3
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der Fehler im Bericht».",
+   "ar": "القصة عنوانها «الخطأ في التقرير».",
+   "start": 18.65,
+   "end": 22.05
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um zwölf doppelte Namen, um zwei Berichtigungen und um einen Vorgang, der keiner werden sollte.",
+   "ar": "الأمر يتعلق باثني عشر اسماً مكرراً، وتصحيحين، وإجراء كان يُفترض ألا يصبح إجراءً.",
+   "start": 22.4,
+   "end": 31.08
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir Ursache und Folge: dadurch dass, infolgedessen, daraus folgt.",
+   "ar": "في هذا المستوى نتمرن على السبب والنتيجة: «dadurch dass» و«infolgedessen» و«daraus folgt».",
+   "start": 31.43,
+   "end": 39.67
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 40.02,
+   "end": 45.34
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 45.69,
+   "end": 52.37
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 52.72,
+   "end": 58.56
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 59.56,
+   "end": 62.12
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Ich habe die Liste aus Hamburg noch einmal gelesen. Zwölf Namen kommen zweimal vor.",
+   "ar": "قرأت قائمة هامبورغ مرة أخرى. اثنا عشر اسماً تظهر مرتين.",
+   "start": 62.47,
+   "end": 68.99
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Zweimal?",
+   "ar": "مرتين؟",
+   "start": 69.34,
+   "end": 70.66
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Zwei Adressen, eine Person. Wer sich mit beiden anmeldet, wird zweimal gezählt.",
+   "ar": "عنوانان، وشخص واحد. من يسجل بالاثنين يُحسب مرتين.",
+   "start": 71.01,
+   "end": 77.45
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Und das steht so in unserer Tabelle?",
+   "ar": "وهذا مكتوب هكذا في جدولنا؟",
+   "start": 77.8,
+   "end": 80.4
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Das steht so in unserer Tabelle, und unsere Tabelle steht im Bericht.",
+   "ar": "هذا مكتوب في جدولنا، وجدولنا مذكور في التقرير.",
+   "start": 80.75,
+   "end": 86.27
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Wie viele sind es wirklich?",
+   "ar": "وكم العدد الحقيقي؟",
+   "start": 86.62,
+   "end": 89.06
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Achtundsiebzig gemeldet, sechsundsechzig Personen.",
+   "ar": "ثمانية وسبعون مُبلَّغاً، وستة وستون شخصاً.",
+   "start": 89.41,
+   "end": 93.77
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Dann ist die Summe nicht zweihundertvierzehn, sondern zweihundertzwei.",
+   "ar": "إذاً المجموع ليس مئتين وأربعة عشر، بل مئتين واثنين.",
+   "start": 94.12,
+   "end": 99.28
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Zweihundertzwei.",
+   "ar": "مئتان واثنان.",
+   "start": 99.63,
+   "end": 101.55
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Und das steht in der Akte des Ministeriums.",
+   "ar": "وهذا مكتوب في ملف الوزارة.",
+   "start": 101.9,
+   "end": 104.98
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Mit deiner Unterschrift.",
+   "ar": "بتوقيعك.",
+   "start": 105.33,
+   "end": 107.33
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Mit meiner Unterschrift.",
+   "ar": "بتوقيعي.",
+   "start": 107.68,
+   "end": 109.84
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Was machen wir?",
+   "ar": "وماذا نفعل؟",
+   "start": 110.19,
+   "end": 111.43
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Wir melden es.",
+   "ar": "نبلّغ به.",
+   "start": 111.78,
+   "end": 113.38
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Es ist die zweite Korrektur in drei Wochen.",
+   "ar": "إنه التصحيح الثاني في ثلاثة أسابيع.",
+   "start": 113.73,
+   "end": 117.41
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Ich weiß.",
+   "ar": "أعرف.",
+   "start": 117.76,
+   "end": 119.16
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Beim ersten Mal war es eine Bereinigung. Beim zweiten Mal ist es ein Muster.",
+   "ar": "في المرة الأولى كان تصحيحاً. وفي الثانية يصبح نمطاً.",
+   "start": 119.51,
+   "end": 125.75
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Dann ist es ein Muster, das stimmt.",
+   "ar": "فهو نمط صحيح.",
+   "start": 126.1,
+   "end": 128.86
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Und wenn wir warten, bis es jemand anders findet?",
+   "ar": "وإن انتظرنا حتى يجده غيرنا؟",
+   "start": 129.21,
+   "end": 132.37
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Dann ist es kein Fehler mehr. Dann ist es eine falsche Angabe.",
+   "ar": "فحينها لا يكون خطأً. بل يكون بياناً كاذباً.",
+   "start": 132.72,
+   "end": 137.36
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Der Unterschied ist juristisch.",
+   "ar": "الفرق قانوني.",
+   "start": 137.71,
+   "end": 140.35
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Der Unterschied ist auch menschlich.",
+   "ar": "الفرق إنساني أيضاً.",
+   "start": 140.7,
+   "end": 143.14
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Wie hast du es gemerkt?",
+   "ar": "وكيف لاحظتِ ذلك؟",
+   "start": 143.49,
+   "end": 145.37
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Ich habe die Liste gelesen, weil ich sie nicht verstanden habe.",
+   "ar": "قرأت القائمة لأنني لم أفهمها.",
+   "start": 145.72,
+   "end": 149.8
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 150.15,
+   "end": 151.35
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Dann habe ich zwei Namen gesehen, die ich kenne. Beide zweimal.",
+   "ar": "ثم رأيت اسمين أعرفهما. كلاهما مرتين.",
+   "start": 151.7,
+   "end": 157.62
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Und dann hast du weitergezählt.",
+   "ar": "ثم واصلت العد.",
+   "start": 157.97,
+   "end": 160.17
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Dann habe ich weitergezählt, und bei zwölf war ich sicher.",
+   "ar": "ثم واصلت العد، وعند الثاني عشر كنت متأكدة.",
+   "start": 160.52,
+   "end": 165.36
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Zwölf Namen kommen in der Hamburger Liste zweimal vor: zwei Adressen, eine Person.",
+   "ar": "اثنا عشر اسماً تظهر مرتين في قائمة هامبورغ: عنوانان وشخص واحد.",
+   "start": 166.36,
+   "end": 172.6
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Achtundsiebzig gemeldet, sechsundsechzig Personen. Die Summe ist zweihundertzwei, nicht zweihundertvierzehn.",
+   "ar": "ثمانية وسبعون مُبلَّغاً، وستة وستون شخصاً. والمجموع مئتان واثنان لا مئتان وأربعة عشر.",
+   "start": 172.95,
+   "end": 181.39
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Die Zahl steht mit Annas Unterschrift in der Akte des Ministeriums.",
+   "ar": "الرقم مكتوب بتوقيع آنا في ملف الوزارة.",
+   "start": 181.74,
+   "end": 186.86
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Beim ersten Mal war es eine Bereinigung. Beim zweiten Mal ist es ein Muster.",
+   "ar": "في المرة الأولى كان تصحيحاً. وفي الثانية يصبح نمطاً.",
+   "start": 187.21,
+   "end": 193.05
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Ein Fehler, den man selbst meldet, ist ein Vorgang. Ein Fehler, den andere finden, ist eine falsche Angabe.",
+   "ar": "الخطأ الذي يبلّغ به المرء نفسه إجراء. والخطأ الذي يجده غيره بيان كاذب.",
+   "start": 193.4,
+   "end": 201.0
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 202.0,
+   "end": 203.92
+  },
+  {
+   "n": 45,
+   "speaker": "Jonas",
+   "en": "Wie schreibst du es?",
+   "ar": "وكيف تكتبينه؟",
+   "start": 204.27,
+   "end": 206.15
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Kurz. Drei Absätze: was falsch ist, warum es falsch ist, was jetzt gilt.",
+   "ar": "باختصار. ثلاث فقرات: ما هو خطأ، ولماذا هو خطأ، وما هو الصحيح الآن.",
+   "start": 206.5,
+   "end": 213.58
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Und die Ursache?",
+   "ar": "والسبب؟",
+   "start": 213.93,
+   "end": 215.57
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Dadurch dass zwei Anmeldeadressen möglich sind, wurden zwölf Personen doppelt erfasst.",
+   "ar": "بسبب السماح بعنواني تسجيل، سُجّل اثنا عشر شخصاً مرتين.",
+   "start": 215.92,
+   "end": 222.28
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Und die Folge?",
+   "ar": "والنتيجة؟",
+   "start": 222.63,
+   "end": 223.95
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Infolgedessen ist die gemeldete Zahl um zwölf zu hoch. Daraus folgt eine Summe von zweihundertzwei.",
+   "ar": "وبناءً عليه فإن الرقم المبلَّغ عنه أعلى باثني عشر. ومن ذلك مجموع مئتين واثنين.",
+   "start": 224.3,
+   "end": 232.14
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Und die Maßnahme?",
+   "ar": "والإجراء؟",
+   "start": 232.49,
+   "end": 234.29
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Ab dem nächsten Monat wird jede Person nur einmal erfasst, geprüft über den Namen.",
+   "ar": "من الشهر القادم يُسجَّل كل شخص مرة واحدة، ويُتحقق عبر الاسم.",
+   "start": 234.64,
+   "end": 240.88
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Wer prüft?",
+   "ar": "ومن يتحقق؟",
+   "start": 241.23,
+   "end": 242.95
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Hamburg selbst. Nicht wir.",
+   "ar": "هامبورغ نفسها. لا نحن.",
+   "start": 243.3,
+   "end": 245.82
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Warum nicht wir?",
+   "ar": "ولماذا لا نحن؟",
+   "start": 246.17,
+   "end": 248.05
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Weil Kontrolle, die von oben kommt, die Zahlen nicht besser macht. Sie macht sie vorsichtiger.",
+   "ar": "لأن الرقابة الآتية من الأعلى لا تحسّن الأرقام. بل تجعلها أكثر حذراً.",
+   "start": 248.4,
+   "end": 254.4
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Und wenn Hamburg es nicht macht?",
+   "ar": "وإن لم تفعل هامبورغ ذلك؟",
+   "start": 254.75,
+   "end": 257.11
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Dann steht es im nächsten Bericht, mit Datum.",
+   "ar": "فيُكتب في التقرير القادم، مع التاريخ.",
+   "start": 257.46,
+   "end": 260.86
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Das ist eine Drohung mit Papier.",
+   "ar": "هذا تهديد بالورق.",
+   "start": 261.21,
+   "end": 263.97
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Es ist eine Zusage mit Papier.",
+   "ar": "هذا وعد بالورق.",
+   "start": 264.32,
+   "end": 266.96
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Und das Ministerium?",
+   "ar": "والوزارة؟",
+   "start": 267.31,
+   "end": 269.11
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Ich rufe vorher an. Ich will nicht, dass es sie überrascht.",
+   "ar": "سأتصل أولاً. لا أريد أن يفاجئهم.",
+   "start": 269.46,
+   "end": 273.18
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Sie werden fragen, wie das passieren konnte.",
+   "ar": "سيسألون كيف حدث ذلك.",
+   "start": 273.53,
+   "end": 276.81
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Und ich antworte: dadurch dass wir eine Zahl gemeldet haben, bevor wir sie verstanden hatten.",
+   "ar": "وسأجيب: لأننا أبلغنا برقم قبل أن نفهمه.",
+   "start": 277.16,
+   "end": 284.0
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Das ist die ehrlichste Antwort, die du geben kannst.",
+   "ar": "هذا أصدق جواب تستطيعين تقديمه.",
+   "start": 284.35,
+   "end": 287.95
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Es ist auch die unangenehmste.",
+   "ar": "وهو أيضاً أكثرها إزعاجاً.",
+   "start": 288.3,
+   "end": 290.66
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Und wenn sie einen Vermerk verlangen?",
+   "ar": "وإن طلبوا مذكرة؟",
+   "start": 291.01,
+   "end": 293.85
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Dann schreibe ich den Vermerk. Mit Datum, mit Namen, mit Unterschrift.",
+   "ar": "فسأكتب المذكرة. بالتاريخ، وبالاسم، وبالتوقيع.",
+   "start": 294.2,
+   "end": 299.24
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Du unterschreibst deinen eigenen Fehler.",
+   "ar": "أنت توقّعين خطأك أنت.",
+   "start": 299.59,
+   "end": 302.87
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Ich unterschreibe, dass ich ihn gefunden habe.",
+   "ar": "أوقّع أنني وجدته.",
+   "start": 303.22,
+   "end": 306.9
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Und wenn sie fragen, wer schuld ist?",
+   "ar": "وإن سألوا من المذنب؟",
+   "start": 307.25,
+   "end": 309.89
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Dann sage ich: Ich. Und dann sage ich, warum das nicht die ganze Antwort ist.",
+   "ar": "فسأقول: أنا. ثم أقول لماذا ليس هذا الجواب كله.",
+   "start": 310.24,
+   "end": 315.64
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Und die ganze Antwort?",
+   "ar": "والجواب الكامل؟",
+   "start": 315.99,
+   "end": 318.03
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Wir haben ein Verfahren gebaut, das doppelte Namen zulässt. Ich habe es unterschrieben.",
+   "ar": "بنينا إجراءً يسمح بالأسماء المكررة. وأنا وقعته.",
+   "start": 318.38,
+   "end": 323.98
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Also ist es ein Systemfehler?",
+   "ar": "إذاً هو خطأ نظام؟",
+   "start": 324.33,
+   "end": 326.93
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Es ist ein Systemfehler, den eine Person hätte sehen können. Und die Person war ich.",
+   "ar": "إنه خطأ نظام كان يمكن لشخص أن يراه. وذلك الشخص كنت أنا.",
+   "start": 327.28,
+   "end": 334.44
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Das ist die Antwort, die niemand hören will.",
+   "ar": "هذا جواب لا يريد أحد سماعه.",
+   "start": 334.79,
+   "end": 338.11
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Es ist die Antwort, die ich geben kann.",
+   "ar": "إنه الجواب الذي أستطيع تقديمه.",
+   "start": 338.46,
+   "end": 341.06
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Der Berichtigung hat drei Absätze: was falsch ist, warum es falsch ist, was jetzt gilt.",
+   "ar": "للتصحيح ثلاث فقرات: ما هو خطأ، ولماذا هو خطأ، وما هو الصحيح الآن.",
+   "start": 342.06,
+   "end": 349.1
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Dadurch dass zwei Anmeldeadressen möglich sind, wurden zwölf Personen doppelt erfasst.",
+   "ar": "بسبب السماح بعنواني تسجيل سُجّل اثنا عشر شخصاً مرتين.",
+   "start": 349.45,
+   "end": 355.97
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Infolgedessen ist die gemeldete Zahl um zwölf zu hoch. Daraus folgt eine Summe von zweihundertzwei.",
+   "ar": "وبناءً عليه الرقم أعلى باثني عشر، ومن ذلك مجموع مئتين واثنين.",
+   "start": 356.32,
+   "end": 364.92
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Ab dem nächsten Monat wird jede Person nur einmal erfasst, geprüft über den Namen.",
+   "ar": "من الشهر القادم يُسجَّل كل شخص مرة واحدة، ويُتحقق عبر الاسم.",
+   "start": 365.27,
+   "end": 371.55
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Kontrolle, die von oben kommt, macht die Zahlen nicht besser, sondern vorsichtiger.",
+   "ar": "الرقابة من الأعلى لا تحسّن الأرقام، بل تجعلها أكثر حذراً.",
+   "start": 371.9,
+   "end": 377.78
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 378.78,
+   "end": 380.62
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Und? Wie war das Gespräch?",
+   "ar": "وكيف كان الحديث؟",
+   "start": 380.97,
+   "end": 383.21
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Zehn Minuten. Sie waren ruhig, und das war schlimmer als ärgerlich.",
+   "ar": "عشر دقائق. كانوا هادئين، وكان ذلك أسوأ من الغضب.",
+   "start": 383.56,
+   "end": 389.88
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Was haben sie gesagt?",
+   "ar": "وماذا قالوا؟",
+   "start": 390.23,
+   "end": 391.95
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Sie sagen, es sei die zweite Berichtigung, und sie fragen, ob es eine dritte geben wird.",
+   "ar": "يقولون إنه التصحيح الثاني، ويسألون إن كان سيكون هناك ثالث.",
+   "start": 392.3,
+   "end": 398.66
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Und deine Antwort?",
+   "ar": "وجوابك؟",
+   "start": 399.01,
+   "end": 401.05
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ich sage: Nein. Und ich sage, warum ich es nicht garantieren kann.",
+   "ar": "قلت: لا. وقلت أيضاً لماذا لا أستطيع الضمان.",
+   "start": 401.4,
+   "end": 406.0
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Das ist mutig und unklug.",
+   "ar": "هذا شجاع وغير حكيم.",
+   "start": 406.35,
+   "end": 409.27
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Es ist das Einzige, was ich sagen kann, ohne zu lügen.",
+   "ar": "إنه الشيء الوحيد الذي أستطيع قوله دون كذب.",
+   "start": 409.62,
+   "end": 413.3
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Und was verlangen sie?",
+   "ar": "وماذا يطلبون؟",
+   "start": 413.65,
+   "end": 415.49
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Eine Beschreibung des Zählverfahrens. Zwei Seiten, für alle drei Städte.",
+   "ar": "وصفاً لإجراء العد. صفحتان، للمدن الثلاث.",
+   "start": 415.84,
+   "end": 421.88
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Das hättest du vor einem Jahr gebraucht.",
+   "ar": "كنت تحتاجين ذلك قبل عام.",
+   "start": 422.23,
+   "end": 424.95
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Ich hätte es vor einem Jahr nicht schreiben können.",
+   "ar": "لم أكن أستطيع كتابته قبل عام.",
+   "start": 425.3,
+   "end": 428.7
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Warum nicht?",
+   "ar": "ولماذا؟",
+   "start": 429.05,
+   "end": 430.45
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Weil ich damals noch dachte, Zahlen seien Tatsachen.",
+   "ar": "لأنني كنت أظن أن الأرقام وقائع.",
+   "start": 430.8,
+   "end": 434.76
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Und jetzt?",
+   "ar": "والآن؟",
+   "start": 435.11,
+   "end": 436.31
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Jetzt weiß ich, dass Zahlen Behauptungen sind, die man prüfen kann.",
+   "ar": "الآن أعرف أن الأرقام دعاوى يمكن فحصها.",
+   "start": 436.66,
+   "end": 441.74
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Und wer prüft sie?",
+   "ar": "ومن يفحصها؟",
+   "start": 442.09,
+   "end": 444.01
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Der, der sie liest. Deshalb müssen sie prüfbar sein.",
+   "ar": "من يقرؤها. ولهذا يجب أن تكون قابلة للفحص.",
+   "start": 444.36,
+   "end": 448.92
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Und die zwei Seiten?",
+   "ar": "والصفحتان؟",
+   "start": 449.27,
+   "end": 450.99
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Ich schreibe sie heute. Und ich schicke sie mit der Berichtigung zusammen.",
+   "ar": "سأكتبهما اليوم. وسأرسلهما مع التصحيح.",
+   "start": 451.34,
+   "end": 456.02
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Zusammen ist besser als einzeln.",
+   "ar": "معاً أفضل من منفصلين.",
+   "start": 456.37,
+   "end": 459.37
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Zusammen ist ein Vorgang. Einzeln sind es zwei Fehler.",
+   "ar": "معاً إجراء واحد. ومنفصلين خطآن.",
+   "start": 459.72,
+   "end": 464.36
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Und der Vorgang ist abgeschlossen?",
+   "ar": "وهل أُغلق الإجراء؟",
+   "start": 464.71,
+   "end": 467.83
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Der Vorgang ist abgeschlossen, wenn sie ihn abgeschlossen haben.",
+   "ar": "يُغلق حين يغلقونه هم.",
+   "start": 468.18,
+   "end": 472.9
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Und bis dahin?",
+   "ar": "وحتى ذلك الحين؟",
+   "start": 473.25,
+   "end": 475.01
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Bis dahin steht er offen, und ich sage es jedem, der fragt.",
+   "ar": "حتى ذلك الحين يبقى مفتوحاً، وأقول ذلك لكل من يسأل.",
+   "start": 475.36,
+   "end": 479.8
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Das ist der Unterschied zu vor zwei Jahren.",
+   "ar": "هذا هو الفرق عن العامين الماضيين.",
+   "start": 480.15,
+   "end": 483.43
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Der Unterschied ist ein Satz, den ich jetzt sagen kann.",
+   "ar": "الفرق جملة أستطيع قولها الآن.",
+   "start": 483.78,
+   "end": 487.5
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Welcher?",
+   "ar": "وما هي؟",
+   "start": 487.85,
+   "end": 489.09
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Der Fehler ist meiner.",
+   "ar": "الخطأ خطأي.",
+   "start": 489.44,
+   "end": 491.6
+  },
+  {
+   "n": 115,
+   "speaker": "Jonas",
+   "en": "Sag ihn noch einmal.",
+   "ar": "قوليها مرة أخرى.",
+   "start": 491.95,
+   "end": 493.79
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Der Fehler ist meiner, und ich habe ihn gemeldet.",
+   "ar": "الخطأ خطأي، وقد أبلغت به.",
+   "start": 494.14,
+   "end": 497.54
+  },
+  {
+   "n": 117,
+   "speaker": "Jonas",
+   "en": "Und die Zahlen im nächsten Quartal?",
+   "ar": "وأرقام الربع القادم؟",
+   "start": 497.89,
+   "end": 500.53
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Die werden kleiner sein, und sie werden stimmen.",
+   "ar": "ستكون أصغر، وستكون صحيحة.",
+   "start": 500.88,
+   "end": 504.16
+  },
+  {
+   "n": 119,
+   "speaker": "Jonas",
+   "en": "Und wenn sie fragen, warum sie so klein sind?",
+   "ar": "وإن سألوا لماذا هي صغيرة هكذا؟",
+   "start": 504.51,
+   "end": 507.71
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Dann zeige ich das Zählverfahren. Zwei Seiten, und jeder kann es nachrechnen.",
+   "ar": "فأعرض إجراء العد. صفحتان، ويستطيع كل أحد حسابه.",
+   "start": 508.06,
+   "end": 513.54
+  },
+  {
+   "n": 121,
+   "speaker": "Jonas",
+   "en": "Und wenn es jemand nachrechnet und etwas anderes herauskommt?",
+   "ar": "وإن حسبه أحد وخرج بنتيجة مختلفة؟",
+   "start": 513.89,
+   "end": 517.89
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Dann hat er recht, und ich habe einen Fehler mehr gefunden, bevor es jemand anders tut.",
+   "ar": "فيكون هو على حق، وأكون قد وجدت خطأً آخر قبل أن يجده غيري.",
+   "start": 518.24,
+   "end": 524.4
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Die zweite Berichtigung ist unterwegs, mit einer Beschreibung des Zählverfahrens.",
+   "ar": "التصحيح الثاني في الطريق، ومعه وصف لإجراء العد.",
+   "start": 525.4,
+   "end": 531.44
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Das Ministerium fragt, ob es eine dritte geben wird. Anna sagt: Nein, und sie sagt, warum sie es nicht garantieren kann.",
+   "ar": "تسأل الوزارة إن كان سيكون هناك ثالث. تقول آنا: لا، وتقول لماذا لا تضمن ذلك.",
+   "start": 531.79,
+   "end": 540.67
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Zahlen sind Behauptungen, die man prüfen kann.",
+   "ar": "الأرقام دعاوى يمكن فحصها.",
+   "start": 541.02,
+   "end": 544.66
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Zusammen ist ein Vorgang. Einzeln sind es zwei Fehler.",
+   "ar": "معاً إجراء واحد. ومنفصلين خطآن.",
+   "start": 545.01,
+   "end": 549.81
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Der Fehler ist meiner, und ich habe ihn gemeldet.",
+   "ar": "الخطأ خطأي، وقد أبلغت به.",
+   "start": 550.16,
+   "end": 554.12
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 555.12,
+   "end": 559.8
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Frage eins. Was ist in der Hamburger Liste falsch?",
+   "ar": "السؤال الأول. ما الخطأ في قائمة هامبورغ؟",
+   "start": 560.15,
+   "end": 564.75
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Zwölf Namen kommen zweimal vor: zwei Adressen, eine Person.",
+   "ar": "اثنا عشر اسماً تظهر مرتين: عنوانان وشخص واحد.",
+   "start": 565.1,
+   "end": 570.62
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wie hoch ist die richtige Summe?",
+   "ar": "السؤال الثاني. وكم المجموع الصحيح؟",
+   "start": 570.97,
+   "end": 575.25
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Zweihundertzwei statt zweihundertvierzehn.",
+   "ar": "مئتان واثنان بدل مئتين وأربعة عشر.",
+   "start": 575.6,
+   "end": 579.52
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Frage drei. Warum meldet Anna es selbst?",
+   "ar": "السؤال الثالث. لماذا تبلّغ آنا بنفسها؟",
+   "start": 579.87,
+   "end": 583.87
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Weil es sonst keine Berichtigung ist, sondern eine falsche Angabe.",
+   "ar": "لأنه ليس تصحيحاً حينها، بل بياناً كاذباً.",
+   "start": 584.22,
+   "end": 588.7
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Frage vier. Wer prüft künftig die Zahlen?",
+   "ar": "السؤال الرابع. ومن سيفحص الأرقام مستقبلاً؟",
+   "start": 589.05,
+   "end": 593.57
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Hamburg selbst, über den Namen. Nicht die Leitung.",
+   "ar": "هامبورغ نفسها، عبر الاسم. لا الإدارة.",
+   "start": 593.92,
+   "end": 598.48
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Frage fünf. Was verlangt das Ministerium?",
+   "ar": "السؤال الخامس. وماذا تطلب الوزارة؟",
+   "start": 598.83,
+   "end": 602.75
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Eine Beschreibung des Zählverfahrens, zwei Seiten für alle drei Städte.",
+   "ar": "وصفاً لإجراء العد، صفحتين للمدن الثلاث.",
+   "start": 603.1,
+   "end": 608.86
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 609.86,
+   "end": 613.78
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "die Feststellung — das Ergebnis einer Prüfung, sachlich formuliert.",
+   "ar": "الاستنتاج — نتيجة فحص مصاغة موضوعياً.",
+   "start": 614.13,
+   "end": 619.61
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "der Prüfvermerk — die kurze schriftliche Notiz einer Prüfung.",
+   "ar": "ملاحظة التدقيق — المذكرة الخطية القصيرة لفحص.",
+   "start": 619.96,
+   "end": 625.12
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "die Berichtigung — die Korrektur einer gemeldeten Angabe.",
+   "ar": "التصحيح — تعديل بيان مُبلَّغ عنه.",
+   "start": 625.47,
+   "end": 630.19
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "die Haftung — die Verantwortung für einen Schaden.",
+   "ar": "المسؤولية — تحمل تبعة ضرر.",
+   "start": 630.54,
+   "end": 634.78
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "der Vorgang — ein Fall, der offiziell bearbeitet wird.",
+   "ar": "الإجراء — حالة تُعالج رسمياً.",
+   "start": 635.13,
+   "end": 640.17
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "dadurch dass — nennt die Ursache in einem Nebensatz.",
+   "ar": "«dadurch dass» — يذكر السبب في جملة فرعية.",
+   "start": 640.52,
+   "end": 645.08
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "infolgedessen — als Folge davon.",
+   "ar": "«infolgedessen» — نتيجة لذلك.",
+   "start": 645.43,
+   "end": 648.75
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "daraus folgt — das ergibt sich logisch.",
+   "ar": "«daraus folgt» — ويستنتج من ذلك.",
+   "start": 649.1,
+   "end": 652.7
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "doppelt erfassen — dieselbe Person zweimal zählen.",
+   "ar": "يسجل مرتين — يعد الشخص نفسه مرتين.",
+   "start": 653.05,
+   "end": 657.89
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "prüfbar — so, dass ein anderer es nachvollziehen kann.",
+   "ar": "قابل للفحص — بحيث يستطيع آخر تتبعه.",
+   "start": 658.24,
+   "end": 663.08
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "garantieren — mit Sicherheit versprechen.",
+   "ar": "يضمن — يوعد بيقين.",
+   "start": 663.43,
+   "end": 667.07
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "abgeschlossen — zu Ende bearbeitet.",
+   "ar": "مغلق — منتهٍ معالجته.",
+   "start": 667.42,
+   "end": 670.9
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 671.9,
+   "end": 675.3
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt drei Ursache-Folge-Sätze mit dadurch dass und infolgedessen.",
+   "ar": "المهمة الأولى: اكتبوا ثلاث جمل سبب ونتيجة بـ «dadurch dass» و«infolgedessen».",
+   "start": 675.65,
+   "end": 684.13
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt eine Berichtigung in drei Absätzen zu einer falschen Zahl.",
+   "ar": "المهمة الثانية: اكتبوا تصحيحاً في ثلاث فقرات لرقم خاطئ.",
+   "start": 684.48,
+   "end": 691.64
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: beschreibt in zwei Sätzen ein Zählverfahren, das ein Fremder nachmachen könnte.",
+   "ar": "المهمة الثالثة: صفوا في جملتين إجراء عد يستطيع غريب تنفيذه.",
+   "start": 691.99,
+   "end": 699.03
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 699.38,
+   "end": 704.82
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: schreibt den Satz, mit dem ihr einen eigenen Fehler meldet, ohne sich zu entschuldigen.",
+   "ar": "المهمة الخامسة: اكتبوا الجملة التي تبلّغون بها عن خطأ لكم دون اعتذار.",
+   "start": 705.17,
+   "end": 712.77
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 713.12,
+   "end": 718.32
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 718.67,
+   "end": 723.31
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Das war «Der Fehler im Bericht», die elfte Folge auf Niveau C2.",
+   "ar": "كانت هذه «الخطأ في التقرير»، الحلقة الحادية عشرة في المستوى المتقدم الثاني.",
+   "start": 724.31,
+   "end": 730.19
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge kündigt ein Teamleiter drei Wochen vor der Eröffnung.",
+   "ar": "في الحلقة القادمة يستقيل قائد فريق قبل ثلاثة أسابيع من الافتتاح.",
+   "start": 730.54,
+   "end": 735.18
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Und Anna merkt, dass Halten nicht dasselbe ist wie Festhalten.",
+   "ar": "وتدرك آنا أن الإبقاء ليس هو التمسك.",
+   "start": 735.53,
+   "end": 740.77
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 741.12,
+   "end": 746.52
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 746.87,
+   "end": 752.59
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 752.94,
+   "end": 757.78
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 758.13,
+   "end": 762.69
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 763.04,
+   "end": 766.96
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 767.31,
+   "end": 773.07
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 773.42,
+   "end": 776.66
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 777.01,
+   "end": 780.89
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 170,
+  "ver": "ae8337f9",
+  "prefix": "de-c2-ep11"
+ }
+}
