@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep17",
+ "order": 17,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Das Gespräch zu zweit",
+ "titleAr": "حديث بين اثنين",
+ "durationSeconds": 742.32,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19679609,
+   "sha256": "7d226790aa592009f9f3606cc82297602aecbdb5ace4e4e431ef4221add4e733"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13654904,
+   "sha256": "e298f025c43a3d2c9dc4269aed35429828f8cef300808901d8a1e8acf2cad2ff"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10939762,
+   "sha256": "f543bfd4c7792341aa1f8bae3103630cfbbe951bb418fe546c2014f55f601ca3"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 187,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 187,
+  "ver": "0ffeeaed",
+  "prefix": "de-c2-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 17041,
+ "arVttSha256": "7a95e8d26217de409fd7f8981e707352d412b9cc092ec62043c652994393e6a4",
+ "arabicLatinLines": []
+}
