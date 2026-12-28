@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep13",
+ "order": 13,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Der Anruf um drei",
+ "titleAr": "المكالمة في الثالثة",
+ "durationSeconds": 781.81,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20465294,
+   "sha256": "ce77530233baa4cab2e686fa4f517ec27d3d6818772be69bfca2b3029fc6a2ab"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14204228,
+   "sha256": "67f757d8169beff45add418e196d328a2d08b4b5be8cdda6019ab6d2bdb0ace1"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11438303,
+   "sha256": "aa401274b096d04d3a32897526e0c7ca0aca03328395d163fd2751400f9199a2"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 178,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 178,
+  "ver": "859036a6",
+  "prefix": "de-c2-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 17733,
+ "arVttSha256": "82076dee1e29807e3af6e3c451e693b94554c0d678ba42b7074a706d3fa1c62a",
+ "arabicLatinLines": []
+}

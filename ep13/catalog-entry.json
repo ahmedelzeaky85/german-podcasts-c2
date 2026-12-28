@@ -1,0 +1,1480 @@
+{
+ "id": "de-c2-ep13",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 13,
+ "titleEn": "Der Anruf um drei",
+ "titleAr": "المكالمة في الثالثة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 781.81,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep13/720.mp4",
+   "bytes": 20465294,
+   "producerVerified": false,
+   "sha256": "ce77530233baa4cab2e686fa4f517ec27d3d6818772be69bfca2b3029fc6a2ab"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep13/480.mp4",
+   "bytes": 14204228,
+   "producerVerified": false,
+   "sha256": "67f757d8169beff45add418e196d328a2d08b4b5be8cdda6019ab6d2bdb0ace1"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep13/240.mp4",
+   "bytes": 11438303,
+   "producerVerified": false,
+   "sha256": "aa401274b096d04d3a32897526e0c7ca0aca03328395d163fd2751400f9199a2"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep13/ep13.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.96
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge dreizehn.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة الثالثة عشرة.",
+   "start": 7.31,
+   "end": 10.99
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Um drei Uhr nachts klingelt das Telefon. In Hamburg sind die Räume zu, und um neun kommen vierzig Leute.",
+   "ar": "في الثالثة فجراً يرن الهاتف. في هامبورغ الغرف مغلقة، وفي التاسعة يأتي أربعون شخصاً.",
+   "start": 11.34,
+   "end": 18.54
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der Anruf um drei».",
+   "ar": "القصة عنوانها «المكالمة في الثالثة».",
+   "start": 18.89,
+   "end": 22.21
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um sechs Stunden, um drei Möglichkeiten und um einen Satz, der in der Nacht gilt.",
+   "ar": "الأمر يتعلق بست ساعات، وثلاثة احتمالات، وجملة تسري في الليل.",
+   "start": 22.56,
+   "end": 29.2
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir kurze Sätze unter Druck und die Partizipien als Attribut: die abgeschlossenen Räume.",
+   "ar": "في هذا المستوى نتمرن على الجمل القصيرة تحت الضغط وعلى اسم الفاعل والمفعول كصفة: الغرف المغلقة.",
+   "start": 29.55,
+   "end": 38.35
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 38.7,
+   "end": 43.9
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 44.25,
+   "end": 51.01
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 51.36,
+   "end": 57.64
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 58.64,
+   "end": 61.08
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Anna. Es ist drei. Die Räume in Hamburg sind zu.",
+   "ar": "آنا. الساعة ثلاث. غرف هامبورغ مغلقة.",
+   "start": 61.43,
+   "end": 65.87
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Wie zu?",
+   "ar": "كيف مغلقة؟",
+   "start": 66.22,
+   "end": 67.3
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Abgeschlossen. Der Vermieter hat die Schlösser getauscht.",
+   "ar": "مقفلة. المالك غيّر الأقفال.",
+   "start": 67.65,
+   "end": 71.41
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 71.76,
+   "end": 72.92
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Mietstreit. Seit sechs Wochen. Wir wussten es nicht.",
+   "ar": "نزاع إيجار. منذ ستة أسابيع. ولم نكن نعرف.",
+   "start": 73.27,
+   "end": 78.15
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Und der Strom?",
+   "ar": "والكهرباء؟",
+   "start": 78.5,
+   "end": 80.14
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Auch abgestellt. Der ausgefallene Strom ist gemeldet.",
+   "ar": "مقطوعة أيضاً. انقطاع الكهرباء مُبلَّغ عنه.",
+   "start": 80.49,
+   "end": 84.45
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Wer hat angerufen?",
+   "ar": "ومن اتصل؟",
+   "start": 84.8,
+   "end": 87.04
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Below. Er steht vor der Tür. Er hat die wartenden Teilnehmer gesehen.",
+   "ar": "بلوف. يقف أمام الباب. ورأى المشاركين المنتظرين.",
+   "start": 87.39,
+   "end": 92.87
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Um drei Uhr nachts?",
+   "ar": "في الثالثة فجراً؟",
+   "start": 93.22,
+   "end": 95.3
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Zwei sind schon da. Sie wollten früh sein.",
+   "ar": "اثنان موجودان بالفعل. أرادا أن يكونا مبكرين.",
+   "start": 95.65,
+   "end": 99.29
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Wie viele kommen um neun?",
+   "ar": "وكم سيأتي في التاسعة؟",
+   "start": 99.64,
+   "end": 102.28
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Vierzig. Angemeldet sind achtundvierzig.",
+   "ar": "أربعون. والمسجلون ثمانية وأربعون.",
+   "start": 102.63,
+   "end": 106.43
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Sechs Stunden.",
+   "ar": "ست ساعات.",
+   "start": 106.78,
+   "end": 108.46
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Sechs Stunden und zwanzig Minuten.",
+   "ar": "ست ساعات وعشرون دقيقة.",
+   "start": 108.81,
+   "end": 111.97
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Okay. Ich stehe auf.",
+   "ar": "حسناً. سأنهض.",
+   "start": 112.32,
+   "end": 114.96
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Ich auch.",
+   "ar": "وأنا أيضاً.",
+   "start": 115.31,
+   "end": 116.63
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Sag Below, er soll nichts versprechen.",
+   "ar": "قل لبلوف ألا يوعد بشيء.",
+   "start": 116.98,
+   "end": 120.06
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 120.41,
+   "end": 121.61
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Weil wir noch nichts wissen. Und ein Versprechen, das wir zurücknehmen, kostet mehr als Schweigen.",
+   "ar": "لأننا لا نعرف شيئاً بعد. والوعد الذي نتراجع عنه أغلى من الصمت.",
+   "start": 121.96,
+   "end": 128.08
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Und was sagen wir den zwei, die schon da sind?",
+   "ar": "وماذا نقول للاثنين الموجودين؟",
+   "start": 128.43,
+   "end": 131.63
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Die Wahrheit. In zwei Sätzen. Und einen Kaffee.",
+   "ar": "الحقيقة. في جملتين. وقهوة.",
+   "start": 131.98,
+   "end": 136.58
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Und wenn sie fragen, ob der Kurs stattfindet?",
+   "ar": "وإن سألا هل الدورة ستُعقد؟",
+   "start": 136.93,
+   "end": 140.65
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Dann sagst du: Wir arbeiten daran.",
+   "ar": "فقول: نحن نعمل على ذلك.",
+   "start": 141.0,
+   "end": 144.44
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Das ist keine Antwort.",
+   "ar": "هذا ليس جواباً.",
+   "start": 144.79,
+   "end": 146.83
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Es ist die einzige, die heute Nacht stimmt.",
+   "ar": "إنه الجواب الوحيد الصحيح هذه الليلة.",
+   "start": 147.18,
+   "end": 150.74
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Und wenn sie nach Hause fahren wollen?",
+   "ar": "وإن أرادا العودة إلى البيت؟",
+   "start": 151.09,
+   "end": 153.73
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Dann sagen wir ihnen, dass sie ihr Geld zurückbekommen. Sofort, ohne Formular.",
+   "ar": "فنقول لهما إنهما سيستعيدان أموالهما. فوراً، ودون استمارة.",
+   "start": 154.08,
+   "end": 159.76
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Um drei Uhr nachts: Die Räume in Hamburg sind abgeschlossen, der Strom ist abgestellt.",
+   "ar": "في الثالثة فجراً: غرف هامبورغ مقفلة، والكهرباء مقطوعة.",
+   "start": 160.76,
+   "end": 167.56
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Der Vermieter hat die Schlösser getauscht. Mietstreit seit sechs Wochen.",
+   "ar": "المالك غيّر الأقفال. نزاع إيجار منذ ستة أسابيع.",
+   "start": 167.91,
+   "end": 173.03
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Um neun kommen vierzig Leute. Es bleiben sechs Stunden und zwanzig Minuten.",
+   "ar": "في التاسعة يأتي أربعون شخصاً. ويبقى ست ساعات وعشرون دقيقة.",
+   "start": 173.38,
+   "end": 180.18
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Anna sagt: Sag Below, er soll nichts versprechen.",
+   "ar": "تقول آنا: قل لبلوف ألا يوعد بشيء.",
+   "start": 180.53,
+   "end": 184.49
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Ein Versprechen, das man zurücknimmt, kostet mehr als Schweigen.",
+   "ar": "الوعد الذي يُتراجع عنه أغلى من الصمت.",
+   "start": 184.84,
+   "end": 189.6
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 190.6,
+   "end": 192.84
+  },
+  {
+   "n": 45,
+   "speaker": "Jonas",
+   "en": "Vier Uhr. Was wissen wir sicher?",
+   "ar": "الرابعة. وما نعرفه بيقين؟",
+   "start": 193.19,
+   "end": 196.27
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Die Räume sind zu. Der Strom ist aus. Der Vermieter antwortet nicht.",
+   "ar": "الغرف مغلقة. والكهرباء مقطوعة. والمالك لا يجيب.",
+   "start": 196.62,
+   "end": 202.42
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Und was wissen wir nicht?",
+   "ar": "وما لا نعرفه؟",
+   "start": 202.77,
+   "end": 204.81
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Ob er morgen früh aufmacht. Ob es ein Irrtum ist. Ob es sechs Wochen so bleibt.",
+   "ar": "هل يفتح غداً صباحاً. هل هو خطأ. هل يبقى الأمر ستة أسابيع.",
+   "start": 205.16,
+   "end": 211.48
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Drei Möglichkeiten.",
+   "ar": "ثلاثة احتمالات.",
+   "start": 211.83,
+   "end": 213.91
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Erstens: absagen. Vierzig Leute bekommen eine Mail um sieben.",
+   "ar": "أولاً: الإلغاء. أربعون شخصاً يتلقون رسالة في السابعة.",
+   "start": 214.26,
+   "end": 220.06
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Das kostet uns den ganzen Tag und einen Teil des Rufs.",
+   "ar": "يكلفنا اليوم كله وجزءاً من السمعة.",
+   "start": 220.41,
+   "end": 224.61
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Zweitens: wir warten. Und um neun stehen vierzig Leute vor einer verschlossenen Tür.",
+   "ar": "ثانياً: ننتظر. وفي التاسعة يقف أربعون أمام باب مقفل.",
+   "start": 224.96,
+   "end": 231.76
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Das kostet mehr.",
+   "ar": "هذا يكلّف أكثر.",
+   "start": 232.11,
+   "end": 233.87
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Drittens: wir finden einen anderen Raum. Bis neun.",
+   "ar": "ثالثاً: نجد غرفة أخرى. حتى التاسعة.",
+   "start": 234.22,
+   "end": 238.42
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Fünf Stunden. An einem Samstag.",
+   "ar": "خمس ساعات. في يوم سبت.",
+   "start": 238.77,
+   "end": 242.37
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "An einem Samstag ist es leichter, nicht schwerer. Bibliotheken, Cafés, Vereine.",
+   "ar": "في السبت يكون أسهل، لا أصعب. المكتبات، والمقاهي، والجمعيات.",
+   "start": 242.72,
+   "end": 249.52
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Wie viele Leute kennst du in Hamburg?",
+   "ar": "كم شخصاً تعرف في هامبورغ؟",
+   "start": 249.87,
+   "end": 253.51
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Ich kenne niemanden. Du kennst vier.",
+   "ar": "أنا لا أعرف أحداً. أنت تعرف أربعة.",
+   "start": 253.86,
+   "end": 257.02
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Zwei davon schlafen.",
+   "ar": "اثنان منهم نائمان.",
+   "start": 257.37,
+   "end": 259.57
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Dann ruf die anderen zwei an.",
+   "ar": "فاتصل بالاثنين الآخرين.",
+   "start": 259.92,
+   "end": 262.32
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Um vier Uhr morgens?",
+   "ar": "في الرابعة فجراً؟",
+   "start": 262.67,
+   "end": 264.95
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Um vier Uhr morgens ist jeder wach, der eine Tür hat, die nicht aufgeht.",
+   "ar": "في الرابعة فجراً كل من لديه باب لا يُفتح مستيقظ.",
+   "start": 265.3,
+   "end": 270.5
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Und wer ruft an?",
+   "ar": "ومن يتصل؟",
+   "start": 270.85,
+   "end": 272.57
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Du. Ich fahre hin.",
+   "ar": "أنت. وأنا أذهب.",
+   "start": 272.92,
+   "end": 275.04
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Ich fahre. Du rufst an.",
+   "ar": "أنا أذهب. وأنت تتصلين.",
+   "start": 275.39,
+   "end": 278.27
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 278.62,
+   "end": 279.9
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Weil du besser sprichst, und ich besser vor einer Tür stehe.",
+   "ar": "لأنك تتحدثين أفضل، وأنا أقف أمام باب أفضل.",
+   "start": 280.25,
+   "end": 284.25
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Gut. Dann fährst du.",
+   "ar": "حسناً. فاذهب أنت.",
+   "start": 284.6,
+   "end": 286.68
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Und die drei Möglichkeiten?",
+   "ar": "والاحتمالات الثلاثة؟",
+   "start": 287.03,
+   "end": 289.31
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Die dritte. Und wenn sie bis sieben nicht klappt, die erste.",
+   "ar": "الثالث. وإن لم ينجح حتى السابعة، فالأول.",
+   "start": 289.66,
+   "end": 293.7
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Und die zweite?",
+   "ar": "والثاني؟",
+   "start": 294.05,
+   "end": 295.41
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Die zweite ist keine Möglichkeit. Die zweite ist das, was passiert, wenn wir nichts tun.",
+   "ar": "الثاني ليس احتمالاً. الثاني هو ما يحدث إن لم نفعل شيئاً.",
+   "start": 295.76,
+   "end": 301.76
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Um vier Uhr morgens denkst du in Sätzen.",
+   "ar": "في الرابعة صباحاً تفكرين بجمل كاملة.",
+   "start": 302.11,
+   "end": 305.75
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Um vier Uhr morgens habe ich keine Zeit für alles andere.",
+   "ar": "في الرابعة صباحاً لا وقت لديّ لغير ذلك.",
+   "start": 306.1,
+   "end": 310.38
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Was ist der Satz für heute Nacht?",
+   "ar": "وما جملة هذه الليلة؟",
+   "start": 310.73,
+   "end": 313.25
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Es gibt jetzt keine Lösung. Es gibt nur die nächste Handlung.",
+   "ar": "لا يوجد حل الآن. يوجد فقط الفعل التالي.",
+   "start": 313.6,
+   "end": 318.04
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Und die übernächste?",
+   "ar": "والذي بعده؟",
+   "start": 318.39,
+   "end": 320.31
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Die kommt, wenn die erste getan ist.",
+   "ar": "يأتي حين يُنجز الأول.",
+   "start": 320.66,
+   "end": 323.42
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Ich fahre jetzt los.",
+   "ar": "سأتحرك الآن.",
+   "start": 323.77,
+   "end": 325.85
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Nimm die Liste mit. Und einen Kaffee für die zwei.",
+   "ar": "خذ القائمة. وقهوة للاثنين.",
+   "start": 326.2,
+   "end": 329.52
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 329.87,
+   "end": 331.19
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Ich rufe in der Bibliothek an. Und danach bei der Stadt.",
+   "ar": "سأتصل بالمكتبة. ثم بالبلدية.",
+   "start": 331.54,
+   "end": 336.06
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Bei der Stadt? Um vier?",
+   "ar": "بالبلدية؟ في الرابعة؟",
+   "start": 336.41,
+   "end": 339.13
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Die hat einen Bereitschaftsdienst. Und einen Saal, den niemand um vier benutzt.",
+   "ar": "لديها خدمة جاهزية. وقاعة لا يستخدمها أحد في الرابعة.",
+   "start": 339.48,
+   "end": 344.68
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Das ist ein guter Gedanke.",
+   "ar": "هذه فكرة جيدة.",
+   "start": 345.03,
+   "end": 347.23
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Es ist der einzige, den ich habe.",
+   "ar": "إنها الفكرة الوحيدة لديّ.",
+   "start": 347.58,
+   "end": 350.1
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Drei Möglichkeiten: absagen, warten, oder bis neun einen anderen Raum finden.",
+   "ar": "ثلاثة احتمالات: الإلغاء، أو الانتظار، أو إيجاد غرفة أخرى حتى التاسعة.",
+   "start": 351.1,
+   "end": 357.82
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Warten ist keine Möglichkeit. Warten ist, was passiert, wenn man nichts tut.",
+   "ar": "الانتظار ليس احتمالاً. الانتظار هو ما يحدث إن لم يفعل المرء شيئاً.",
+   "start": 358.17,
+   "end": 364.29
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Jonas fährt hin, Anna ruft an: du sprichst besser, ich stehe besser vor einer Tür.",
+   "ar": "يذهب يوناس، وتتصل آنا: أنت تتحدثين أفضل، وأنا أقف أمام باب أفضل.",
+   "start": 364.64,
+   "end": 371.6
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Um drei Uhr nachts gibt es keine Lösung, nur die nächste Handlung.",
+   "ar": "في الثالثة فجراً لا يوجد حل، بل الفعل التالي فقط.",
+   "start": 371.95,
+   "end": 376.91
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Die abgeschlossenen Räume, der ausgefallene Strom, die wartenden Teilnehmer.",
+   "ar": "الغرف المغلقة، والكهرباء المقطوعة، والمشاركون المنتظرون.",
+   "start": 377.26,
+   "end": 383.26
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 384.26,
+   "end": 386.14
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Sieben Uhr. Wir haben einen Raum.",
+   "ar": "السابعة. لدينا غرفة.",
+   "start": 386.49,
+   "end": 389.69
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Wo?",
+   "ar": "وأين؟",
+   "start": 390.04,
+   "end": 391.04
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Eine Bibliothek, zwei Straßen weiter. Ein Lesesaal, vierzig Stühle, Kaffee aus einer Maschine.",
+   "ar": "مكتبة على بعد شارعين. قاعة قراءة، وأربعون كرسياً، وقهوة من آلة.",
+   "start": 391.39,
+   "end": 398.95
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Und der Vermieter?",
+   "ar": "والمالك؟",
+   "start": 399.3,
+   "end": 400.86
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Ruft nicht zurück. Der abgestellte Strom bleibt abgestellt.",
+   "ar": "لا يجيب. والكهرباء المقطوعة تبقى مقطوعة.",
+   "start": 401.21,
+   "end": 406.05
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Dann machen wir es ohne ihn.",
+   "ar": "فلنفعلها إذن بدونه.",
+   "start": 406.4,
+   "end": 408.52
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Die zwei, die um drei da waren, tragen Stühle.",
+   "ar": "الاثنان اللذان كانا في الثالثة يحملان الكراسي.",
+   "start": 408.87,
+   "end": 412.91
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Sag ihnen danke.",
+   "ar": "قل لهما شكراً.",
+   "start": 413.26,
+   "end": 415.1
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Habe ich.",
+   "ar": "فعلت.",
+   "start": 415.45,
+   "end": 416.61
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Neun Uhr?",
+   "ar": "التاسعة؟",
+   "start": 416.96,
+   "end": 418.2
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Neun Uhr. Achtunddreißig Leute. Vier haben abgesagt, weil sie die Mail gelesen haben.",
+   "ar": "التاسعة. ثمانية وثلاثون شخصاً. أربعة ألغوا لأنهم قرؤوا الرسالة.",
+   "start": 418.55,
+   "end": 425.47
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Welche Mail?",
+   "ar": "أي رسالة؟",
+   "start": 425.82,
+   "end": 427.06
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Die von halb sechs. Ich habe sie geschickt.",
+   "ar": "رسالة الخامسة والنصف. أنا أرسلتها.",
+   "start": 427.41,
+   "end": 430.85
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Was stand drin?",
+   "ar": "وماذا كان فيها؟",
+   "start": 431.2,
+   "end": 432.72
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Ort geändert. Zwei Straßen weiter. Wir sind ab neun da. Es tut uns leid.",
+   "ar": "المكان تغيّر. على بعد شارعين. سنكون هناك من التاسعة. نعتذر.",
+   "start": 433.07,
+   "end": 439.31
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Und der Grund?",
+   "ar": "والسبب؟",
+   "start": 439.66,
+   "end": 441.3
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Kein Grund. Nur der Ort.",
+   "ar": "لا سبب. المكان فقط.",
+   "start": 441.65,
+   "end": 444.21
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Warum kein Grund?",
+   "ar": "ولماذا لا سبب؟",
+   "start": 444.56,
+   "end": 446.44
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Weil der Grund sie nichts angeht, und weil ein Grund nach Ausrede klingt.",
+   "ar": "لأن السبب لا يخصهم، ولأن السبب يبدو عذراً.",
+   "start": 446.79,
+   "end": 452.51
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Das war richtig.",
+   "ar": "كان ذلك صحيحاً.",
+   "start": 452.86,
+   "end": 454.46
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Und du? Wie war der Lesesaal?",
+   "ar": "وأنت؟ كيف كانت قاعة القراءة؟",
+   "start": 454.81,
+   "end": 457.29
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Eng. Laut. Und besser als der Raum, für den wir bezahlt haben.",
+   "ar": "ضيقة. صاخبة. وأفضل من الغرفة التي دفعنا لها.",
+   "start": 457.64,
+   "end": 463.04
+  },
+  {
+   "n": 115,
+   "speaker": "Jonas",
+   "en": "Besser?",
+   "ar": "أفضل؟",
+   "start": 463.39,
+   "end": 464.39
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Die Leute saßen näher beieinander. Sie haben mehr gesprochen.",
+   "ar": "جلس الناس أقرب. وتحدثوا أكثر.",
+   "start": 464.74,
+   "end": 469.5
+  },
+  {
+   "n": 117,
+   "speaker": "Jonas",
+   "en": "Das schreibst du in den Bericht?",
+   "ar": "أتكتبين ذلك في التقرير؟",
+   "start": 469.85,
+   "end": 472.09
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Ich schreibe es in den Bericht, und ich schreibe dazu, dass es nicht geplant war.",
+   "ar": "أكتبه في التقرير، وأكتب معه أنه لم يكن مخططاً.",
+   "start": 472.44,
+   "end": 477.84
+  },
+  {
+   "n": 119,
+   "speaker": "Jonas",
+   "en": "Und der Vermieter?",
+   "ar": "والمالك؟",
+   "start": 478.19,
+   "end": 479.95
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Der bekommt einen Brief von einem Anwalt. Und eine Rechnung über vierzig Stühle.",
+   "ar": "سيحصل على رسالة من محام. وفاتورة بأربعين كرسياً.",
+   "start": 480.3,
+   "end": 486.62
+  },
+  {
+   "n": 121,
+   "speaker": "Jonas",
+   "en": "Und die Haftung?",
+   "ar": "والمسؤولية؟",
+   "start": 486.97,
+   "end": 488.73
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Die liegt bei mir. Ich hätte den Mietstreit kennen müssen.",
+   "ar": "عليّ. كان يجب أن أعرف نزاع الإيجار.",
+   "start": 489.08,
+   "end": 493.08
+  },
+  {
+   "n": 123,
+   "speaker": "Jonas",
+   "en": "Der lief seit sechs Wochen, und niemand hat es dir gesagt.",
+   "ar": "كان جارياً منذ ستة أسابيع، ولم يخبرك أحد.",
+   "start": 493.43,
+   "end": 497.79
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Dann hätte ich fragen müssen.",
+   "ar": "فكان يجب أن أسأل.",
+   "start": 498.14,
+   "end": 500.14
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Und die vier, die abgesagt haben?",
+   "ar": "والأربعة الذين ألغوا؟",
+   "start": 500.49,
+   "end": 503.29
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Die bekommen einen Platz im nächsten Kurs, ohne Anmeldung.",
+   "ar": "يحصلون على مقعد في الدورة القادمة، دون تسجيل.",
+   "start": 503.64,
+   "end": 508.64
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Und die achtunddreißig, die gekommen sind?",
+   "ar": "والثمانية والثلاثون الذين حضروا؟",
+   "start": 508.99,
+   "end": 512.07
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Die haben etwas gesehen, das sie nicht vergessen.",
+   "ar": "رأوا شيئاً لن ينسوه.",
+   "start": 512.42,
+   "end": 515.9
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Nämlich?",
+   "ar": "وهو؟",
+   "start": 516.25,
+   "end": 517.25
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Dass eine Sache auch dann weitergeht, wenn der Raum nicht mehr da ist.",
+   "ar": "أن الأمر يستمر حتى حين تختفي الغرفة.",
+   "start": 517.6,
+   "end": 522.88
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Um sieben haben sie einen Lesesaal in einer Bibliothek, zwei Straßen weiter.",
+   "ar": "في السابعة لديهما قاعة قراءة في مكتبة على بعد شارعين.",
+   "start": 523.88,
+   "end": 529.72
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Vierzig Stühle, Kaffee aus einer Maschine, und zwei Teilnehmer, die Stühle tragen.",
+   "ar": "أربعون كرسياً، وقهوة من آلة، ومشاركان يحملان الكراسي.",
+   "start": 530.07,
+   "end": 536.87
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Um halb sechs geht die Mail raus: Ort geändert, wir sind ab neun da, es tut uns leid.",
+   "ar": "في الخامسة والنصف تُرسل الرسالة: تغيّر المكان، سنكون هناك من التاسعة، نعتذر.",
+   "start": 537.22,
+   "end": 543.3
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Kein Grund in der Mail. Ein Grund klingt nach Ausrede.",
+   "ar": "لا سبب في الرسالة. السبب يبدو عذراً.",
+   "start": 543.65,
+   "end": 547.89
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Um neun sind achtunddreißig Leute da, und die Haftung liegt bei Anna.",
+   "ar": "في التاسعة يحضر ثمانية وثلاثون، والمسؤولية على آنا.",
+   "start": 548.24,
+   "end": 554.2
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 555.2,
+   "end": 560.4
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Frage eins. Was ist um drei Uhr nachts passiert?",
+   "ar": "السؤال الأول. ماذا حدث في الثالثة فجراً؟",
+   "start": 560.75,
+   "end": 565.35
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Die Räume in Hamburg sind abgeschlossen und der Strom ist abgestellt.",
+   "ar": "غرف هامبورغ مقفلة والكهرباء مقطوعة.",
+   "start": 565.7,
+   "end": 570.5
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wie viele Leute kommen um neun?",
+   "ar": "السؤال الثاني. كم شخصاً يأتي في التاسعة؟",
+   "start": 570.85,
+   "end": 575.53
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Vierzig von achtundvierzig Angemeldeten.",
+   "ar": "أربعون من ثمانية وأربعين مسجلاً.",
+   "start": 575.88,
+   "end": 579.32
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Frage drei. Welche der drei Möglichkeiten nehmen sie?",
+   "ar": "السؤال الثالث. أي الاحتمالات الثلاثة يختاران؟",
+   "start": 579.67,
+   "end": 584.31
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Die dritte: einen anderen Raum finden, bis neun.",
+   "ar": "الثالث: إيجاد غرفة أخرى حتى التاسعة.",
+   "start": 584.66,
+   "end": 588.98
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Frage vier. Warum steht kein Grund in der Mail?",
+   "ar": "السؤال الرابع. ولماذا لا سبب في الرسالة؟",
+   "start": 589.33,
+   "end": 593.69
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Weil der Grund die Teilnehmer nichts angeht und nach Ausrede klingt.",
+   "ar": "لأن السبب لا يخص المشاركين ويبدو عذراً.",
+   "start": 594.04,
+   "end": 598.8
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Frage fünf. Was war besser als im bezahlten Raum?",
+   "ar": "السؤال الخامس. وما كان أفضل من الغرفة المدفوعة؟",
+   "start": 599.15,
+   "end": 603.87
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Die Leute saßen näher beieinander und haben mehr gesprochen.",
+   "ar": "جلس الناس أقرب وتحدثوا أكثر.",
+   "start": 604.22,
+   "end": 608.7
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 609.7,
+   "end": 614.42
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "die Störung — wenn etwas nicht mehr läuft wie geplant.",
+   "ar": "الخلل — حين لا يسير شيء كما هو مخطط.",
+   "start": 614.77,
+   "end": 618.89
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "der Ausfall — wenn etwas ganz ausfällt.",
+   "ar": "الانقطاع — حين يتوقف شيء كلياً.",
+   "start": 619.24,
+   "end": 623.48
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "die Bereitschaft — wer außerhalb der Arbeitszeit erreichbar ist.",
+   "ar": "الجاهزية — من يكون متاحاً خارج وقت العمل.",
+   "start": 623.83,
+   "end": 628.55
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "die Sofortmaßnahme — was man in der ersten Stunde tut.",
+   "ar": "الإجراء الفوري — ما يُفعل في الساعة الأولى.",
+   "start": 628.9,
+   "end": 633.98
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "die Haftung — wer für einen Schaden einsteht.",
+   "ar": "المسؤولية — من يتحمل ضرراً.",
+   "start": 634.33,
+   "end": 638.61
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "abgeschlossen — mit einem Schloss verschlossen.",
+   "ar": "مقفل — مغلق بقفل.",
+   "start": 638.96,
+   "end": 642.6
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "abgestellt — vom Netz genommen, kein Strom.",
+   "ar": "مقطوع — مفصول عن الشبكة، بلا كهرباء.",
+   "start": 642.95,
+   "end": 647.35
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "wartend — wer auf etwas wartet.",
+   "ar": "منتظر — من ينتظر شيئاً.",
+   "start": 647.7,
+   "end": 650.78
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "die Triage — die Einteilung nach Dringlichkeit.",
+   "ar": "الفرز — التصنيف حسب الإلحاح.",
+   "start": 651.13,
+   "end": 655.49
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "die Ausrede — ein Grund, der nicht stimmt.",
+   "ar": "العذر — سبب غير صحيح.",
+   "start": 655.84,
+   "end": 660.12
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "zurücknehmen — sagen, dass etwas nicht mehr gilt.",
+   "ar": "يتراجع — يقول إن شيئاً لم يعد سارياً.",
+   "start": 660.47,
+   "end": 664.87
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "die nächste Handlung — das, was man jetzt tun kann, und nicht mehr.",
+   "ar": "الفعل التالي — ما يمكن فعله الآن، ولا أكثر.",
+   "start": 665.22,
+   "end": 670.3
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 671.3,
+   "end": 674.58
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: beschreibt eine Notsituation in fünf Sätzen, jeder unter acht Wörtern.",
+   "ar": "المهمة الأولى: صفوا حالة طارئة في خمس جمل، كل واحدة أقل من ثماني كلمات.",
+   "start": 674.93,
+   "end": 681.93
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt fünf Partizipien als Attribut, zum Beispiel: die abgeschlossenen Räume.",
+   "ar": "المهمة الثانية: اكتبوا خمس صفات اسمية بصيغة اسم المفعول، مثلاً: الغرف المغلقة.",
+   "start": 682.28,
+   "end": 690.36
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt eine Mail an vierzig Leute, in der sich der Ort ändert, in vier Sätzen.",
+   "ar": "المهمة الثالثة: اكتبوا رسالة إلى أربعين شخصاً يتغير فيها المكان، في أربع جمل.",
+   "start": 690.71,
+   "end": 698.15
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 698.5,
+   "end": 703.78
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: schreibt den Satz, mit dem ihr in einer Krise anfangt, ohne eine Lösung zu haben.",
+   "ar": "المهمة الخامسة: اكتبوا الجملة التي تبدأون بها في أزمة دون أن يكون لديكم حل.",
+   "start": 704.13,
+   "end": 710.93
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 711.28,
+   "end": 716.2
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 716.55,
+   "end": 721.59
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Das war «Der Anruf um drei», die dreizehnte Folge auf Niveau C2.",
+   "ar": "كانت هذه «المكالمة في الثالثة»، الحلقة الثالثة عشرة في المستوى المتقدم الثاني.",
+   "start": 722.59,
+   "end": 728.31
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge kommt die Revision und verlangt Papier, das niemand aufgehoben hat.",
+   "ar": "في الحلقة القادمة يأتي التدقيق ويطلب أوراقاً لم يحفظها أحد.",
+   "start": 728.66,
+   "end": 735.74
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Anna muss aus einem Aktenordner einen Satz machen, der vor einem Prüfer hält.",
+   "ar": "وعلى آنا أن تصنع من ملف جملة تصمد أمام مدقق.",
+   "start": 736.09,
+   "end": 741.81
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 742.16,
+   "end": 747.44
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 747.79,
+   "end": 754.03
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 754.38,
+   "end": 759.66
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 760.01,
+   "end": 764.65
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 765.0,
+   "end": 768.52
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 768.87,
+   "end": 773.87
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 774.22,
+   "end": 778.06
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 778.41,
+   "end": 781.81
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 178,
+  "ver": "859036a6",
+  "prefix": "de-c2-ep13"
+ }
+}
