@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep06",
+ "order": 6,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Der Widerspruch",
+ "titleAr": "الاعتراض",
+ "durationSeconds": 771.32,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20329998,
+   "sha256": "7dcae3834c95e8f3c40bd02444f9a32d4eafc65582e9634df7fc2225ec197922"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14126540,
+   "sha256": "47de1b399d74891532ae59cd5a035e1e68c4088fd080701166de456991fa35f8"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11430165,
+   "sha256": "d54163c33443a1f738da4cd274d18ce8c53503c6a4b60f1efb833a31e551d85e"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 167,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 167,
+  "ver": "59afd300",
+  "prefix": "de-c2-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 17028,
+ "arVttSha256": "fd6a0a21896a66944ff2cfb0e5c0b758c26242d0687254c63b964d3e95f659d6",
+ "arabicLatinLines": []
+}

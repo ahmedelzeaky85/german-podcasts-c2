@@ -1,0 +1,1392 @@
+{
+ "id": "de-c2-ep06",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 6,
+ "titleEn": "Der Widerspruch",
+ "titleAr": "الاعتراض",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 771.32,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep06/720.mp4",
+   "bytes": 20329998,
+   "producerVerified": false,
+   "sha256": "7dcae3834c95e8f3c40bd02444f9a32d4eafc65582e9634df7fc2225ec197922"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep06/480.mp4",
+   "bytes": 14126540,
+   "producerVerified": false,
+   "sha256": "47de1b399d74891532ae59cd5a035e1e68c4088fd080701166de456991fa35f8"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep06/240.mp4",
+   "bytes": 11430165,
+   "producerVerified": false,
+   "sha256": "d54163c33443a1f738da4cd274d18ce8c53503c6a4b60f1efb833a31e551d85e"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep06/ep06.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.52
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge sechs.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة السادسة.",
+   "start": 7.87,
+   "end": 11.51
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Der Bieter, der verloren hat, hat Widerspruch eingelegt. Sechs Seiten, zehn Tage Frist.",
+   "ar": "مقدّم العرض الذي خسر قدّم اعتراضاً. ست صفحات، وعشرة أيام مهلة.",
+   "start": 11.86,
+   "end": 18.98
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der Widerspruch».",
+   "ar": "القصة عنوانها «الاعتراض».",
+   "start": 19.33,
+   "end": 22.05
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um drei Behauptungen, um eine, die stimmt, und um einen Satz, der alles rettet.",
+   "ar": "الأمر يتعلق بثلاث دعاوى، وواحدة منها صحيحة، وجملة تنقذ كل شيء.",
+   "start": 22.4,
+   "end": 29.28
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir das Zugeständnis: obwohl, trotzdem, zwar, aber, gleichwohl.",
+   "ar": "في هذا المستوى نتمرن على التسليم بالحق: «obwohl» و«trotzdem» و«zwar» و«aber» و«gleichwohl».",
+   "start": 29.63,
+   "end": 37.63
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 37.98,
+   "end": 43.66
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 44.01,
+   "end": 50.13
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 50.48,
+   "end": 56.16
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 57.16,
+   "end": 59.64
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Der Widerspruch ist da. Sechs Seiten. Sie fordern, das Verfahren zu wiederholen.",
+   "ar": "وصل الاعتراض. ست صفحات. يطالبون بإعادة الإجراء.",
+   "start": 59.99,
+   "end": 66.55
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Mit welcher Begründung?",
+   "ar": "وبأي تعليل؟",
+   "start": 66.9,
+   "end": 68.62
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Drei Punkte. Erstens: Die Kriterien seien zu spät veröffentlicht worden.",
+   "ar": "ثلاث نقاط. أولاً: نُشرت المعايير متأخرة جداً.",
+   "start": 68.97,
+   "end": 75.25
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Wann wurden sie veröffentlicht?",
+   "ar": "ومتى نُشرت؟",
+   "start": 75.6,
+   "end": 78.08
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Am dritten. Die Angebotsfrist begann am vierten. Einunddreißig Tage.",
+   "ar": "في الثالث. وبدأت مدة تقديم العروض في الرابع. واحد وثلاثون يوماً.",
+   "start": 78.43,
+   "end": 84.35
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Dann stimmt das nicht.",
+   "ar": "إذاً هذا غير صحيح.",
+   "start": 84.7,
+   "end": 86.7
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Zweitens: Der Zeitplan sei willkürlich bewertet worden.",
+   "ar": "ثانياً: زعموا أن الجدول الزمني قُيّم بشكل اعتباطي.",
+   "start": 87.05,
+   "end": 91.33
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Wie viele Punkte haben sie bekommen?",
+   "ar": "وكم نقطة حصلوا عليها؟",
+   "start": 91.68,
+   "end": 94.36
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Drei von fünf. Fertigstellung im Oktober, also drei Wochen vor dem Start.",
+   "ar": "ثلاث من خمس. الإنجاز في أكتوبر، أي ثلاثة أسابيع قبل البداية.",
+   "start": 94.71,
+   "end": 100.63
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Und der Gewinner?",
+   "ar": "والفائز؟",
+   "start": 100.98,
+   "end": 102.66
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Fünf. Fertigstellung im September, sechs Wochen vor dem Start.",
+   "ar": "خمس. الإنجاز في سبتمبر، أي ستة أسابيع قبل البداية.",
+   "start": 103.01,
+   "end": 108.85
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Das ist keine Willkür. Das ist ein Unterschied von drei Wochen.",
+   "ar": "هذا ليس اعتباطاً. هذا فرق ثلاثة أسابيع.",
+   "start": 109.2,
+   "end": 113.6
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Drittens.",
+   "ar": "ثالثاً.",
+   "start": 113.95,
+   "end": 114.99
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Sag es.",
+   "ar": "قلها.",
+   "start": 115.34,
+   "end": 116.7
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Die Bewertungsskala sei nicht veröffentlicht worden. Nur die Kriterien und die Gewichte.",
+   "ar": "لم يُنشر سلم التقييم. فقط المعايير والأوزان.",
+   "start": 117.05,
+   "end": 123.49
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Und die Skala von null bis fünf?",
+   "ar": "وسلم الصفر إلى خمسة؟",
+   "start": 123.84,
+   "end": 127.04
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Stand nicht in der Bekanntmachung.",
+   "ar": "لم يكن في الإعلان.",
+   "start": 127.39,
+   "end": 129.75
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Dann stimmt dieser Punkt.",
+   "ar": "إذاً هذه النقطة صحيحة.",
+   "start": 130.1,
+   "end": 132.18
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Ja.",
+   "ar": "نعم.",
+   "start": 132.53,
+   "end": 133.53
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Sag es noch einmal, damit ich es höre.",
+   "ar": "قلها مرة أخرى حتى أسمعها.",
+   "start": 133.88,
+   "end": 136.68
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Sie haben in einem Punkt recht.",
+   "ar": "هم محقون في نقطة واحدة.",
+   "start": 137.03,
+   "end": 139.79
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Und was bedeutet das?",
+   "ar": "وماذا يعني ذلك؟",
+   "start": 140.14,
+   "end": 142.14
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Dass das Verfahren angreifbar ist. Nicht, dass es falsch war.",
+   "ar": "أن الإجراء قابل للطعن. لا أنه كان خاطئاً.",
+   "start": 142.49,
+   "end": 146.57
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Was ist der Unterschied?",
+   "ar": "وما الفرق؟",
+   "start": 146.92,
+   "end": 148.92
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Angreifbar heißt: jemand kann es prüfen lassen. Falsch heißt: es war falsch.",
+   "ar": "قابل للطعن يعني: يمكن لأحد أن يطلب فحصه. وخاطئ يعني: كان خاطئاً.",
+   "start": 149.27,
+   "end": 155.63
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Also prüfen wir es selbst, bevor es jemand anders tut.",
+   "ar": "فلنفحصه نحن قبل أن يفحصه غيرنا.",
+   "start": 155.98,
+   "end": 160.18
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Das ist der einzige kluge Satz in dieser Situation.",
+   "ar": "هذه أذكى جملة في هذا الموقف.",
+   "start": 160.53,
+   "end": 164.13
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Wer entscheidet über den Widerspruch?",
+   "ar": "ومن يقرر في الاعتراض؟",
+   "start": 164.48,
+   "end": 167.48
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Die Vergabestelle. Nicht wir, nicht das Ministerium.",
+   "ar": "جهة الإسناد. لا نحن ولا الوزارة.",
+   "start": 167.83,
+   "end": 171.99
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Und was prüft sie?",
+   "ar": "وماذا تفحص؟",
+   "start": 172.34,
+   "end": 174.06
+  },
+  {
+   "n": 41,
+   "speaker": "Jonas",
+   "en": "Ob das Verfahren eingehalten wurde. Nicht, ob die Entscheidung klug war.",
+   "ar": "هل التُزم بالإجراء. لا هل كان القرار حكيماً.",
+   "start": 174.41,
+   "end": 179.53
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Also prüft sie Papiere, nicht Menschen.",
+   "ar": "فهي تفحص أوراقاً، لا بشراً.",
+   "start": 179.88,
+   "end": 183.36
+  },
+  {
+   "n": 43,
+   "speaker": "Jonas",
+   "en": "Sie prüft Papiere. Und sie liest unsere Stellungnahme als Erstes.",
+   "ar": "تفحص أوراقاً. وتقرأ ردنا أولاً.",
+   "start": 183.71,
+   "end": 188.67
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Der Widerspruch hat drei Punkte. Zwei sind falsch, einer stimmt.",
+   "ar": "للاعتراض ثلاث نقاط. اثنتان خاطئتان، وواحدة صحيحة.",
+   "start": 189.67,
+   "end": 194.95
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Die Kriterien wurden einunddreißig Tage vor der Frist veröffentlicht. Das ist nicht zu spät.",
+   "ar": "نُشرت المعايير قبل الموعد بواحد وثلاثين يوماً. هذا ليس متأخراً.",
+   "start": 195.3,
+   "end": 201.38
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Der Zeitplan wurde nicht willkürlich bewertet: drei Wochen vor dem Start sind nicht sechs.",
+   "ar": "لم يُقيَّم الجدول الزمني اعتباطاً: ثلاثة أسابيع قبل البداية ليست ستة.",
+   "start": 201.73,
+   "end": 208.41
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Aber die Skala von null bis fünf stand nicht in der Bekanntmachung. Da haben sie recht.",
+   "ar": "لكن سلم الصفر إلى خمسة لم يكن في الإعلان. وهم محقون في ذلك.",
+   "start": 208.76,
+   "end": 214.4
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Angreifbar heißt nicht falsch. Es heißt: jemand kann es prüfen lassen.",
+   "ar": "قابل للطعن لا يعني خاطئاً. يعني أن أحداً يمكنه طلب الفحص.",
+   "start": 214.75,
+   "end": 219.91
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 220.91,
+   "end": 223.19
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Zehn Tage Frist für die Stellungnahme. Wie fängst du an?",
+   "ar": "عشرة أيام للرد. كيف تبدأين؟",
+   "start": 223.54,
+   "end": 227.7
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Mit dem Punkt, der stimmt.",
+   "ar": "بالنقطة الصحيحة.",
+   "start": 228.05,
+   "end": 230.17
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Warum nicht mit den beiden, die falsch sind?",
+   "ar": "ولماذا لا بالاثنتين الخاطئتين؟",
+   "start": 230.52,
+   "end": 233.44
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Weil sie mir dann nicht glauben, wenn ich zum dritten komme.",
+   "ar": "لأنهم حينها لن يصدقوني حين أصل إلى الثالثة.",
+   "start": 233.79,
+   "end": 237.51
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Und wenn du mit dem Zugeständnis anfängst?",
+   "ar": "وإن بدأت بالتسليم؟",
+   "start": 237.86,
+   "end": 240.82
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Dann lesen sie weiter.",
+   "ar": "فسيقرؤون الباقي.",
+   "start": 241.17,
+   "end": 243.17
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Sprich den Satz.",
+   "ar": "قولي الجملة.",
+   "start": 243.52,
+   "end": 245.24
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Zwar trifft zu, dass die Bewertungsskala nicht veröffentlicht wurde, gleichwohl ändert ihre Veröffentlichung das Ergebnis nicht.",
+   "ar": "صحيح أن سلم التقييم لم يُنشر، ومع ذلك فإن نشره لا يغيّر النتيجة.",
+   "start": 245.59,
+   "end": 253.55
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Noch einmal, aber kürzer.",
+   "ar": "مرة أخرى، لكن أقصر.",
+   "start": 253.9,
+   "end": 256.38
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Wir räumen ein, dass die Skala fehlte. Am Ergebnis ändert das nichts.",
+   "ar": "نسلّم بأن السلم كان ناقصاً. وهذا لا يغيّر النتيجة.",
+   "start": 256.73,
+   "end": 262.01
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Gut. Und jetzt der zweite Teil: was bestreitest du?",
+   "ar": "جيد. والآن الجزء الثاني: ماذا تنفين؟",
+   "start": 262.36,
+   "end": 266.32
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Die Behauptung, die Kriterien seien zu spät veröffentlicht worden. Einunddreißig Tage sind nicht zu spät.",
+   "ar": "الزعم بأن المعايير نُشرت متأخرة. واحد وثلاثون يوماً ليست متأخرة.",
+   "start": 266.67,
+   "end": 274.07
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Und die Willkür?",
+   "ar": "والاعتباط؟",
+   "start": 274.42,
+   "end": 276.54
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Obwohl der Unterschied nur drei Wochen beträgt, ist er der Kern der Entscheidung.",
+   "ar": "رغم أن الفارق ثلاثة أسابيع فقط، فهو جوهر القرار.",
+   "start": 276.89,
+   "end": 282.69
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Warum drei Wochen so viel sind?",
+   "ar": "ولماذا ثلاثة أسابيع كثيرة إلى هذا الحد؟",
+   "start": 283.04,
+   "end": 285.84
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Weil in den letzten drei Wochen die Teilnehmer gewonnen werden. Danach ist die Tür zu.",
+   "ar": "لأن المشاركين يُكسبون في الأسابيع الثلاثة الأخيرة. وبعدها يُغلق الباب.",
+   "start": 286.19,
+   "end": 291.83
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Und der dritte Teil deiner Antwort?",
+   "ar": "والجزء الثالث من جوابك؟",
+   "start": 292.18,
+   "end": 294.74
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Das Angebot: Wir wiederholen die Bewertung mit veröffentlichter Skala. Innerhalb von zehn Tagen, schriftlich, nachvollziehbar.",
+   "ar": "العرض: نعيد التقييم بسلم منشور. في عشرة أيام، كتابةً، وبشكل قابل للتتبع.",
+   "start": 295.09,
+   "end": 304.33
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Das kostet dich zwei Wochen.",
+   "ar": "هذا يكلّفك أسبوعين.",
+   "start": 304.68,
+   "end": 306.88
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Es kostet zwei Wochen und spart sechs Monate.",
+   "ar": "يكلّف أسبوعين ويوفر ستة أشهر.",
+   "start": 307.23,
+   "end": 310.91
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Und wenn die Bewertung anders ausgeht?",
+   "ar": "وإن جاء التقييم مختلفاً؟",
+   "start": 311.26,
+   "end": 313.98
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Dann verliere ich das Verfahren und gewinne einen Ruf.",
+   "ar": "فأخسر الإجراء وأكسب سمعة.",
+   "start": 314.33,
+   "end": 318.33
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Das ist ein teurer Tausch.",
+   "ar": "هذه مقايضة غالية.",
+   "start": 318.68,
+   "end": 321.08
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Es ist der einzige, den ich anbieten kann.",
+   "ar": "إنها المقايضة الوحيدة التي أستطيع عرضها.",
+   "start": 321.43,
+   "end": 324.63
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Schreib es. Aber schreib den ersten Satz noch einmal anders.",
+   "ar": "اكتبيها. لكن اكتبي الجملة الأولى بشكل مختلف.",
+   "start": 324.98,
+   "end": 329.26
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Wie?",
+   "ar": "كيف؟",
+   "start": 329.61,
+   "end": 330.65
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Nicht: Wir bedauern. Sondern: Der Hinweis ist berechtigt.",
+   "ar": "لا: نحن نأسف. بل: الملاحظة في محلها.",
+   "start": 331.0,
+   "end": 336.28
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Der Hinweis ist berechtigt, und wir nehmen ihn ernst.",
+   "ar": "الملاحظة في محلها، ونأخذها بجدية.",
+   "start": 336.63,
+   "end": 340.67
+  },
+  {
+   "n": 78,
+   "speaker": "Jonas",
+   "en": "Jetzt klingt es wie jemand, der nichts zu verbergen hat.",
+   "ar": "الآن تبدو كمن لا يخفي شيئاً.",
+   "start": 341.02,
+   "end": 344.74
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Und welche Bedingung schreibe ich dazu?",
+   "ar": "وأي شرط أكتب مع ذلك؟",
+   "start": 345.09,
+   "end": 347.65
+  },
+  {
+   "n": 80,
+   "speaker": "Jonas",
+   "en": "Dass die Angebote nicht neu geöffnet werden. Nur die Bewertung wird wiederholt.",
+   "ar": "أن العروض لا تُفتح من جديد. التقييم وحده يُعاد.",
+   "start": 348.0,
+   "end": 354.0
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Und wenn sie das ablehnen?",
+   "ar": "وإن رفضوا ذلك؟",
+   "start": 354.35,
+   "end": 356.51
+  },
+  {
+   "n": 82,
+   "speaker": "Jonas",
+   "en": "Dann entscheidet die Vergabestelle, und du hast es versucht.",
+   "ar": "فتقرر جهة الإسناد، وتكونين قد حاولتِ.",
+   "start": 356.86,
+   "end": 361.06
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Ich schreibe es als Angebot, nicht als Bedingung.",
+   "ar": "سأكتبه عرضاً، لا شرطاً.",
+   "start": 361.41,
+   "end": 364.81
+  },
+  {
+   "n": 84,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 365.16,
+   "end": 366.32
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Weil eine Bedingung wie eine Drohung klingt, und ein Angebot wie eine Lösung.",
+   "ar": "لأن الشرط يبدو تهديداً، والعرض يبدو حلاً.",
+   "start": 366.67,
+   "end": 372.03
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Anna beginnt ihre Stellungnahme mit dem Punkt, der stimmt.",
+   "ar": "تبدأ آنا ردها بالنقطة الصحيحة.",
+   "start": 373.03,
+   "end": 377.71
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Sie schreibt: Der Hinweis ist berechtigt, und wir nehmen ihn ernst.",
+   "ar": "وتكتب: الملاحظة في محلها، ونأخذها بجدية.",
+   "start": 378.06,
+   "end": 382.86
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Sie schreibt: Zwar trifft zu, dass die Skala fehlte, gleichwohl ändert das Ergebnis sich nicht.",
+   "ar": "وتكتب: صحيح أن السلم كان ناقصاً، ومع ذلك لا تتغير النتيجة.",
+   "start": 383.21,
+   "end": 389.93
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Sie schreibt: Obwohl der Unterschied drei Wochen beträgt, ist er der Kern der Entscheidung.",
+   "ar": "وتكتب: رغم أن الفارق ثلاثة أسابيع، فهو جوهر القرار.",
+   "start": 390.28,
+   "end": 397.08
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Sie bietet an, die Bewertung mit veröffentlichter Skala zu wiederholen.",
+   "ar": "وتعرض إعادة التقييم بسلم منشور.",
+   "start": 397.43,
+   "end": 402.59
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 403.59,
+   "end": 405.55
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Die Bewertung ist wiederholt. Mit Skala, mit Datum, mit zwei Unterschriften.",
+   "ar": "أُعيد التقييم. مع السلم، ومع التاريخ، ومع توقيعين.",
+   "start": 405.9,
+   "end": 412.74
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 413.09,
+   "end": 414.21
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Gleiches Ergebnis. Der Gewinner gewinnt wieder, mit zwei Punkten.",
+   "ar": "النتيجة نفسها. الفائز يفوز مرة أخرى، بفارق نقطتين.",
+   "start": 414.56,
+   "end": 419.6
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Und der Widerspruchsführer?",
+   "ar": "وصاحب الاعتراض؟",
+   "start": 419.95,
+   "end": 422.27
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Hat ihn zurückgezogen. Gestern, um vier.",
+   "ar": "سحبه. أمس، في الرابعة.",
+   "start": 422.62,
+   "end": 426.1
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 426.45,
+   "end": 427.61
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Weil er gesehen hat, dass die Bewertung nachvollziehbar ist. Das war sein eigentliches Problem.",
+   "ar": "لأنه رأى أن التقييم قابل للتتبع. كانت هذه مشكلته الحقيقية.",
+   "start": 427.96,
+   "end": 433.6
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Nicht der Ausgang?",
+   "ar": "لا النتيجة؟",
+   "start": 433.95,
+   "end": 435.75
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Nicht der Ausgang. Dass er nicht verstanden hat, warum er verloren hat.",
+   "ar": "لا النتيجة. بل أنه لم يفهم لماذا خسر.",
+   "start": 436.1,
+   "end": 441.26
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Dann war der Widerspruch kein Angriff.",
+   "ar": "إذاً الاعتراض لم يكن هجوماً.",
+   "start": 441.61,
+   "end": 444.69
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Es war eine Bitte in der einzigen Form, die ihm zur Verfügung stand.",
+   "ar": "كان طلباً في الشكل الوحيد المتاح له.",
+   "start": 445.04,
+   "end": 450.08
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Das hätte ich früher wissen müssen.",
+   "ar": "كان يجب أن أعرف ذلك قبل الآن.",
+   "start": 450.43,
+   "end": 452.79
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Du weißt es jetzt.",
+   "ar": "أنت تعرفينه الآن.",
+   "start": 453.14,
+   "end": 454.86
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Was schreibe ich ihm?",
+   "ar": "وماذا أكتب له؟",
+   "start": 455.21,
+   "end": 456.97
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Dass du ihm für den Hinweis dankst. Und dass die Skala ab jetzt immer veröffentlicht wird.",
+   "ar": "أنك تشكرينه على الملاحظة. وأن السلم سيُنشر دائماً من الآن.",
+   "start": 457.32,
+   "end": 462.96
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Das ist ein Zugeständnis.",
+   "ar": "هذا تسليم.",
+   "start": 463.31,
+   "end": 465.47
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Es ist ein Zugeständnis an einen Menschen, nicht an eine Behauptung.",
+   "ar": "إنه تسليم لإنسان، لا لدعوى.",
+   "start": 465.82,
+   "end": 470.86
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Wer alles bestreitet, verliert alles.",
+   "ar": "من ينفي كل شيء يخسر كل شيء.",
+   "start": 471.21,
+   "end": 474.61
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Sag das noch einmal.",
+   "ar": "قوليها مرة أخرى.",
+   "start": 474.96,
+   "end": 476.64
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Wer alles bestreitet, verliert alles. Wer einen Punkt zugibt, behält die anderen.",
+   "ar": "من ينفي كل شيء يخسر كل شيء. ومن يعترف بنقطة يحتفظ بالبقية.",
+   "start": 476.99,
+   "end": 483.87
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Und das ist die ganze Lektion dieser Folge.",
+   "ar": "وهذا هو الدرس كله في هذه الحلقة.",
+   "start": 484.22,
+   "end": 487.78
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Wie schreibe ich den Brief an ihn?",
+   "ar": "وكيف أكتب الرسالة إليه؟",
+   "start": 488.13,
+   "end": 490.81
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Kurz. Drei Sätze. Kein Wort über das Verfahren.",
+   "ar": "قصيرة. ثلاث جمل. ولا كلمة عن الإجراء.",
+   "start": 491.16,
+   "end": 495.8
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Danke für den Hinweis. Die Skala wird ab jetzt veröffentlicht. Und viel Erfolg beim nächsten Mal.",
+   "ar": "شكراً على الملاحظة. سيُنشر السلم من الآن. وبالتوفيق في المرة القادمة.",
+   "start": 496.15,
+   "end": 502.27
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Der dritte Satz ist der wichtigste.",
+   "ar": "الجملة الثالثة هي الأهم.",
+   "start": 502.62,
+   "end": 505.58
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 505.93,
+   "end": 507.09
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Weil er sagt: Du bist kein Gegner, du bist ein Bieter.",
+   "ar": "لأنها تقول: أنت لست خصماً، أنت مقدّم عرض.",
+   "start": 507.44,
+   "end": 511.44
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Die Bewertung wird wiederholt, und das Ergebnis bleibt gleich: der Gewinner gewinnt mit zwei Punkten.",
+   "ar": "يُعاد التقييم، وتبقى النتيجة كما هي: الفائز يفوز بفارق نقطتين.",
+   "start": 512.44,
+   "end": 519.92
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Der Widerspruch wird am nächsten Tag zurückgezogen.",
+   "ar": "ويُسحب الاعتراض في اليوم التالي.",
+   "start": 520.27,
+   "end": 524.19
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Sein Problem war nicht der Ausgang, sondern dass er ihn nicht verstand.",
+   "ar": "لم تكن مشكلته النتيجة، بل أنه لم يفهمها.",
+   "start": 524.54,
+   "end": 529.7
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Wer alles bestreitet, verliert alles. Wer einen Punkt zugibt, behält die anderen.",
+   "ar": "من ينفي كل شيء يخسر كل شيء. ومن يعترف بنقطة يحتفظ بالبقية.",
+   "start": 530.05,
+   "end": 536.97
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Die Skala wird ab jetzt immer veröffentlicht.",
+   "ar": "وسيُنشر السلم من الآن دائماً.",
+   "start": 537.32,
+   "end": 540.84
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 541.84,
+   "end": 546.48
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Frage eins. Wie viele Punkte hat der Widerspruch?",
+   "ar": "السؤال الأول. كم نقطة في الاعتراض؟",
+   "start": 546.83,
+   "end": 551.15
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Drei. Zwei sind falsch, einer stimmt.",
+   "ar": "ثلاث. اثنتان خاطئتان، وواحدة صحيحة.",
+   "start": 551.5,
+   "end": 555.66
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Frage zwei. Welcher Punkt stimmt?",
+   "ar": "السؤال الثاني. أي نقطة صحيحة؟",
+   "start": 556.01,
+   "end": 559.49
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Die Bewertungsskala von null bis fünf wurde nicht veröffentlicht.",
+   "ar": "سلم التقييم من صفر إلى خمسة لم يُنشر.",
+   "start": 559.84,
+   "end": 564.8
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Frage drei. Warum beginnt Anna mit dem Punkt, der stimmt?",
+   "ar": "السؤال الثالث. لماذا تبدأ آنا بالنقطة الصحيحة؟",
+   "start": 565.15,
+   "end": 570.67
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Weil ihr sonst niemand glaubt, wenn sie zu den anderen kommt.",
+   "ar": "لأنه لن يصدقها أحد إن بدأت بالبقية.",
+   "start": 571.02,
+   "end": 574.94
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Frage vier. Warum sind drei Wochen im Zeitplan so wichtig?",
+   "ar": "السؤال الرابع. لماذا ثلاثة أسابيع في الجدول مهمة إلى هذا الحد؟",
+   "start": 575.29,
+   "end": 580.61
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Weil in den letzten drei Wochen die Teilnehmer gewonnen werden.",
+   "ar": "لأن المشاركين يُكسبون في الأسابيع الثلاثة الأخيرة.",
+   "start": 580.96,
+   "end": 584.96
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Frage fünf. Warum zieht der Bieter den Widerspruch zurück?",
+   "ar": "السؤال الخامس. لماذا يسحب مقدّم العرض اعتراضه؟",
+   "start": 585.31,
+   "end": 590.31
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Weil er jetzt versteht, warum er verloren hat.",
+   "ar": "لأنه يفهم الآن لماذا خسر.",
+   "start": 590.66,
+   "end": 594.7
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 595.7,
+   "end": 599.82
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "der Widerspruch — der formelle Einwand gegen eine Entscheidung.",
+   "ar": "الاعتراض — الاعتراض الرسمي على قرار.",
+   "start": 600.17,
+   "end": 605.17
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "die Stellungnahme — die schriftliche Antwort auf einen Einwand.",
+   "ar": "الرد المكتوب — الجواب الخطي على اعتراض.",
+   "start": 605.52,
+   "end": 610.52
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "die Begründung — der Grund, der genannt wird.",
+   "ar": "التعليل — السبب المذكور.",
+   "start": 610.87,
+   "end": 614.83
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "einräumen — zugeben, dass etwas stimmt.",
+   "ar": "يسلّم — يعترف بأن شيئاً صحيح.",
+   "start": 615.18,
+   "end": 618.94
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "bestreiten — sagen, dass etwas nicht stimmt.",
+   "ar": "ينفي — يقول إن شيئاً غير صحيح.",
+   "start": 619.29,
+   "end": 623.57
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "gleichwohl — trotzdem, aber förmlicher.",
+   "ar": "مع ذلك — لكن بصيغة أكثر رسمية.",
+   "start": 623.92,
+   "end": 627.76
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "die Willkür — eine Entscheidung ohne nachvollziehbaren Grund.",
+   "ar": "الاعتباط — قرار دون سبب مفهوم.",
+   "start": 628.11,
+   "end": 632.87
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "nachvollziehbar — so, dass ein anderer es Schritt für Schritt verstehen kann.",
+   "ar": "قابل للتتبع — بحيث يستطيع آخر فهمه خطوة بخطوة.",
+   "start": 633.22,
+   "end": 638.78
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "die Skala — die Stufen, mit denen bewertet wird.",
+   "ar": "السلم — الدرجات التي يُقيَّم بها.",
+   "start": 639.13,
+   "end": 643.49
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "zurückziehen — etwas nicht weiterverfolgen.",
+   "ar": "يسحب — لا يتابع شيئاً.",
+   "start": 643.84,
+   "end": 647.88
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "das Zugeständnis — das, was man zugibt.",
+   "ar": "التسليم — ما يعترف به المرء.",
+   "start": 648.23,
+   "end": 652.63
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "angreifbar — so, dass jemand es mit Erfolg bestreiten kann.",
+   "ar": "قابل للطعن — بحيث يمكن لأحد الاعتراض عليه بنجاح.",
+   "start": 652.98,
+   "end": 657.86
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "der Kern — der Punkt, um den es eigentlich geht.",
+   "ar": "الجوهر — النقطة التي يدور حولها الأمر.",
+   "start": 658.21,
+   "end": 661.77
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 662.77,
+   "end": 666.21
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: formuliert drei Zugeständnisse mit zwar, aber.",
+   "ar": "المهمة الأولى: صيغوا ثلاث تسليمات بـ «zwar» و«aber».",
+   "start": 666.56,
+   "end": 673.08
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: formuliert dieselben Sätze mit obwohl und mit gleichwohl.",
+   "ar": "المهمة الثانية: صيغوا الجمل نفسها بـ «obwohl» و«gleichwohl».",
+   "start": 673.43,
+   "end": 679.91
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt eine Stellungnahme in drei Teilen: Zugeständnis, Bestreiten, Angebot.",
+   "ar": "المهمة الثالثة: اكتبوا رداً في ثلاثة أجزاء: تسليم، ونفي، وعرض.",
+   "start": 680.26,
+   "end": 689.66
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 690.01,
+   "end": 695.93
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: erklärt in zwei Sätzen, warum ein Zugeständnis den Rest stärkt.",
+   "ar": "المهمة الخامسة: اشرحوا في جملتين لماذا يقوّي التسليم بقية الموقف.",
+   "start": 696.28,
+   "end": 703.4
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 703.75,
+   "end": 708.99
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 709.34,
+   "end": 714.18
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Das war «Der Widerspruch», die sechste Folge auf Niveau C2.",
+   "ar": "كانت هذه «الاعتراض»، الحلقة السادسة في المستوى المتقدم الثاني.",
+   "start": 715.18,
+   "end": 720.54
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge kommen die Zahlen des ersten Quartals, und sie stimmen nicht.",
+   "ar": "في الحلقة القادمة تأتي أرقام الربع الأول، وهي غير متوافقة.",
+   "start": 720.89,
+   "end": 726.49
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Anna muss erklären, warum 380 plötzlich 214 sind.",
+   "ar": "وعلى آنا أن تشرح لماذا صارت 380 فجأة 214.",
+   "start": 726.84,
+   "end": 732.8
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 733.15,
+   "end": 737.63
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 737.98,
+   "end": 743.82
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 744.17,
+   "end": 748.69
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 749.04,
+   "end": 753.48
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 753.83,
+   "end": 757.83
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 758.18,
+   "end": 763.62
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 763.97,
+   "end": 767.49
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 767.84,
+   "end": 771.32
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 167,
+  "ver": "59afd300",
+  "prefix": "de-c2-ep06"
+ }
+}
