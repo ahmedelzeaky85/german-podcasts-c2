@@ -1,0 +1,1194 @@
+{
+ "id": "de-c2-ep16",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 16,
+ "titleEn": "Der Vergleich",
+ "titleAr": "المقارنة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 710.54,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 8.44
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge sechzehn.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة السادسة عشرة.",
+   "start": 8.79,
+   "end": 12.59
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Das Ministerium will eine Rangliste der drei Städte. Dresden hundertsechs, Hamburg achtundsiebzig, Leipzig dreißig.",
+   "ar": "تريد الوزارة ترتيباً للمدن الثلاث. دريسدن مئة وستة، وهامبورغ ثمانية وسبعون، ولايبزيغ ثلاثون.",
+   "start": 12.94,
+   "end": 22.7
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der Vergleich».",
+   "ar": "القصة عنوانها «المقارنة».",
+   "start": 23.05,
+   "end": 25.97
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um drei Zahlen, um vier Jahre und drei Monate und um den Unterschied zwischen einem Rang und einem Verlauf.",
+   "ar": "الأمر يتعلق بثلاثة أرقام، وأربع سنوات وثلاثة أشهر، والفرق بين ترتيب ومسار.",
+   "start": 26.32,
+   "end": 35.08
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir die Vergleichsstrukturen: im Vergleich zu, gegenüber, je desto, und der doppelte Komparativ.",
+   "ar": "في هذا المستوى نتمرن على تراكيب المقارنة: «im Vergleich zu» و«gegenüber» و«je desto» وصيغة المقارنة المزدوجة.",
+   "start": 35.43,
+   "end": 45.03
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 45.38,
+   "end": 51.14
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 51.49,
+   "end": 57.33
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 57.68,
+   "end": 63.96
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 64.96,
+   "end": 67.4
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Das Ministerium will eine Rangliste. Platz eins, zwei, drei.",
+   "ar": "تريد الوزارة ترتيباً. المركز الأول والثاني والثالث.",
+   "start": 67.75,
+   "end": 73.67
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Wovon?",
+   "ar": "ترتيب ماذا؟",
+   "start": 74.02,
+   "end": 75.18
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Von den drei Städten. Nach Teilnahmen.",
+   "ar": "للمدن الثلاث. حسب المشاركات.",
+   "start": 75.53,
+   "end": 79.53
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Dresden hundertsechs, Hamburg achtundsiebzig, Leipzig dreißig.",
+   "ar": "دريسدن مئة وستة، وهامبورغ ثمانية وسبعون، ولايبزيغ ثلاثون.",
+   "start": 79.88,
+   "end": 85.88
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Dann steht Leipzig auf Platz drei.",
+   "ar": "إذاً لايبزيغ في المركز الثالث.",
+   "start": 86.23,
+   "end": 89.23
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Leipzig läuft seit zwei Wochen.",
+   "ar": "لايبزيغ تعمل منذ أسبوعين.",
+   "start": 89.58,
+   "end": 92.62
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Das steht nicht in der Tabelle.",
+   "ar": "هذا ليس في الجدول.",
+   "start": 92.97,
+   "end": 95.37
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Dann ist der Vergleich falsch.",
+   "ar": "إذاً المقارنة خاطئة.",
+   "start": 95.72,
+   "end": 98.0
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Der Vergleich ist nicht falsch. Er ist unvollständig.",
+   "ar": "المقارنة ليست خاطئة. إنها ناقصة.",
+   "start": 98.35,
+   "end": 102.83
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Ein unvollständiger Vergleich ist falsch.",
+   "ar": "المقارنة الناقصة خاطئة.",
+   "start": 103.18,
+   "end": 106.46
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Das ist eine harte Behauptung.",
+   "ar": "هذا ادعاء قاسٍ.",
+   "start": 106.81,
+   "end": 109.41
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Dresden läuft seit vier Jahren. Hamburg seit drei Monaten. Leipzig seit zwei Wochen.",
+   "ar": "دريسدن تعمل منذ أربع سنوات. وهامبورغ منذ ثلاثة أشهر. ولايبزيغ منذ أسبوعين.",
+   "start": 109.76,
+   "end": 116.08
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Und was schlägst du vor?",
+   "ar": "وماذا تقترحين؟",
+   "start": 116.43,
+   "end": 118.71
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Wir vergleichen nicht die Zahl, sondern die Zahl pro Monat.",
+   "ar": "لا نقارن الرقم، بل الرقم لكل شهر.",
+   "start": 119.06,
+   "end": 124.3
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Dann rechnen wir.",
+   "ar": "فلنحسب إذن.",
+   "start": 124.65,
+   "end": 126.17
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Dresden: sechsundzwanzig im Monat. Hamburg: sechsundzwanzig im Monat.",
+   "ar": "دريسدن: ستة وعشرون شهرياً. وهامبورغ: ستة وعشرون شهرياً.",
+   "start": 126.52,
+   "end": 133.56
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Beide sechsundzwanzig?",
+   "ar": "كلتاهما ستة وعشرون؟",
+   "start": 133.91,
+   "end": 135.91
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Beide sechsundzwanzig. Und Leipzig: fünfzehn im Monat.",
+   "ar": "كلتاهما ستة وعشرون. ولايبزيغ: خمسة عشر شهرياً.",
+   "start": 136.26,
+   "end": 140.62
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Dann ist Leipzig nicht auf Platz drei, sondern auf Platz drei mit einem anderen Abstand.",
+   "ar": "إذاً لايبزيغ ليست الثالثة، بل الثالثة بفارق مختلف.",
+   "start": 140.97,
+   "end": 146.61
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Leipzig ist auf Platz drei, und das ist in Ordnung. Es läuft seit zwei Wochen.",
+   "ar": "لايبزيغ في المركز الثالث، وهذا مقبول. إنها تعمل منذ أسبوعين.",
+   "start": 146.96,
+   "end": 152.08
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Warum ist das in Ordnung?",
+   "ar": "ولماذا هذا مقبول؟",
+   "start": 152.43,
+   "end": 154.47
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Weil niemand erwartet, dass eine Stadt nach zwei Wochen dasselbe schafft wie nach vier Jahren.",
+   "ar": "لأن أحداً لا يتوقع أن تنجز مدينة بعد أسبوعين ما تنجزه بعد أربع سنوات.",
+   "start": 154.82,
+   "end": 160.94
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Das Ministerium erwartet es vielleicht.",
+   "ar": "الوزارة قد تتوقع ذلك.",
+   "start": 161.29,
+   "end": 163.89
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Dann muss ich es ihnen erklären, und nicht die Tabelle ändern.",
+   "ar": "فعليّ أن أشرحه لهم، لا أن أعدّل الجدول.",
+   "start": 164.24,
+   "end": 168.4
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Das Ministerium will eine Rangliste: Dresden hundertsechs, Hamburg achtundsiebzig, Leipzig dreißig.",
+   "ar": "تريد الوزارة ترتيباً: دريسدن مئة وستة، وهامبورغ ثمانية وسبعون، ولايبزيغ ثلاثون.",
+   "start": 169.4,
+   "end": 177.96
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Aber Dresden läuft seit vier Jahren, Hamburg seit drei Monaten, Leipzig seit zwei Wochen.",
+   "ar": "لكن دريسدن تعمل منذ أربع سنوات، وهامبورغ منذ ثلاثة أشهر، ولايبزيغ منذ أسبوعين.",
+   "start": 178.31,
+   "end": 184.91
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ein unvollständiger Vergleich ist falsch.",
+   "ar": "المقارنة الناقصة خاطئة.",
+   "start": 185.26,
+   "end": 188.7
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Pro Monat: Dresden sechsundzwanzig, Hamburg sechsundzwanzig, Leipzig fünfzehn.",
+   "ar": "شهرياً: دريسدن ستة وعشرون، وهامبورغ ستة وعشرون، ولايبزيغ خمسة عشر.",
+   "start": 189.05,
+   "end": 197.09
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Leipzig bleibt auf Platz drei, aber mit einem anderen Abstand.",
+   "ar": "تبقى لايبزيغ في المركز الثالث، لكن بفارق مختلف.",
+   "start": 197.44,
+   "end": 202.52
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 203.52,
+   "end": 205.72
+  },
+  {
+   "n": 41,
+   "speaker": "Jonas",
+   "en": "Die Zahlen pro Monat sind da. Aber sie sagen noch nicht alles.",
+   "ar": "أرقام الشهر موجودة. لكنها لا تقول كل شيء بعد.",
+   "start": 206.07,
+   "end": 210.63
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Was fehlt?",
+   "ar": "وماذا ينقص؟",
+   "start": 210.98,
+   "end": 212.22
+  },
+  {
+   "n": 43,
+   "speaker": "Jonas",
+   "en": "Dresden hatte am Anfang auch nur fünfzehn im Monat.",
+   "ar": "دريسدن أيضاً كان لديها خمسة عشر شهرياً في البداية.",
+   "start": 212.57,
+   "end": 216.57
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Woher weißt du das?",
+   "ar": "ومن أين تعرف ذلك؟",
+   "start": 216.92,
+   "end": 218.44
+  },
+  {
+   "n": 45,
+   "speaker": "Jonas",
+   "en": "Weil ich die Berichte aus dem ersten Jahr gelesen habe.",
+   "ar": "لأنني قرأت تقارير السنة الأولى.",
+   "start": 218.79,
+   "end": 222.55
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Dann ist die Kurve wichtiger als der Punkt.",
+   "ar": "إذاً المنحنى أهم من النقطة.",
+   "start": 222.9,
+   "end": 226.26
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Sag das noch einmal, aber so, dass es ein Ministerium versteht.",
+   "ar": "قوليها مرة أخرى، لكن بشكل تفهمه الوزارة.",
+   "start": 226.61,
+   "end": 231.01
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Je länger das Programm läuft, desto höher die Zahl pro Monat.",
+   "ar": "كلما طال عمل البرنامج ارتفع الرقم الشهري.",
+   "start": 231.36,
+   "end": 236.04
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Und im Vergleich zum ersten Jahr?",
+   "ar": "وبالمقارنة بالسنة الأولى؟",
+   "start": 236.39,
+   "end": 238.63
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Im Vergleich zum ersten Jahr liegt Dresden heute doppelt so hoch.",
+   "ar": "بالمقارنة بالسنة الأولى تبلغ دريسدن اليوم الضعف.",
+   "start": 238.98,
+   "end": 243.86
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Und Hamburg?",
+   "ar": "وهامبورغ؟",
+   "start": 244.21,
+   "end": 245.85
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Gegenüber Dresden liegt Hamburg im ersten Quartal gleichauf.",
+   "ar": "بالمقارنة مع دريسدن تتساوى هامبورغ في الربع الأول.",
+   "start": 246.2,
+   "end": 251.56
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Gleichauf?",
+   "ar": "تتساوى؟",
+   "start": 251.91,
+   "end": 253.35
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Gleichauf. Und das ist bemerkenswert, weil Hamburg ohne Vorerfahrung angefangen hat.",
+   "ar": "تتساوى. وهذا جدير بالملاحظة، لأن هامبورغ بدأت دون خبرة سابقة.",
+   "start": 253.7,
+   "end": 260.34
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Und Leipzig?",
+   "ar": "ولايبزيغ؟",
+   "start": 260.69,
+   "end": 262.33
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Leipzig liegt unter beiden, und Leipzig hat auch die schlechtesten Bedingungen.",
+   "ar": "لايبزيغ أدنى من الاثنتين، ولديها أيضاً أسوأ الظروف.",
+   "start": 262.68,
+   "end": 267.72
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Sag das nicht zu laut.",
+   "ar": "لا تقولي ذلك بصوت عالٍ.",
+   "start": 268.07,
+   "end": 269.91
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Ich sage es genau so laut, wie es ist.",
+   "ar": "سأقوله بالصوت الذي يستحقه.",
+   "start": 270.26,
+   "end": 273.54
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 273.89,
+   "end": 275.01
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Weil eine Entschuldigung, die man verschweigt, später wie eine Ausrede klingt.",
+   "ar": "لأن العذر الذي يُخفى يبدو لاحقاً كذريعة.",
+   "start": 275.36,
+   "end": 281.08
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Und wenn das Ministerium trotzdem eine Rangliste druckt?",
+   "ar": "وإن طبعت الوزارة ترتيباً مع ذلك؟",
+   "start": 281.43,
+   "end": 285.47
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Dann druckt es eine Rangliste, und daneben steht meine Kurve.",
+   "ar": "فستطبع ترتيباً، وبجانبه منحناي.",
+   "start": 285.82,
+   "end": 290.14
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Und wenn sie nur die Rangliste drucken?",
+   "ar": "وإن طبعوا الترتيب فقط؟",
+   "start": 290.49,
+   "end": 293.21
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Dann habe ich es schriftlich gesagt, und ich habe eine Kopie.",
+   "ar": "فأكون قد قلت ذلك كتابةً، ولديّ نسخة.",
+   "start": 293.56,
+   "end": 297.72
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Das ist dein Satz aus diesem Jahr.",
+   "ar": "هذه هي جملتك لهذا العام.",
+   "start": 298.07,
+   "end": 300.99
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Es ist mein Satz aus dem letzten Jahr. Ich habe ihn nur gelernt.",
+   "ar": "إنها جملتي من العام الماضي. لكنني تعلمتها فقط.",
+   "start": 301.34,
+   "end": 305.82
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Dresden hatte am Anfang auch nur fünfzehn im Monat. Deshalb ist die Kurve wichtiger als der Punkt.",
+   "ar": "دريسدن أيضاً كان لديها خمسة عشر شهرياً في البداية. ولهذا المنحنى أهم من النقطة.",
+   "start": 306.82,
+   "end": 314.42
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Je länger das Programm läuft, desto höher die Zahl pro Monat.",
+   "ar": "كلما طال عمل البرنامج ارتفع الرقم الشهري.",
+   "start": 314.77,
+   "end": 319.33
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Im Vergleich zum ersten Jahr liegt Dresden heute doppelt so hoch.",
+   "ar": "بالمقارنة بالسنة الأولى تبلغ دريسدن اليوم الضعف.",
+   "start": 319.68,
+   "end": 324.72
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Gegenüber Dresden liegt Hamburg im ersten Quartal gleichauf, ohne Vorerfahrung.",
+   "ar": "بالمقارنة مع دريسدن تتساوى هامبورغ في الربع الأول، ودون خبرة سابقة.",
+   "start": 325.07,
+   "end": 331.67
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Leipzig liegt unter beiden, und Leipzig hat die schlechtesten Bedingungen.",
+   "ar": "لايبزيغ أدنى من الاثنتين، وظروفها الأسوأ.",
+   "start": 332.02,
+   "end": 337.66
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 338.66,
+   "end": 340.78
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Der Termin ist morgen. Zwanzig Minuten, danach Fragen.",
+   "ar": "الموعد غداً. عشرون دقيقة، ثم أسئلة.",
+   "start": 341.13,
+   "end": 345.53
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Ich zeige drei Kurven und eine Tabelle.",
+   "ar": "سأعرض ثلاثة منحنيات وجدولاً.",
+   "start": 345.88,
+   "end": 349.48
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Warum die Tabelle, wenn du die Kurven hast?",
+   "ar": "ولماذا الجدول إن كان لديك المنحنيات؟",
+   "start": 349.83,
+   "end": 353.35
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Weil sie die Tabelle erwarten. Und weil ich ihnen nicht das Gefühl geben will, dass ich etwas verberge.",
+   "ar": "لأنهم يتوقعون الجدول. ولأنني لا أريد أن أشعرهم بأنني أخفي شيئاً.",
+   "start": 353.7,
+   "end": 360.18
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Und die Rangliste?",
+   "ar": "والترتيب؟",
+   "start": 360.53,
+   "end": 362.25
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Steht in der Tabelle, in der letzten Spalte. Mit einem Sternchen.",
+   "ar": "في الجدول، في العمود الأخير. مع علامة نجمة.",
+   "start": 362.6,
+   "end": 367.6
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Und was bedeutet das Sternchen?",
+   "ar": "وماذا تعني النجمة؟",
+   "start": 367.95,
+   "end": 370.51
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Dass die Zahlen nicht vergleichbar sind, weil die Laufzeit unterschiedlich ist.",
+   "ar": "أن الأرقام غير قابلة للمقارنة، لأن مدة التشغيل مختلفة.",
+   "start": 370.86,
+   "end": 375.98
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Ein Sternchen ist eine Fußnote. Fußnoten liest niemand.",
+   "ar": "النجمة حاشية. والحواشي لا يقرؤها أحد.",
+   "start": 376.33,
+   "end": 381.13
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Dann sage ich es laut, und das Sternchen steht nur für die, die es später lesen.",
+   "ar": "فسأقولها بصوت عالٍ، والنجمة لمن يقرأ لاحقاً.",
+   "start": 381.48,
+   "end": 386.76
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Und wenn jemand fragt, welche Stadt die beste ist?",
+   "ar": "وإن سأل أحد أي مدينة هي الأفضل؟",
+   "start": 387.11,
+   "end": 391.07
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Dann sage ich: Dresden.",
+   "ar": "فسأقول: دريسدن.",
+   "start": 391.42,
+   "end": 393.7
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Einfach so?",
+   "ar": "بهذه البساطة؟",
+   "start": 394.05,
+   "end": 395.37
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Dresden hat die besten Zahlen, die längste Erfahrung und die schwierigsten Bedingungen am Anfang.",
+   "ar": "لدى دريسدن أفضل الأرقام، وأطول خبرة، وأصعب الظروف في البداية.",
+   "start": 395.72,
+   "end": 402.76
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Und Hamburg?",
+   "ar": "وهامبورغ؟",
+   "start": 403.11,
+   "end": 404.79
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Hamburg ist die schnellste Stadt. In drei Monaten gleichauf mit vier Jahren Dresden.",
+   "ar": "هامبورغ هي الأسرع. في ثلاثة أشهر تتساوى مع أربع سنوات في دريسدن.",
+   "start": 405.14,
+   "end": 412.02
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Und Leipzig?",
+   "ar": "ولايبزيغ؟",
+   "start": 412.37,
+   "end": 413.81
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Leipzig ist die Stadt, über die in einem Jahr geredet wird.",
+   "ar": "لايبزيغ هي المدينة التي سيُتحدث عنها بعد عام.",
+   "start": 414.16,
+   "end": 418.84
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 419.19,
+   "end": 420.31
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Weil sie unter den schlechtesten Bedingungen angefangen hat. Wenn sie aufholt, ist es eine Geschichte.",
+   "ar": "لأنها بدأت في أسوأ الظروف. وإن لحقت، فستكون حكاية.",
+   "start": 420.66,
+   "end": 426.86
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Und wenn sie nicht aufholt?",
+   "ar": "وإن لم تلحق؟",
+   "start": 427.21,
+   "end": 429.29
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Dann ist es auch eine Geschichte. Nur eine, die niemand hören will.",
+   "ar": "فستكون حكاية أيضاً. لكن حكاية لا يريد أحد سماعها.",
+   "start": 429.64,
+   "end": 433.64
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Und was ist dein Satz für morgen?",
+   "ar": "وما جملتك للغد؟",
+   "start": 433.99,
+   "end": 436.39
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Wir vergleichen nicht Städte. Wir vergleichen Zeitpunkte.",
+   "ar": "نحن لا نقارن مدناً. نقارن لحظات.",
+   "start": 436.74,
+   "end": 441.1
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Der Satz ist gut.",
+   "ar": "الجملة جيدة.",
+   "start": 441.45,
+   "end": 443.01
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Der Satz ist wahr, und deshalb ist er gut.",
+   "ar": "الجملة صحيحة، ولهذا هي جيدة.",
+   "start": 443.36,
+   "end": 447.08
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Anna zeigt drei Kurven und eine Tabelle. Die Rangliste steht in der letzten Spalte, mit Sternchen.",
+   "ar": "تعرض آنا ثلاثة منحنيات وجدولاً. والترتيب في العمود الأخير، مع نجمة.",
+   "start": 448.08,
+   "end": 455.64
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Das Sternchen bedeutet: Die Zahlen sind nicht vergleichbar, weil die Laufzeit unterschiedlich ist.",
+   "ar": "النجمة تعني: الأرقام غير قابلة للمقارنة لأن مدة التشغيل مختلفة.",
+   "start": 455.99,
+   "end": 462.55
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Dresden ist die beste Stadt, Hamburg die schnellste, Leipzig die, über die in einem Jahr geredet wird.",
+   "ar": "دريسدن الأفضل، وهامبورغ الأسرع، ولايبزيغ التي سيُتحدث عنها بعد عام.",
+   "start": 462.9,
+   "end": 470.46
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Wir vergleichen nicht Städte. Wir vergleichen Zeitpunkte.",
+   "ar": "نحن لا نقارن مدناً. نقارن لحظات.",
+   "start": 470.81,
+   "end": 475.29
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 476.29,
+   "end": 480.89
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Frage eins. Warum ist die Rangliste falsch?",
+   "ar": "السؤال الأول. لماذا الترتيب خاطئ؟",
+   "start": 481.24,
+   "end": 485.52
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Weil die Städte unterschiedlich lange laufen: vier Jahre, drei Monate, zwei Wochen.",
+   "ar": "لأن المدن تعمل منذ مدد مختلفة: أربع سنوات، وثلاثة أشهر، وأسبوعين.",
+   "start": 485.87,
+   "end": 492.83
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wie hoch sind die Zahlen pro Monat?",
+   "ar": "السؤال الثاني. وكم الأرقام الشهرية؟",
+   "start": 493.18,
+   "end": 497.98
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Dresden sechsundzwanzig, Hamburg sechsundzwanzig, Leipzig fünfzehn.",
+   "ar": "دريسدن ستة وعشرون، وهامبورغ ستة وعشرون، ولايبزيغ خمسة عشر.",
+   "start": 498.33,
+   "end": 505.89
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Frage drei. Welche Stadt ist die beste, und warum?",
+   "ar": "السؤال الثالث. وأي مدينة الأفضل ولماذا؟",
+   "start": 506.24,
+   "end": 510.76
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Dresden: beste Zahlen, längste Erfahrung, schwierigster Anfang.",
+   "ar": "دريسدن: أفضل الأرقام، وأطول خبرة، وأصعب بداية.",
+   "start": 511.11,
+   "end": 517.07
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Frage vier. Was bedeutet das Sternchen in der Tabelle?",
+   "ar": "السؤال الرابع. وماذا تعني النجمة في الجدول؟",
+   "start": 517.42,
+   "end": 522.58
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Dass die Zahlen wegen der unterschiedlichen Laufzeit nicht vergleichbar sind.",
+   "ar": "أن الأرقام غير قابلة للمقارنة بسبب اختلاف مدة التشغيل.",
+   "start": 522.93,
+   "end": 527.69
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Frage fünf. Was ist Annas Satz für den Termin?",
+   "ar": "السؤال الخامس. وما جملة آنا للموعد؟",
+   "start": 528.04,
+   "end": 532.28
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Wir vergleichen nicht Städte. Wir vergleichen Zeitpunkte.",
+   "ar": "نحن لا نقارن مدناً. نقارن لحظات.",
+   "start": 532.63,
+   "end": 537.15
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 538.15,
+   "end": 541.99
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "der Vergleich — das Nebeneinanderstellen von zwei Dingen.",
+   "ar": "المقارنة — وضع شيئين جنباً إلى جنب.",
+   "start": 542.34,
+   "end": 547.18
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "die Bezugsgröße — das, worauf sich eine Zahl bezieht.",
+   "ar": "المرجع — ما يعود إليه الرقم.",
+   "start": 547.53,
+   "end": 553.17
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "der Vorsprung — der Abstand nach vorn.",
+   "ar": "التقدم — الفارق إلى الأمام.",
+   "start": 553.52,
+   "end": 557.2
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "der Rückstand — der Abstand nach hinten.",
+   "ar": "التخلف — الفارق إلى الخلف.",
+   "start": 557.55,
+   "end": 561.31
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "die Verzerrung — wenn ein Vergleich schief ist, ohne dass es jemand merkt.",
+   "ar": "التشويه — حين تكون المقارنة غير عادلة دون أن يلاحظ أحد.",
+   "start": 561.66,
+   "end": 567.26
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "gleichauf — mit demselben Stand.",
+   "ar": "متساوٍ — بالوضع نفسه.",
+   "start": 567.61,
+   "end": 570.93
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "die Laufzeit — wie lange etwas schon läuft.",
+   "ar": "مدة التشغيل — منذ متى يعمل الشيء.",
+   "start": 571.28,
+   "end": 575.04
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "je ... desto — zwei Dinge, die sich gemeinsam verändern.",
+   "ar": "كلما ... كلما — أمران يتغيران معاً.",
+   "start": 575.39,
+   "end": 580.15
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "gegenüber — im Vergleich mit, oft am Satzanfang.",
+   "ar": "مقابل — بالمقارنة مع، وغالباً في بداية الجملة.",
+   "start": 580.5,
+   "end": 585.74
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "doppelt so hoch — zweimal so viel.",
+   "ar": "الضعف — مرتين بقدر.",
+   "start": 586.09,
+   "end": 589.57
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "aufholen — den Abstand kleiner machen.",
+   "ar": "يلحق — يقلل الفارق.",
+   "start": 589.92,
+   "end": 593.44
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "die Fußnote — die kleine Anmerkung unter dem Text.",
+   "ar": "الحاشية — الملاحظة الصغيرة تحت النص.",
+   "start": 593.79,
+   "end": 598.87
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 599.87,
+   "end": 603.19
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: vergleicht zwei Dinge mit im Vergleich zu und mit gegenüber.",
+   "ar": "المهمة الأولى: قارنوا بين شيئين بـ «im Vergleich zu» و«gegenüber».",
+   "start": 603.54,
+   "end": 610.66
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit je ... desto über etwas, das ihr beobachtet habt.",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بـ «je ... desto» عن شيء لاحظتموه.",
+   "start": 611.01,
+   "end": 618.93
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt einen doppelten Komparativ, zum Beispiel: die Zahlen werden immer besser.",
+   "ar": "المهمة الثالثة: اكتبوا مقارنة مزدوجة، مثلاً: الأرقام تتحسن أكثر فأكثر.",
+   "start": 619.28,
+   "end": 627.28
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 627.63,
+   "end": 633.55
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: nennt eine Zahl, die ohne Bezugsgröße nichts bedeutet, und erklärt warum.",
+   "ar": "المهمة الخامسة: اذكروا رقماً لا يعني شيئاً بلا مرجع، واشرحوا لماذا.",
+   "start": 633.9,
+   "end": 641.3
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 641.65,
+   "end": 646.85
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 647.2,
+   "end": 652.28
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Das war «Der Vergleich», die sechzehnte Folge auf Niveau C2.",
+   "ar": "كانت هذه «المقارنة»، الحلقة السادسة عشرة في المستوى المتقدم الثاني.",
+   "start": 653.28,
+   "end": 658.16
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge sitzen Anna und Jonas zum ersten Mal seit zwei Jahren ohne Tagesordnung zusammen.",
+   "ar": "في الحلقة القادمة تجلس آنا ويوناس معاً لأول مرة منذ عامين دون جدول أعمال.",
+   "start": 658.51,
+   "end": 666.55
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Und sie sagen die Sätze, die sie das ganze Jahr nicht gesagt haben.",
+   "ar": "ويقولان الجمل التي لم يقولاها طوال العام.",
+   "start": 666.9,
+   "end": 671.5
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 671.85,
+   "end": 676.69
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 677.04,
+   "end": 683.0
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 683.35,
+   "end": 688.39
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 688.74,
+   "end": 693.26
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 693.61,
+   "end": 697.33
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 697.68,
+   "end": 702.84
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 703.19,
+   "end": 706.71
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 707.06,
+   "end": 710.54
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 145,
+  "ver": "a8ad279e",
+  "prefix": "de-c2-ep16"
+ }
+}

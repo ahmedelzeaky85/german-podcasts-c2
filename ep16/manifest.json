@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep16",
+ "order": 16,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Der Vergleich",
+ "titleAr": "المقارنة",
+ "durationSeconds": 710.54,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18583560,
+   "sha256": "ac8a85777bc8f6aadd8c3a5d289c21d7195575719968f0896188426512cf5d87"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12966684,
+   "sha256": "cc5ab0668769de55f5b7b7666f57d000587627aa3479f305f0e50feb973d8a5d"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10551665,
+   "sha256": "c723eacb08dbc7734c2ffa3b0fd354870a0d6a1a4cd3c134acbfa9621f5a3427"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 145,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 145,
+  "ver": "a8ad279e",
+  "prefix": "de-c2-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 15786,
+ "arVttSha256": "9c93dc29b2a5ccffef4a7fce45125658d97ce2f319bcad23cf3b2468b546d6b2",
+ "arabicLatinLines": []
+}
