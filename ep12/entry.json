@@ -1,0 +1,1386 @@
+{
+ "id": "de-c2-ep12",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 12,
+ "titleEn": "Der Rücktritt",
+ "titleAr": "التنحي",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 761.74,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.12
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge zwölf.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة الثانية عشرة.",
+   "start": 7.47,
+   "end": 11.15
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Drei Wochen vor der Eröffnung kündigt die Leiterin in Dresden. Drei Sätze, kein Grund.",
+   "ar": "قبل ثلاثة أسابيع من الافتتاح تستقيل مديرة دريسدن. ثلاث جمل، ودون سبب.",
+   "start": 11.5,
+   "end": 18.18
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der Rücktritt».",
+   "ar": "القصة عنوانها «التنحي».",
+   "start": 18.53,
+   "end": 21.25
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um drei Sätze, um zwei Arten zu halten und um ein Zeugnis, das mehr sagt als ein Gespräch.",
+   "ar": "الأمر يتعلق بثلاث جمل، وطريقتين للإبقاء، وشهادة تقول أكثر من حديث.",
+   "start": 21.6,
+   "end": 29.88
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir die Wiedergabe von Gefühlen mit Genauigkeit, nicht mit Adjektiven.",
+   "ar": "في هذا المستوى نتمرن على نقل المشاعر بدقة، لا بالصفات.",
+   "start": 30.23,
+   "end": 36.79
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 37.14,
+   "end": 42.42
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 42.77,
+   "end": 49.61
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 49.96,
+   "end": 55.52
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 56.52,
+   "end": 59.48
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Reuter hat gekündigt. Drei Sätze per Mail, ohne Grund.",
+   "ar": "استقالت رويتر. ثلاث جمل بالبريد، دون سبب.",
+   "start": 59.83,
+   "end": 64.55
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Lies sie mir vor.",
+   "ar": "اقرأها لي.",
+   "start": 64.9,
+   "end": 66.46
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Ich kündige zum Monatsende. Ich danke für die vier Jahre. Bitte um ein Gespräch.",
+   "ar": "أستقيل من نهاية الشهر. أشكر على أربع سنوات. وأرجو حديثاً.",
+   "start": 66.81,
+   "end": 73.57
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Das ist alles?",
+   "ar": "وهذا كل شيء؟",
+   "start": 73.92,
+   "end": 75.56
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Das ist alles.",
+   "ar": "هذا كل شيء.",
+   "start": 75.91,
+   "end": 77.47
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Drei Wochen vor der Eröffnung.",
+   "ar": "قبل ثلاثة أسابيع من الافتتاح.",
+   "start": 77.82,
+   "end": 80.54
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Drei Wochen und zwei Tage.",
+   "ar": "ثلاثة أسابيع ويومان.",
+   "start": 80.89,
+   "end": 83.89
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 84.24,
+   "end": 85.2
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Sie schreibt es nicht. Und ich glaube, sie wird es auch nicht sagen.",
+   "ar": "لا تكتب ذلك. وأظنها لن تقوله أيضاً.",
+   "start": 85.55,
+   "end": 89.87
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Dann frage ich sie.",
+   "ar": "فسأسألها.",
+   "start": 90.22,
+   "end": 92.1
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Du kannst fragen. Du bekommst nur keine Antwort, die dir hilft.",
+   "ar": "يمكنك أن تسألي. لكنك لن تحصلي على جواب يفيدك.",
+   "start": 92.45,
+   "end": 97.13
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Was hilft mir dann?",
+   "ar": "وما يفيدني إذن؟",
+   "start": 97.48,
+   "end": 99.24
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Dass du sie nicht hältst, wenn sie gehen will.",
+   "ar": "ألا تحاولي إبقاءها إن كانت تريد الذهاب.",
+   "start": 99.59,
+   "end": 102.63
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Ich will sie aber halten.",
+   "ar": "لكنني أريد إبقاءها.",
+   "start": 102.98,
+   "end": 105.1
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Das ist der erste Satz, den du heute überdenken solltest.",
+   "ar": "هذه أول جملة يجب أن تعيدي النظر فيها اليوم.",
+   "start": 105.45,
+   "end": 109.29
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 109.64,
+   "end": 110.64
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Weil Halten und Festhalten zwei verschiedene Wörter sind.",
+   "ar": "لأن «الإبقاء» و«التمسك» كلمتان مختلفتان.",
+   "start": 110.99,
+   "end": 116.31
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Für mich sind sie dasselbe.",
+   "ar": "بالنسبة لي هما الشيء نفسه.",
+   "start": 116.66,
+   "end": 118.94
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Für sie nicht. Und sie ist die Person, um die es geht.",
+   "ar": "بالنسبة لها لا. وهي الشخص المعني.",
+   "start": 119.29,
+   "end": 123.45
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Was ist der Unterschied?",
+   "ar": "وما الفرق؟",
+   "start": 123.8,
+   "end": 125.6
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Halten heißt: ich will, dass du bleibst, weil es für dich gut ist.",
+   "ar": "الإبقاء يعني: أريدك أن تبقي لأنه أفضل لك.",
+   "start": 125.95,
+   "end": 131.27
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Und festhalten?",
+   "ar": "والتمسك؟",
+   "start": 131.62,
+   "end": 133.5
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Festhalten heißt: ich will, dass du bleibst, weil es für mich gut ist.",
+   "ar": "والتمسك يعني: أريدك أن تبقي لأنه أفضل لي.",
+   "start": 133.85,
+   "end": 139.29
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Und wenn beides stimmt?",
+   "ar": "وإن كان الاثنان صحيحين؟",
+   "start": 139.64,
+   "end": 141.84
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Dann sagst du zuerst den ersten Satz. Und du sagst ihn ehrlich.",
+   "ar": "فتقولين الجملة الأولى أولاً. وتقولينها بصدق.",
+   "start": 142.19,
+   "end": 146.67
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Reuter kündigt zum Monatsende, drei Wochen und zwei Tage vor der Eröffnung.",
+   "ar": "تستقيل رويتر من نهاية الشهر، أي قبل ثلاثة أسابيع ويومين من الافتتاح.",
+   "start": 147.67,
+   "end": 153.63
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Sie schreibt drei Sätze: Ich kündige. Ich danke. Bitte um ein Gespräch.",
+   "ar": "تكتب ثلاث جمل: أستقيل. أشكر. أرجو حديثاً.",
+   "start": 153.98,
+   "end": 161.18
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Halten heißt: ich will, dass du bleibst, weil es für dich gut ist.",
+   "ar": "الإبقاء يعني: أريدك أن تبقي لأنه أفضل لك.",
+   "start": 161.53,
+   "end": 166.25
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Festhalten heißt: ich will, dass du bleibst, weil es für mich gut ist.",
+   "ar": "والتمسك يعني: أريدك أن تبقي لأنه أفضل لي.",
+   "start": 166.6,
+   "end": 171.72
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Wenn beides stimmt, sagt man zuerst den ersten Satz, und man sagt ihn ehrlich.",
+   "ar": "وإن كان الاثنان صحيحين يُقال الأول أولاً، بصدق.",
+   "start": 172.07,
+   "end": 178.27
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 179.27,
+   "end": 181.31
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Ich habe mit ihr gesprochen. Zwei Stunden.",
+   "ar": "تحدثت معها. ساعتان.",
+   "start": 181.66,
+   "end": 185.02
+  },
+  {
+   "n": 43,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 185.37,
+   "end": 186.25
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Sie hat einen Grund genannt, und der Grund ist nicht der Grund.",
+   "ar": "ذكرت سبباً، والسبب ليس السبب.",
+   "start": 186.6,
+   "end": 191.28
+  },
+  {
+   "n": 45,
+   "speaker": "Jonas",
+   "en": "Was hat sie gesagt?",
+   "ar": "وماذا قالت؟",
+   "start": 191.63,
+   "end": 193.43
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Sie sagt, sie könne das neue Verfahren nicht mehr mittragen.",
+   "ar": "تقول إنها لم تعد تستطيع تحمل الإجراء الجديد.",
+   "start": 193.78,
+   "end": 198.02
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Und was ist der wirkliche Grund?",
+   "ar": "وما السبب الحقيقي؟",
+   "start": 198.37,
+   "end": 200.53
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Sie sagt es nicht mit einem Satz. Sie sagt es mit fünf.",
+   "ar": "لا تقوله بجملة واحدة. تقوله بخمس.",
+   "start": 200.88,
+   "end": 205.32
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Sag mir die fünf.",
+   "ar": "قولي لي الخمس.",
+   "start": 205.67,
+   "end": 207.63
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Sie sagt, sie sei vier Jahre die Erste gewesen. Sie sei es nicht mehr.",
+   "ar": "تقول إنها كانت الأولى أربع سنوات. ولم تعد.",
+   "start": 207.98,
+   "end": 213.78
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 214.13,
+   "end": 215.37
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Sie sagt, sie habe das Gefühl, jede Woche etwas zu erklären, das sie nicht entschieden hat.",
+   "ar": "وتقول إنها تشعر بأنها تشرح كل أسبوع شيئاً لم تقرره.",
+   "start": 215.72,
+   "end": 222.68
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Und der fünfte Satz?",
+   "ar": "والجملة الخامسة؟",
+   "start": 223.03,
+   "end": 224.91
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Der fünfte Satz ist: Ich bin müde, und ich möchte nicht mehr müde sein.",
+   "ar": "الجملة الخامسة هي: أنا متعبة، ولا أريد أن أبقى متعبة.",
+   "start": 225.26,
+   "end": 231.42
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Hat sie geweint?",
+   "ar": "وهل بكت؟",
+   "start": 231.77,
+   "end": 233.41
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Nein. Sie hat gewartet, bis ich etwas sage.",
+   "ar": "لا. انتظرت حتى أقول شيئاً.",
+   "start": 233.76,
+   "end": 237.88
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Und was hast du gesagt?",
+   "ar": "وماذا قلتِ؟",
+   "start": 238.23,
+   "end": 240.19
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: Das verstehe ich.",
+   "ar": "قلت: هذا أفهمه.",
+   "start": 240.54,
+   "end": 243.7
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Nur das?",
+   "ar": "وهذا فقط؟",
+   "start": 244.05,
+   "end": 245.33
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Erst nur das. Alles andere wäre zu früh gewesen.",
+   "ar": "أولاً هذا فقط. وكل ما عداه كان سيكون مبكراً.",
+   "start": 245.68,
+   "end": 249.84
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Das ist der echte Satz.",
+   "ar": "هذه هي الجملة الحقيقية.",
+   "start": 250.19,
+   "end": 252.55
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Und er hat keinen Grund, den man prüfen kann.",
+   "ar": "وهي بلا سبب يمكن فحصه.",
+   "start": 252.9,
+   "end": 256.1
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Deshalb steht er nicht in der Mail.",
+   "ar": "ولهذا ليست في الرسالة.",
+   "start": 256.45,
+   "end": 259.05
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Was mache ich jetzt?",
+   "ar": "وماذا أفعل الآن؟",
+   "start": 259.4,
+   "end": 261.16
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Zwei Möglichkeiten. Und du musst dich in den nächsten zwei Tagen entscheiden.",
+   "ar": "احتمالان. وعليك أن تقرري في اليومين القادمين.",
+   "start": 261.51,
+   "end": 266.99
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Die erste?",
+   "ar": "الأول؟",
+   "start": 267.34,
+   "end": 268.7
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Du hältst sie. Du bietest ihr mehr Geld, weniger Aufgaben, eine andere Rolle.",
+   "ar": "تبقينها. تعرضين عليها مالاً أكثر، ومهام أقل، ودوراً آخر.",
+   "start": 269.05,
+   "end": 275.25
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Und die zweite?",
+   "ar": "والثاني؟",
+   "start": 275.6,
+   "end": 277.36
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Du lässt sie gehen, und zwar so, dass sie in einem Jahr sagen kann, es sei gut gewesen.",
+   "ar": "تدعينها تذهب، وبطريقة تجعلها تقول بعد عام إنه كان جيداً.",
+   "start": 277.71,
+   "end": 283.87
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Und wenn sie bleibt, weil ich sie halte?",
+   "ar": "وإن بقيت لأنني أبقيتها؟",
+   "start": 284.22,
+   "end": 287.02
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Dann bleibt sie drei Monate und geht im Januar. Und im Januar ist es teurer.",
+   "ar": "فتبقى ثلاثة أشهر وتذهب في يناير. وفي يناير يكون الثمن أغلى.",
+   "start": 287.37,
+   "end": 293.37
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Warum teurer?",
+   "ar": "ولماذا أغلى؟",
+   "start": 293.72,
+   "end": 295.12
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Weil sie dann nach der Eröffnung geht, und alle werden es gesehen haben.",
+   "ar": "لأنها حينها تذهب بعد الافتتاح، وسيكون الجميع قد رأى ذلك.",
+   "start": 295.47,
+   "end": 300.23
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Und wenn sie jetzt geht?",
+   "ar": "وإن ذهبت الآن؟",
+   "start": 300.58,
+   "end": 302.54
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Dann geht sie vor der Eröffnung, und niemand hat Zeit, darüber zu reden.",
+   "ar": "فتذهب قبل الافتتاح، ولا يكون لأحد وقت للحديث عنه.",
+   "start": 302.89,
+   "end": 307.85
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Und was ist mit den vier Jahren?",
+   "ar": "وماذا عن السنوات الأربع؟",
+   "start": 308.2,
+   "end": 310.92
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Die bleiben. Aber sie bleiben nur, wenn sie im Guten geht.",
+   "ar": "تبقى. لكنها تبقى فقط إن ذهبت وهي راضية.",
+   "start": 311.27,
+   "end": 315.59
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Also ist es auch mein Vorteil.",
+   "ar": "إذاً هو في مصلحتي أيضاً.",
+   "start": 315.94,
+   "end": 318.42
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Ja. Und deshalb ist es kein Widerspruch.",
+   "ar": "نعم. ولهذا ليس تناقضاً.",
+   "start": 318.77,
+   "end": 322.01
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Es fühlt sich aber wie einer an.",
+   "ar": "لكنه يبدو كتناقض.",
+   "start": 322.36,
+   "end": 324.88
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "So fühlen sich die meisten richtigen Entscheidungen an.",
+   "ar": "هكذا تبدو معظم القرارات الصحيحة.",
+   "start": 325.23,
+   "end": 328.87
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Sie nennt einen Grund, und der Grund ist nicht der Grund.",
+   "ar": "تذكر سبباً، والسبب ليس السبب.",
+   "start": 329.87,
+   "end": 334.47
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Sie sagt: Ich bin müde, und ich möchte nicht mehr müde sein.",
+   "ar": "تقول: أنا متعبة، ولا أريد أن أبقى متعبة.",
+   "start": 334.82,
+   "end": 340.34
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Dieser Satz hat keinen Grund, den man prüfen kann. Deshalb steht er nicht in der Mail.",
+   "ar": "هذه الجملة بلا سبب يمكن فحصه. ولهذا ليست في الرسالة.",
+   "start": 340.69,
+   "end": 346.25
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Zwei Möglichkeiten: halten oder gehen lassen, und zwar so, dass es gut war.",
+   "ar": "احتمالان: الإبقاء أو تركها تذهب، وبطريقة تجعل الأمر جيداً.",
+   "start": 346.6,
+   "end": 353.08
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Wenn sie bleibt, weil man sie hält, bleibt sie drei Monate und geht im Januar.",
+   "ar": "إن بقيت لأن أحداً أبقاها، بقيت ثلاثة أشهر وذهبت في يناير.",
+   "start": 353.43,
+   "end": 358.99
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 359.99,
+   "end": 362.51
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Und? Was hast du ihr angeboten?",
+   "ar": "وماذا عرضت عليها؟",
+   "start": 362.86,
+   "end": 365.3
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Ich habe ihr drei Dinge angeboten, und keines davon war Geld.",
+   "ar": "عرضت عليها ثلاثة أشياء، ولا واحد منها مال.",
+   "start": 365.65,
+   "end": 370.33
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Erstens?",
+   "ar": "أولاً؟",
+   "start": 370.68,
+   "end": 371.8
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Sie bleibt bis zur Eröffnung. Danach geht sie. Mit meinem Dank und ohne Kommentar.",
+   "ar": "تبقى حتى الافتتاح. ثم تذهب. بشكري ودون تعليق.",
+   "start": 372.15,
+   "end": 379.03
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Zweitens?",
+   "ar": "ثانياً؟",
+   "start": 379.38,
+   "end": 380.7
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Ein Aufhebungsvertrag, drei Monate, bezahlt, mit Freistellung ab dem Tag nach der Eröffnung.",
+   "ar": "اتفاق إنهاء، ثلاثة أشهر مدفوعة، مع إعفاء من العمل من اليوم التالي للافتتاح.",
+   "start": 381.05,
+   "end": 388.85
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Und drittens?",
+   "ar": "وثالثاً؟",
+   "start": 389.2,
+   "end": 390.96
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Ein Zeugnis, das ich ihr vorher zeige, damit sie weiß, was darin steht.",
+   "ar": "شهادة أُريها لها مسبقاً، لتعرف ما فيها.",
+   "start": 391.31,
+   "end": 396.59
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Das ist mehr, als sie verlangt hat.",
+   "ar": "هذا أكثر مما طلبته.",
+   "start": 396.94,
+   "end": 399.42
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Es ist das, was ich geben kann, ohne mich zu verbiegen.",
+   "ar": "إنه ما أستطيع تقديمه دون أن ألتوي.",
+   "start": 399.77,
+   "end": 403.73
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Und was hat sie gesagt?",
+   "ar": "وماذا قالت؟",
+   "start": 404.08,
+   "end": 405.96
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Sie hat zehn Sekunden geschwiegen. Dann hat sie gesagt: Das ist ein Abschied, kein Rauswurf.",
+   "ar": "صمتت عشر ثوانٍ. ثم قالت: هذا وداع، لا طرد.",
+   "start": 406.31,
+   "end": 413.63
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 413.98,
+   "end": 415.22
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Dann hat sie gesagt, sie bleibe bis zur Eröffnung.",
+   "ar": "ثم قالت إنها ستبقى حتى الافتتاح.",
+   "start": 415.57,
+   "end": 419.09
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Du hast sie also doch gehalten.",
+   "ar": "إذاً أبقيتِها في النهاية.",
+   "start": 419.44,
+   "end": 421.6
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Ich habe sie nicht gehalten. Ich habe sie gehen lassen, mit einem Datum.",
+   "ar": "لم أُبقِها. بل تركتها تذهب، مع تاريخ.",
+   "start": 421.95,
+   "end": 427.35
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Das ist ein Unterschied, den man erst nach Jahren sieht.",
+   "ar": "هذا فرق لا يُرى إلا بعد سنوات.",
+   "start": 427.7,
+   "end": 430.98
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Und das Zeugnis?",
+   "ar": "والشهادة؟",
+   "start": 431.33,
+   "end": 432.85
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Was steht drin?",
+   "ar": "وماذا فيها؟",
+   "start": 433.2,
+   "end": 434.64
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Vier Jahre, volle Verantwortung, und ein Satz über die Art, wie sie mit Menschen gesprochen hat.",
+   "ar": "أربع سنوات، ومسؤولية كاملة، وجملة عن طريقتها في الحديث مع الناس.",
+   "start": 434.99,
+   "end": 441.83
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Und der Satz über das Verfahren?",
+   "ar": "والجملة عن الإجراء؟",
+   "start": 442.18,
+   "end": 445.02
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Der steht nicht drin. Zeugnisse sind keine Gerichtsakten.",
+   "ar": "ليست فيها. الشهادات ليست ملفات محاكم.",
+   "start": 445.37,
+   "end": 449.57
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Das ist die klügste Entscheidung dieser Woche.",
+   "ar": "هذا أذكى قرار هذا الأسبوع.",
+   "start": 449.92,
+   "end": 453.32
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Es war die schwerste.",
+   "ar": "كان أصعبها.",
+   "start": 453.67,
+   "end": 455.59
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Und die Nachfolge?",
+   "ar": "ومن يخلفها؟",
+   "start": 455.94,
+   "end": 457.86
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Frau Reuter schlägt jemanden vor. Und ich höre mir den Vorschlag an, bevor ich entscheide.",
+   "ar": "تقترح السيدة رويتر شخصاً. وسأسمع الاقتراح قبل أن أقرر.",
+   "start": 458.21,
+   "end": 464.49
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Warum hörst du ihn dir an?",
+   "ar": "ولماذا تسمعينه؟",
+   "start": 464.84,
+   "end": 467.08
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Weil sie vier Jahre dort war und ich drei Wochen.",
+   "ar": "لأنها كانت هناك أربع سنوات، وأنا ثلاثة أسابيع.",
+   "start": 467.43,
+   "end": 471.63
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Und wenn ihr Vorschlag schlecht ist?",
+   "ar": "وإن كان اقتراحها سيئاً؟",
+   "start": 471.98,
+   "end": 474.34
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Dann sage ich es ihr, bevor ich es anderen sage.",
+   "ar": "فسأقول لها قبل أن أقوله لغيرها.",
+   "start": 474.69,
+   "end": 478.57
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Und wenn sie darauf besteht?",
+   "ar": "وإن أصرّت؟",
+   "start": 478.92,
+   "end": 481.04
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Dann entscheide ich anders, und ich sage ihr auch das.",
+   "ar": "فسأقرر بشكل مختلف، وسأقول لها ذلك أيضاً.",
+   "start": 481.39,
+   "end": 485.19
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Das wird ein unangenehmer Freitag.",
+   "ar": "سيكون جمعة غير مريحة.",
+   "start": 485.54,
+   "end": 488.74
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Es ist der letzte Freitag, an dem sie da ist.",
+   "ar": "إنه آخر جمعة تكون فيها موجودة.",
+   "start": 489.09,
+   "end": 492.49
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Anna bietet drei Dinge an, und keines davon ist Geld.",
+   "ar": "تعرض آنا ثلاثة أشياء، ولا واحد منها مال.",
+   "start": 493.49,
+   "end": 498.09
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Sie bleibt bis zur Eröffnung und geht danach, mit Dank und ohne Kommentar.",
+   "ar": "تبقى حتى الافتتاح وتذهب بعده، بشكر ودون تعليق.",
+   "start": 498.44,
+   "end": 504.04
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Aufhebungsvertrag, drei Monate bezahlt, Freistellung ab dem Tag nach der Eröffnung.",
+   "ar": "اتفاق إنهاء، ثلاثة أشهر مدفوعة، وإعفاء من اليوم التالي للافتتاح.",
+   "start": 504.39,
+   "end": 510.51
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Das Zeugnis zeigt sie ihr vorher, damit sie weiß, was darin steht.",
+   "ar": "وتُريها الشهادة مسبقاً لتعرف ما فيها.",
+   "start": 510.86,
+   "end": 515.54
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Reuter sagt: Das ist ein Abschied, kein Rauswurf.",
+   "ar": "تقول رويتر: هذا وداع، لا طرد.",
+   "start": 515.89,
+   "end": 520.05
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 521.05,
+   "end": 525.73
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Frage eins. Wann kündigt Reuter?",
+   "ar": "السؤال الأول. ومتى تستقيل رويتر؟",
+   "start": 526.08,
+   "end": 529.88
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Zum Monatsende, drei Wochen und zwei Tage vor der Eröffnung.",
+   "ar": "من نهاية الشهر، أي قبل ثلاثة أسابيع ويومين من الافتتاح.",
+   "start": 530.23,
+   "end": 535.67
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Frage zwei. Was ist der Unterschied zwischen halten und festhalten?",
+   "ar": "السؤال الثاني. ما الفرق بين «halten» و«festhalten»؟",
+   "start": 536.02,
+   "end": 542.02
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Halten will das Beste für den anderen. Festhalten will das Beste für sich.",
+   "ar": "الإبقاء يريد الأفضل للآخر. والتمسك يريد الأفضل للنفس.",
+   "start": 542.37,
+   "end": 547.85
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Frage drei. Was ist Reuters echter Satz?",
+   "ar": "السؤال الثالث. وما جملة رويتر الحقيقية؟",
+   "start": 548.2,
+   "end": 552.44
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Ich bin müde, und ich möchte nicht mehr müde sein.",
+   "ar": "أنا متعبة، ولا أريد أن أبقى متعبة.",
+   "start": 552.79,
+   "end": 556.87
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Frage vier. Was bietet Anna an?",
+   "ar": "السؤال الرابع. وماذا تعرض آنا؟",
+   "start": 557.22,
+   "end": 560.86
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Bleiben bis zur Eröffnung, Aufhebungsvertrag mit drei Monaten, ein Zeugnis vorher gezeigt.",
+   "ar": "البقاء حتى الافتتاح، واتفاق إنهاء بثلاثة أشهر، وشهادة تُرى مسبقاً.",
+   "start": 561.21,
+   "end": 568.05
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Frage fünf. Warum hört Anna den Vorschlag für die Nachfolge an?",
+   "ar": "السؤال الخامس. ولماذا تسمع اقتراح الخَلَف؟",
+   "start": 568.4,
+   "end": 573.92
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Weil Reuter vier Jahre dort war und Anna drei Wochen.",
+   "ar": "لأن رويتر كانت هناك أربع سنوات، وآنا ثلاثة أسابيع.",
+   "start": 574.27,
+   "end": 579.27
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 580.27,
+   "end": 584.63
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "der Rücktritt — das freiwillige Aufgeben einer Position.",
+   "ar": "التنحي — التخلي الطوعي عن منصب.",
+   "start": 584.98,
+   "end": 589.82
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "der Aufhebungsvertrag — die Vereinbarung, einen Vertrag einvernehmlich zu beenden.",
+   "ar": "اتفاق الإنهاء — اتفاق على إنهاء عقد بالتراضي.",
+   "start": 590.17,
+   "end": 596.93
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "die Freistellung — man muss nicht arbeiten und wird weiter bezahlt.",
+   "ar": "الإعفاء من العمل — لا يعمل المرء ويُدفع له.",
+   "start": 597.28,
+   "end": 602.64
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "der Übergang — die Zeit, in der eine Stelle neu besetzt wird.",
+   "ar": "الانتقال — الفترة التي يُشغل فيها المنصب من جديد.",
+   "start": 602.99,
+   "end": 608.83
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "die Nachfolge — wer nach jemandem die Stelle bekommt.",
+   "ar": "الخَلَف — من يأخذ المنصب بعد أحد.",
+   "start": 609.18,
+   "end": 614.34
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "das Zeugnis — das Schreiben über die Arbeit einer Person.",
+   "ar": "الشهادة — الكتاب عن عمل شخص.",
+   "start": 614.69,
+   "end": 619.45
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "festhalten — nicht loslassen wollen.",
+   "ar": "يتمسك — لا يريد الإفلات.",
+   "start": 619.8,
+   "end": 623.12
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "mittragen — eine Entscheidung innerlich akzeptieren und mitmachen.",
+   "ar": "يتحمل — يقبل قراراً داخلياً ويشارك فيه.",
+   "start": 623.47,
+   "end": 629.31
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "der Rauswurf — wenn jemand gehen muss, nicht gehen will.",
+   "ar": "الطرد — حين يجب على أحد أن يذهب ولا يريد.",
+   "start": 629.66,
+   "end": 634.86
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "der Abschied — das Gehen mit einem Ende, das beide akzeptieren.",
+   "ar": "الوداع — الذهاب بنهاية يقبلها الطرفان.",
+   "start": 635.21,
+   "end": 641.37
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "verbiegen — sich gegen die eigene Überzeugung verhalten.",
+   "ar": "يلتوي — يتصرف ضد قناعته.",
+   "start": 641.72,
+   "end": 646.88
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "die Eröffnung — der offizielle Anfang eines Angebots.",
+   "ar": "الافتتاح — البداية الرسمية لعرض.",
+   "start": 647.23,
+   "end": 652.83
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 653.83,
+   "end": 657.23
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: beschreibt ein Gefühl in drei Sätzen, ohne ein Adjektiv zu benutzen.",
+   "ar": "المهمة الأولى: صفوا شعوراً في ثلاث جمل دون استخدام صفة.",
+   "start": 657.58,
+   "end": 664.74
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt zwei Sätze mit halten und zwei mit festhalten.",
+   "ar": "المهمة الثانية: اكتبوا جملتين بـ «halten» وجملتين بـ «festhalten».",
+   "start": 665.09,
+   "end": 671.25
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt einen Aufhebungsvertrag in fünf Punkten, so knapp wie möglich.",
+   "ar": "المهمة الثالثة: اكتبوا اتفاق إنهاء في خمس نقاط، بأقصى إيجاز.",
+   "start": 671.6,
+   "end": 678.08
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 678.43,
+   "end": 684.47
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: schreibt zwei Sätze, die in ein gutes Zeugnis gehören, und zwei, die nicht hineingehören.",
+   "ar": "المهمة الخامسة: اكتبوا جملتين تصلحان لشهادة جيدة، وجملتين لا تصلحان.",
+   "start": 684.82,
+   "end": 693.66
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 694.01,
+   "end": 698.77
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 699.12,
+   "end": 704.32
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Das war «Der Rücktritt», die zwölfte Folge auf Niveau C2.",
+   "ar": "كانت هذه «التنحي»، الحلقة الثانية عشرة في المستوى المتقدم الثاني.",
+   "start": 705.32,
+   "end": 710.32
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge klingelt um drei Uhr nachts das Telefon, und in Hamburg steht alles still.",
+   "ar": "في الحلقة القادمة يرن الهاتف في الثالثة فجراً، ويتوقف كل شيء في هامبورغ.",
+   "start": 710.67,
+   "end": 717.07
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Anna muss in kurzen Sätzen sprechen, weil niemand Zeit für lange hat.",
+   "ar": "وعلى آنا أن تتحدث بجمل قصيرة، لأن لا أحد لديه وقت للطويلة.",
+   "start": 717.42,
+   "end": 722.14
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 722.49,
+   "end": 727.85
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 728.2,
+   "end": 734.08
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 734.43,
+   "end": 739.11
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 739.46,
+   "end": 744.62
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 744.97,
+   "end": 748.61
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 748.96,
+   "end": 754.16
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 754.51,
+   "end": 758.23
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 758.58,
+   "end": 761.74
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 169,
+  "ver": "7c340b99",
+  "prefix": "de-c2-ep12"
+ }
+}

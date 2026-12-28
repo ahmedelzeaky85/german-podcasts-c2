@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep12",
+ "order": 12,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Der Rücktritt",
+ "titleAr": "التنحي",
+ "durationSeconds": 761.74,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19997919,
+   "sha256": "45e98c382d5d89bfc93e7f8b8c9794b426e505f1ef0ef23333986b16ee374544"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13872455,
+   "sha256": "ce11b7fb613e9fc75f173ecb53657ae5fca48bd58dd54df70d2de58f1f838de1"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11247829,
+   "sha256": "8e99fa303a189ce6efe5cd8fa0c160a7b87cf0bab49f61717b9694056c00c026"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 169,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 169,
+  "ver": "7c340b99",
+  "prefix": "de-c2-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 16807,
+ "arVttSha256": "919d78c81f12941f1848b0fa7c2b13719faef12bc1669242899dab653d4e82e8",
+ "arabicLatinLines": []
+}
