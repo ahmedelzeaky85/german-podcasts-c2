@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep18",
+ "order": 18,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Der Korb",
+ "titleAr": "الرفض المهذّب",
+ "durationSeconds": 791.12,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20573728,
+   "sha256": "22dc6dd2d90d73a6fabdb894242373a2749f586b2e32b8d47a7ed4e3143c4aac"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14367601,
+   "sha256": "b99fddfd70cb20b3959acfcf0e2e0a0815bebaa35d42c99a4dbefc2866dca1fd"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11621250,
+   "sha256": "aa869933c8393040b01af77e0d24e13284c1d8fc38fb89b2ba848dc3c0c05514"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 179,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 179,
+  "ver": "2b965af2",
+  "prefix": "de-c2-ep18"
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 17401,
+ "arVttSha256": "6486ea45bb448787eea361e1cc4eb7d88a8a6c3b60783407d81a685894760c14",
+ "arabicLatinLines": []
+}

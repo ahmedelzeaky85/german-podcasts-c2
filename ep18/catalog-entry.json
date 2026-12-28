@@ -1,0 +1,1488 @@
+{
+ "id": "de-c2-ep18",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 18,
+ "titleEn": "Der Korb",
+ "titleAr": "الرفض المهذّب",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 791.12,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep18/720.mp4",
+   "bytes": 20573728,
+   "producerVerified": false,
+   "sha256": "22dc6dd2d90d73a6fabdb894242373a2749f586b2e32b8d47a7ed4e3143c4aac"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep18/480.mp4",
+   "bytes": 14367601,
+   "producerVerified": false,
+   "sha256": "b99fddfd70cb20b3959acfcf0e2e0a0815bebaa35d42c99a4dbefc2866dca1fd"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep18/240.mp4",
+   "bytes": 11621250,
+   "producerVerified": false,
+   "sha256": "aa869933c8393040b01af77e0d24e13284c1d8fc38fb89b2ba848dc3c0c05514"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep18/ep18.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.56
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge achtzehn.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة الثامنة عشرة.",
+   "start": 7.91,
+   "end": 11.71
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Das Ministerium will eine vierte Stadt. Im März. Ohne zusätzliches Geld.",
+   "ar": "تريد الوزارة مدينة رابعة. في مارس. وبلا مال إضافي.",
+   "start": 12.06,
+   "end": 17.78
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der Korb».",
+   "ar": "القصة عنوانها «الرفض المهذّب».",
+   "start": 18.13,
+   "end": 20.77
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um ein Lob, das eine Bitte ist, um einen Korb, der keiner sein soll, und um ein kleineres Ja.",
+   "ar": "الأمر يتعلق بثناء هو في الحقيقة طلب، ورفض لا يجب أن يبدو رفضاً، و«نعم» أصغر.",
+   "start": 21.12,
+   "end": 29.36
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir die Absage: Konjunktiv II, Abschwächung und eine Kette von Gründen, die niemanden beleidigt.",
+   "ar": "في هذا المستوى نتمرن على الاعتذار عن الطلب: صيغة الشرط الثاني، والتخفيف، وسلسلة أسباب لا تجرح أحداً.",
+   "start": 29.71,
+   "end": 39.43
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 39.78,
+   "end": 44.98
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 45.33,
+   "end": 51.57
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 51.92,
+   "end": 57.4
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 58.4,
+   "end": 61.0
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Der Brief vom Ministerium. Zwei Seiten. Und die erste Seite ist ein Lob.",
+   "ar": "رسالة من الوزارة. صفحتان. والأولى ثناء.",
+   "start": 61.35,
+   "end": 67.79
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Und die zweite?",
+   "ar": "والثانية؟",
+   "start": 68.14,
+   "end": 69.82
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Die zweite ist eine Bitte.",
+   "ar": "الثانية طلب.",
+   "start": 70.17,
+   "end": 72.57
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Lies die Bitte vor.",
+   "ar": "اقرأ الطلب.",
+   "start": 72.92,
+   "end": 74.76
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Vor dem Hintergrund der erfolgreichen Arbeit in drei Städten regen wir an, das Programm ab März auf eine vierte Stadt auszuweiten.",
+   "ar": "على خلفية العمل الناجح في ثلاث مدن، نقترح توسيع البرنامج إلى مدينة رابعة من مارس.",
+   "start": 75.11,
+   "end": 83.99
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Welche Stadt?",
+   "ar": "أي مدينة؟",
+   "start": 84.34,
+   "end": 85.94
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "München.",
+   "ar": "ميونيخ.",
+   "start": 86.29,
+   "end": 87.61
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Und das Geld?",
+   "ar": "والمال؟",
+   "start": 87.96,
+   "end": 89.28
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Steht nicht drin.",
+   "ar": "غير مذكور.",
+   "start": 89.63,
+   "end": 91.07
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Es steht nicht drin, weil es keines gibt.",
+   "ar": "غير مذكور لأنه لا يوجد.",
+   "start": 91.42,
+   "end": 94.46
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Es steht nicht drin, weil sie es später klären wollen.",
+   "ar": "غير مذكور لأنهم يريدون توضيحه لاحقاً.",
+   "start": 94.81,
+   "end": 98.73
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Später heißt nach dem Ja.",
+   "ar": "«لاحقاً» تعني بعد «نعم».",
+   "start": 99.08,
+   "end": 101.96
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Ja.",
+   "ar": "نعم.",
+   "start": 102.31,
+   "end": 103.39
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Und wenn ich Ja sage und das Geld kommt nicht?",
+   "ar": "وإن قلت نعم ولم يأت المال؟",
+   "start": 103.74,
+   "end": 106.78
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Dann hast du vier Städte und drei Budgets.",
+   "ar": "فسيكون لديك أربع مدن وثلاث ميزانيات.",
+   "start": 107.13,
+   "end": 110.77
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Und wenn ich Nein sage?",
+   "ar": "وإن قلت لا؟",
+   "start": 111.12,
+   "end": 113.32
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Dann steht in der Akte, dass du eine Auszeichnung abgelehnt hast.",
+   "ar": "فيكتب في الملف أنك رفضت تكريماً.",
+   "start": 113.67,
+   "end": 118.23
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Es ist keine Auszeichnung. Es ist eine Aufgabe ohne Geld.",
+   "ar": "ليس تكريماً. إنها مهمة بلا مال.",
+   "start": 118.58,
+   "end": 123.3
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Für sie ist es dasselbe. Sie loben dich, und das Lob ist der Rahmen für die Bitte.",
+   "ar": "بالنسبة لهم هو الشيء نفسه. يمدحونك، والمدح إطار للطلب.",
+   "start": 123.65,
+   "end": 129.41
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Also kann ich nicht einfach Nein sagen.",
+   "ar": "إذاً لا أستطيع أن أقول لا ببساطة.",
+   "start": 129.76,
+   "end": 132.32
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Du kannst. Es wird nur anders gelesen, als du es meinst.",
+   "ar": "تستطيعين. لكنه سيُقرأ بشكل مختلف عما تقصدين.",
+   "start": 132.67,
+   "end": 136.75
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Wie wird es gelesen?",
+   "ar": "وكيف سيُقرأ؟",
+   "start": 137.1,
+   "end": 139.22
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Als ob du keine Lust mehr hättest.",
+   "ar": "كأنك لم تعودي ترغبين.",
+   "start": 139.57,
+   "end": 141.89
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Und wie sage ich es, damit es nicht so gelesen wird?",
+   "ar": "وكيف أقوله بحيث لا يُقرأ هكذا؟",
+   "start": 142.24,
+   "end": 145.84
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Du sagst nicht Nein. Du sagst, unter welchen Bedingungen es Ja wäre.",
+   "ar": "لا تقولين لا. تقولين تحت أي شروط سيكون الجواب نعم.",
+   "start": 146.19,
+   "end": 151.63
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Und wenn sie die Bedingungen nicht erfüllen können?",
+   "ar": "وإن لم يستطيعوا تحقيق الشروط؟",
+   "start": 151.98,
+   "end": 154.9
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Dann haben sie es abgelehnt, nicht du.",
+   "ar": "فحينها هم من رفض، لا أنت.",
+   "start": 155.25,
+   "end": 158.25
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Der Brief hat zwei Seiten: Die erste ist ein Lob, die zweite ist eine Bitte.",
+   "ar": "للرسالة صفحتان: الأولى ثناء، والثانية طلب.",
+   "start": 159.25,
+   "end": 165.69
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Ab März eine vierte Stadt, München, und kein Wort über Geld.",
+   "ar": "من مارس مدينة رابعة، ميونيخ، ولا كلمة عن المال.",
+   "start": 166.04,
+   "end": 171.16
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Später heißt nach dem Ja.",
+   "ar": "«لاحقاً» تعني بعد «نعم».",
+   "start": 171.51,
+   "end": 174.35
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Wenn sie Nein sagt, steht in der Akte, dass sie eine Auszeichnung abgelehnt hat.",
+   "ar": "إن قالت لا، يُكتب في الملف أنها رفضت تكريماً.",
+   "start": 174.7,
+   "end": 179.54
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Du sagst nicht Nein. Du sagst, unter welchen Bedingungen es Ja wäre.",
+   "ar": "لا تقولين لا. تقولين تحت أي شروط سيكون نعم.",
+   "start": 179.89,
+   "end": 185.29
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 186.29,
+   "end": 188.45
+  },
+  {
+   "n": 44,
+   "speaker": "Jonas",
+   "en": "Also: die Bedingungen.",
+   "ar": "إذاً: الشروط.",
+   "start": 188.8,
+   "end": 190.92
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Erstens: Geld. Ohne Budget kein München.",
+   "ar": "أولاً: المال. بلا ميزانية لا ميونيخ.",
+   "start": 191.27,
+   "end": 195.27
+  },
+  {
+   "n": 46,
+   "speaker": "Jonas",
+   "en": "Wie viel?",
+   "ar": "وكم؟",
+   "start": 195.62,
+   "end": 196.86
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Dreihunderttausend für das erste Jahr.",
+   "ar": "ثلاثمئة ألف للسنة الأولى.",
+   "start": 197.21,
+   "end": 200.45
+  },
+  {
+   "n": 48,
+   "speaker": "Jonas",
+   "en": "Zweitens?",
+   "ar": "ثانياً؟",
+   "start": 200.8,
+   "end": 202.28
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Zweitens: Zeit. Nicht März, sondern September.",
+   "ar": "ثانياً: الوقت. لا مارس، بل سبتمبر.",
+   "start": 202.63,
+   "end": 208.03
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Warum September?",
+   "ar": "ولماذا سبتمبر؟",
+   "start": 208.38,
+   "end": 210.34
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Weil ich im März drei Städte habe, eine halbe Stelle und eine Eröffnung.",
+   "ar": "لأنني في مارس لديّ ثلاث مدن، ونصف وظيفة، وافتتاح.",
+   "start": 210.69,
+   "end": 217.25
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Drittens?",
+   "ar": "ثالثاً؟",
+   "start": 217.6,
+   "end": 218.84
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Drittens: Personal. Zwei Stellen für München, nicht eine.",
+   "ar": "ثالثاً: الكوادر. وظيفتان لميونيخ، لا واحدة.",
+   "start": 219.19,
+   "end": 224.15
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Und wenn sie nur eine genehmigen?",
+   "ar": "وإن وافقوا على واحدة فقط؟",
+   "start": 224.5,
+   "end": 227.1
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Dann ist es kein viertes Programm. Dann ist es ein Außenposten.",
+   "ar": "فحينها ليس برنامجاً رابعاً. بل موقعاً خارجياً.",
+   "start": 227.45,
+   "end": 232.45
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Und wie formulierst du das?",
+   "ar": "وكيف تصيغين ذلك؟",
+   "start": 232.8,
+   "end": 235.04
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Nicht als Forderung. Als Voraussetzung.",
+   "ar": "لا كمطلب. كشرط مسبق.",
+   "start": 235.39,
+   "end": 238.67
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Sag den Unterschied.",
+   "ar": "قولي الفرق.",
+   "start": 239.02,
+   "end": 241.02
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Eine Forderung kann man ablehnen. Eine Voraussetzung muss man erfüllen oder absagen.",
+   "ar": "المطلب يمكن رفضه. والشرط المسبق يجب تحقيقه أو الاعتذار.",
+   "start": 241.37,
+   "end": 248.29
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Und der Ton?",
+   "ar": "والنبرة؟",
+   "start": 248.64,
+   "end": 250.12
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Sachlich, und ohne Bedauern.",
+   "ar": "موضوعية، ودون أسف.",
+   "start": 250.47,
+   "end": 253.07
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Ohne Bedauern?",
+   "ar": "ودون أسف؟",
+   "start": 253.42,
+   "end": 255.1
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Wenn ich bedauere, klingt es wie eine Krankheit. Wenn ich ablehne, klingt es wie eine Entscheidung.",
+   "ar": "إن أسفت بدا الأمر كمرض. وإن رفضت بدا كقرار.",
+   "start": 255.45,
+   "end": 262.21
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Und der erste Satz des Briefes?",
+   "ar": "وأول جملة في الرسالة؟",
+   "start": 262.56,
+   "end": 265.08
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Danke für die Rückmeldung. Wir freuen uns über die Anerkennung.",
+   "ar": "شكراً على الرد. ويسعدنا التقدير.",
+   "start": 265.43,
+   "end": 269.59
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 269.94,
+   "end": 271.18
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Und dann die Voraussetzungen, in drei Punkten, ohne ein Wort über München im März.",
+   "ar": "ثم الشروط، في ثلاث نقاط، دون كلمة عن ميونيخ في مارس.",
+   "start": 271.53,
+   "end": 277.77
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "München kommt erst am Ende.",
+   "ar": "ميونيخ تأتي في النهاية فقط.",
+   "start": 278.12,
+   "end": 280.84
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "München kommt in einem Satz, nachdem alles andere steht.",
+   "ar": "ميونيخ تأتي في جملة واحدة، بعد أن يُكتب كل شيء آخر.",
+   "start": 281.19,
+   "end": 285.19
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Also fängst du nicht mit München an.",
+   "ar": "إذاً لا تبدأين بميونيخ.",
+   "start": 285.54,
+   "end": 288.1
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Ich fange mit dem an, was ich geben kann.",
+   "ar": "أبدأ بما أستطيع تقديمه.",
+   "start": 288.45,
+   "end": 291.57
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Also?",
+   "ar": "إذاً؟",
+   "start": 291.92,
+   "end": 293.04
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Ich kann im Februar auf der Tagung sprechen. Ich kann die Zahlen offenlegen.",
+   "ar": "أستطيع التحدث في مؤتمر فبراير. وأستطيع نشر الأرقام.",
+   "start": 293.39,
+   "end": 298.43
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Und im März?",
+   "ar": "وفي مارس؟",
+   "start": 298.78,
+   "end": 300.22
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Ich kann im März eine Vorstudie für München machen, mit meinem Team, ohne Geld.",
+   "ar": "وأستطيع في مارس إعداد دراسة أولية لميونيخ، مع فريقي، وبلا مال.",
+   "start": 300.57,
+   "end": 306.17
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Das ist viel.",
+   "ar": "هذا كثير.",
+   "start": 306.52,
+   "end": 308.04
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Das ist das, was ich habe. Und mehr kann ich nicht versprechen.",
+   "ar": "هذا ما لديّ. وأكثر من ذلك لا أستطيع الوعد به.",
+   "start": 308.39,
+   "end": 312.43
+  },
+  {
+   "n": 78,
+   "speaker": "Jonas",
+   "en": "Und das Nein?",
+   "ar": "والرفض؟",
+   "start": 312.78,
+   "end": 314.38
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Kommt danach, in einem Satz, ohne Entschuldigung.",
+   "ar": "يأتي بعدها، في جملة واحدة، دون اعتذار.",
+   "start": 314.73,
+   "end": 318.73
+  },
+  {
+   "n": 80,
+   "speaker": "Jonas",
+   "en": "Wie?",
+   "ar": "كيف؟",
+   "start": 319.08,
+   "end": 320.04
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "München im März kann ich nicht verantworten.",
+   "ar": "لا أستطيع تحمل مسؤولية ميونيخ في مارس.",
+   "start": 320.39,
+   "end": 323.43
+  },
+  {
+   "n": 82,
+   "speaker": "Jonas",
+   "en": "Und das ist kein Korb?",
+   "ar": "وهذا ليس رفضاً؟",
+   "start": 323.78,
+   "end": 325.9
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Es ist ein Korb. Aber ein Korb mit einem Datum und einer Zahl.",
+   "ar": "إنه رفض. لكن رفض بتاريخ ورقم.",
+   "start": 326.25,
+   "end": 331.09
+  },
+  {
+   "n": 84,
+   "speaker": "Jonas",
+   "en": "Ein Korb mit einem Datum ist eine Einladung.",
+   "ar": "الرفض بتاريخ دعوة.",
+   "start": 331.44,
+   "end": 335.08
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Manchmal. Manchmal ist es nur ein Korb, der höflich ist.",
+   "ar": "أحياناً. وأحياناً هو مجرد رفض مهذب.",
+   "start": 335.43,
+   "end": 340.43
+  },
+  {
+   "n": 86,
+   "speaker": "Jonas",
+   "en": "Und wenn sie ihn trotzdem persönlich nehmen?",
+   "ar": "وإن أخذوه شخصياً مع ذلك؟",
+   "start": 340.78,
+   "end": 343.58
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Dann habe ich es wenigstens sachlich gesagt, und ich kann es belegen.",
+   "ar": "فأكون قد قلته موضوعياً، وأستطيع إثباته.",
+   "start": 343.93,
+   "end": 348.37
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Drei Bedingungen: Geld, Zeit, Personal. Dreihunderttausend, September, zwei Stellen.",
+   "ar": "ثلاثة شروط: المال، والوقت، والكوادر. ثلاثمئة ألف، وسبتمبر، ووظيفتان.",
+   "start": 349.37,
+   "end": 357.89
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Nicht als Forderung, sondern als Voraussetzung: Eine Forderung kann man ablehnen, eine Voraussetzung muss man erfüllen.",
+   "ar": "لا كمطلب، بل كشرط مسبق: المطلب يمكن رفضه، والشرط يجب تحقيقه.",
+   "start": 358.24,
+   "end": 366.84
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Sie beginnt mit dem, was sie geben kann: die Tagung im Februar, die Zahlen, eine Vorstudie im März.",
+   "ar": "تبدأ بما تستطيع تقديمه: مؤتمر فبراير، والأرقام، ودراسة أولية في مارس.",
+   "start": 367.19,
+   "end": 375.07
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Das Nein kommt danach, in einem Satz, ohne Entschuldigung: München im März kann ich nicht verantworten.",
+   "ar": "يأتي الرفض بعدها، في جملة واحدة، دون اعتذار: لا أستطيع تحمل مسؤولية ميونيخ في مارس.",
+   "start": 375.42,
+   "end": 382.74
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Ein Korb mit einem Datum ist manchmal eine Einladung.",
+   "ar": "الرفض بتاريخ يكون أحياناً دعوة.",
+   "start": 383.09,
+   "end": 387.41
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 388.41,
+   "end": 390.25
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Sie haben geantwortet. Zwei Seiten.",
+   "ar": "لقد ردوا. صفحتان.",
+   "start": 390.6,
+   "end": 393.96
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 394.31,
+   "end": 395.27
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Sie akzeptieren September. Sie akzeptieren die zwei Stellen. Und beim Geld stehen einhundertfünfzigtausend.",
+   "ar": "يقبلون سبتمبر. ويقبلون الوظيفتين. وفي المال كُتب مئة وخمسون ألفاً.",
+   "start": 395.62,
+   "end": 403.78
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Die Hälfte.",
+   "ar": "النصف.",
+   "start": 404.13,
+   "end": 405.29
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Die Hälfte.",
+   "ar": "النصف.",
+   "start": 405.64,
+   "end": 407.16
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Dann ist München ein halbes Programm.",
+   "ar": "إذاً ميونيخ برنامج نصف.",
+   "start": 407.51,
+   "end": 410.59
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 410.94,
+   "end": 411.78
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Dann ist es ein Anfang, den ich verantworten kann.",
+   "ar": "إذاً بداية أستطيع تحمل مسؤوليتها.",
+   "start": 412.13,
+   "end": 415.69
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Du sagst Ja?",
+   "ar": "أتقولين نعم؟",
+   "start": 416.04,
+   "end": 417.48
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Ich sage Ja zu September, zu zwei Stellen und zu hundertfünfzigtausend.",
+   "ar": "أقول نعم لسبتمبر، وللوظيفتين، وللمئة والخمسين ألفاً.",
+   "start": 417.83,
+   "end": 424.15
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Und die anderen hundertfünfzigtausend?",
+   "ar": "والمئة والخمسون ألفاً الأخرى؟",
+   "start": 424.5,
+   "end": 427.3
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Die kommen aus dem Programm, wenn München im ersten Jahr die Zahlen erreicht.",
+   "ar": "تأتي من البرنامج إن حققت ميونيخ الأرقام في السنة الأولى.",
+   "start": 427.65,
+   "end": 432.73
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Das ist eine Wette.",
+   "ar": "هذا رهان.",
+   "start": 433.08,
+   "end": 435.24
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Es ist eine Bedingung, die ich selbst erfülle oder nicht.",
+   "ar": "شرط أحققه أنا أو لا.",
+   "start": 435.59,
+   "end": 439.83
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Und wenn du sie nicht erfüllst?",
+   "ar": "وإن لم تحققه؟",
+   "start": 440.18,
+   "end": 442.42
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Dann ist München nach einem Jahr zu Ende, und niemand hat gelogen.",
+   "ar": "فتنتهي ميونيخ بعد عام، ولم يكذب أحد.",
+   "start": 442.77,
+   "end": 447.85
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Sie haben noch etwas geschrieben.",
+   "ar": "كتبوا شيئاً آخر.",
+   "start": 448.2,
+   "end": 450.6
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Was?",
+   "ar": "ماذا؟",
+   "start": 450.95,
+   "end": 452.15
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Sie schreiben, sie hätten mit einem klaren Nein gerechnet.",
+   "ar": "يكتبون أنهم كانوا يتوقعون «لا» واضحة.",
+   "start": 452.5,
+   "end": 456.5
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 456.85,
+   "end": 457.89
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Sie schreiben, das sei der Grund, warum sie jetzt über Geld reden.",
+   "ar": "يكتبون أن هذا هو السبب في أنهم يتحدثون عن المال الآن.",
+   "start": 458.24,
+   "end": 463.48
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Also war der Korb das Gespräch.",
+   "ar": "إذاً كان الرفض هو الحديث نفسه.",
+   "start": 463.83,
+   "end": 466.47
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Der Korb war der Anfang des Gesprächs.",
+   "ar": "كان الرفض بداية الحديث.",
+   "start": 466.82,
+   "end": 470.1
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Und wenn ich sofort Ja gesagt hätte?",
+   "ar": "ولو قلت نعم فوراً؟",
+   "start": 470.45,
+   "end": 473.01
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Dann hättest du im März angefangen, ohne Geld, und im Juni hättest du angerufen.",
+   "ar": "لكنت بدأت في مارس بلا مال، واتصلت بهم في يونيو.",
+   "start": 473.36,
+   "end": 479.88
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Und was hätte ich gesagt?",
+   "ar": "وماذا كنت سأقول؟",
+   "start": 480.23,
+   "end": 482.23
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Du hättest gesagt: Ich schaffe es nicht allein.",
+   "ar": "لكنت قلت: لا أستطيع إنجازها وحدي.",
+   "start": 482.58,
+   "end": 485.82
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Diesen Satz kenne ich.",
+   "ar": "أعرف هذه الجملة.",
+   "start": 486.17,
+   "end": 488.17
+  },
+  {
+   "n": 122,
+   "speaker": "Jonas",
+   "en": "Du hast ihn einmal gesagt, und es hat funktioniert.",
+   "ar": "قلتها مرة، وقد نجحت.",
+   "start": 488.52,
+   "end": 493.04
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Einmal reicht nicht.",
+   "ar": "مرة لا تكفي.",
+   "start": 493.39,
+   "end": 495.39
+  },
+  {
+   "n": 124,
+   "speaker": "Jonas",
+   "en": "Nein. Aber zweimal ist ein Anfang.",
+   "ar": "لا. لكن مرتين بداية.",
+   "start": 495.74,
+   "end": 499.5
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Und die Tagung im Februar?",
+   "ar": "ومؤتمر فبراير؟",
+   "start": 499.85,
+   "end": 502.05
+  },
+  {
+   "n": 126,
+   "speaker": "Jonas",
+   "en": "Was sagst du dort?",
+   "ar": "وماذا تقولين هناك؟",
+   "start": 502.4,
+   "end": 503.96
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Dieselben Zahlen wie immer. Und einen Satz über das, was nicht funktioniert hat.",
+   "ar": "الأرقام نفسها كالعادة. وجملة عن الذي لم ينجح.",
+   "start": 504.31,
+   "end": 509.55
+  },
+  {
+   "n": 128,
+   "speaker": "Jonas",
+   "en": "Warum das?",
+   "ar": "ولماذا؟",
+   "start": 509.9,
+   "end": 511.18
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Weil eine Tagung, auf der nur Erfolge stehen, niemandem hilft.",
+   "ar": "لأن مؤتمراً فيه نجاحات فقط لا يساعد أحداً.",
+   "start": 511.53,
+   "end": 515.97
+  },
+  {
+   "n": 130,
+   "speaker": "Jonas",
+   "en": "Und wenn sie dich danach fragen, warum du München abgelehnt hast?",
+   "ar": "وإن سألوك بعدها لماذا رفضت ميونيخ؟",
+   "start": 516.32,
+   "end": 521.08
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Dann sage ich: Ich habe nicht abgelehnt. Ich habe einen Termin genannt.",
+   "ar": "فسأقول: لم أرفض. بل حددت موعداً.",
+   "start": 521.43,
+   "end": 526.51
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Das Ministerium akzeptiert September und zwei Stellen, gibt aber nur die Hälfte des Geldes.",
+   "ar": "تقبل الوزارة سبتمبر والوظيفتين، لكنها تمنح نصف المال فقط.",
+   "start": 527.51,
+   "end": 534.75
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Anna sagt Ja zu September, zu zwei Stellen und zu hundertfünfzigtausend.",
+   "ar": "تقول آنا نعم لسبتمبر، وللوظيفتين، وللمئة والخمسين ألفاً.",
+   "start": 535.1,
+   "end": 541.74
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Die andere Hälfte kommt aus dem Programm, wenn München die Zahlen erreicht.",
+   "ar": "النصف الآخر يأتي من البرنامج إن حققت ميونيخ الأرقام.",
+   "start": 542.09,
+   "end": 546.77
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Sie schreiben, sie hätten mit einem klaren Nein gerechnet. Deshalb reden sie jetzt über Geld.",
+   "ar": "يكتبون أنهم توقعوا «لا» واضحة. ولهذا يتحدثون عن المال الآن.",
+   "start": 547.12,
+   "end": 554.28
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Der Korb war der Anfang des Gesprächs.",
+   "ar": "كان الرفض بداية الحديث.",
+   "start": 554.63,
+   "end": 557.83
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 558.83,
+   "end": 564.15
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Frage eins. Was will das Ministerium?",
+   "ar": "السؤال الأول. وماذا تريد الوزارة؟",
+   "start": 564.5,
+   "end": 568.02
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Eine vierte Stadt, München, ab März, ohne zusätzliches Geld.",
+   "ar": "مدينة رابعة، ميونيخ، من مارس، وبلا مال إضافي.",
+   "start": 568.37,
+   "end": 574.13
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Frage zwei. Warum sagt Anna nicht einfach Nein?",
+   "ar": "السؤال الثاني. ولماذا لا تقول آنا «لا» ببساطة؟",
+   "start": 574.48,
+   "end": 578.48
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Weil es gelesen würde, als hätte sie keine Lust mehr.",
+   "ar": "لأنه سيُقرأ كأنها لم تعد ترغب.",
+   "start": 578.83,
+   "end": 582.51
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Frage drei. Was sind ihre drei Bedingungen?",
+   "ar": "السؤال الثالث. وما شروطها الثلاثة؟",
+   "start": 582.86,
+   "end": 586.82
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Geld, Zeit, Personal: dreihunderttausend, September, zwei Stellen.",
+   "ar": "المال والوقت والكوادر: ثلاثمئة ألف، وسبتمبر، ووظيفتان.",
+   "start": 587.17,
+   "end": 595.53
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Frage vier. Was ist der Unterschied zwischen Forderung und Voraussetzung?",
+   "ar": "السؤال الرابع. وما الفرق بين المطلب والشرط المسبق؟",
+   "start": 595.88,
+   "end": 601.68
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Eine Forderung kann man ablehnen, eine Voraussetzung muss man erfüllen oder absagen.",
+   "ar": "المطلب يمكن رفضه، والشرط يجب تحقيقه أو الاعتذار.",
+   "start": 602.03,
+   "end": 608.27
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Frage fünf. Warum reden sie jetzt über Geld?",
+   "ar": "السؤال الخامس. ولماذا يتحدثون عن المال الآن؟",
+   "start": 608.62,
+   "end": 612.86
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Weil sie mit einem klaren Nein gerechnet hatten.",
+   "ar": "لأنهم كانوا يتوقعون «لا» واضحة.",
+   "start": 613.21,
+   "end": 616.33
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 617.33,
+   "end": 621.69
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "der Korb — umgangssprachlich: eine Absage, die jemand bekommt.",
+   "ar": "الرفض — بالعامية: اعتذار يتلقاه أحد.",
+   "start": 622.04,
+   "end": 627.8
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "die Absage — die förmliche Antwort Nein.",
+   "ar": "الاعتذار — الجواب الرسمي بالنفي.",
+   "start": 628.15,
+   "end": 632.51
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "die Abschwächung — das Weichermachen einer Aussage.",
+   "ar": "التخفيف — تلطيف العبارة.",
+   "start": 632.86,
+   "end": 637.86
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "die Voraussetzung — was erfüllt sein muss, bevor etwas gilt.",
+   "ar": "الشرط المسبق — ما يجب توفره قبل سريان شيء.",
+   "start": 638.21,
+   "end": 643.09
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "die Forderung — was man verlangt.",
+   "ar": "المطلب — ما يُطلب.",
+   "start": 643.44,
+   "end": 646.64
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "verantworten — die Verantwortung für etwas übernehmen.",
+   "ar": "يتحمل المسؤولية — يتحمل تبعات شيء.",
+   "start": 646.99,
+   "end": 651.67
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "anregen — vorschlagen, ohne zu verlangen.",
+   "ar": "يقترح — يطرح دون أن يطالب.",
+   "start": 652.02,
+   "end": 656.58
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "ausweiten — größer machen, auf mehr Orte beziehen.",
+   "ar": "يوسع — يجعله أكبر ويشمله أماكن أكثر.",
+   "start": 656.93,
+   "end": 662.13
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "genehmigen — offiziell erlauben.",
+   "ar": "يوافق على — يسمح رسمياً.",
+   "start": 662.48,
+   "end": 665.88
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "der Außenposten — eine kleine Stelle weit weg vom Zentrum.",
+   "ar": "الموقع الخارجي — موقع صغير بعيد عن المركز.",
+   "start": 666.23,
+   "end": 671.71
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "belegen — mit Papieren beweisen.",
+   "ar": "يثبت — يبرهن بأوراق.",
+   "start": 672.06,
+   "end": 675.78
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "sachlich — ohne Gefühl, nur auf die Sache bezogen.",
+   "ar": "موضوعي — بلا عاطفة، متعلقاً بالمسألة وحدها.",
+   "start": 676.13,
+   "end": 681.37
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 682.37,
+   "end": 686.01
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: formuliert eine Absage in drei Sätzen, ohne das Wort Nein.",
+   "ar": "المهمة الأولى: صيغوا رفضاً في ثلاث جمل دون استخدام كلمة «لا».",
+   "start": 686.36,
+   "end": 692.68
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: nennt drei Bedingungen für etwas, das ihr eigentlich nicht machen wollt.",
+   "ar": "المهمة الثانية: اذكروا ثلاثة شروط لشيء لا تريدون فعله في الحقيقة.",
+   "start": 693.03,
+   "end": 699.87
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt zwei Sätze mit Konjunktiv II, die eine Bitte abschwächen.",
+   "ar": "المهمة الثالثة: اكتبوا جملتين بصيغة الشرط الثاني تخففان طلباً.",
+   "start": 700.22,
+   "end": 707.34
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 707.69,
+   "end": 713.25
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: schreibt den Unterschied zwischen einer Forderung und einer Voraussetzung in zwei Sätzen.",
+   "ar": "المهمة الخامسة: اكتبوا الفرق بين المطلب والشرط المسبق في جملتين.",
+   "start": 713.6,
+   "end": 722.12
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 722.47,
+   "end": 727.23
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 727.58,
+   "end": 732.7
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Das war «Der Korb», die achtzehnte Folge auf Niveau C2.",
+   "ar": "كانت هذه «الرفض المهذّب»، الحلقة الثامنة عشرة في المستوى المتقدم الثاني.",
+   "start": 733.7,
+   "end": 739.42
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge schreiben wir die Bilanz des Jahres, in Zahlen und in Sätzen.",
+   "ar": "في الحلقة القادمة نكتب حصيلة العام، بالأرقام وبالجمل.",
+   "start": 739.77,
+   "end": 745.49
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Und Anna merkt, dass die Zahlen nicht das sind, was sie erzählen will.",
+   "ar": "وتدرك آنا أن الأرقام ليست ما تريد حكايته.",
+   "start": 745.84,
+   "end": 751.56
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 751.91,
+   "end": 756.95
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 757.3,
+   "end": 763.3
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 763.65,
+   "end": 768.13
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 768.48,
+   "end": 773.32
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 773.67,
+   "end": 777.27
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 777.62,
+   "end": 783.14
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 783.49,
+   "end": 787.61
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 787.96,
+   "end": 791.12
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 179,
+  "ver": "2b965af2",
+  "prefix": "de-c2-ep18"
+ }
+}
