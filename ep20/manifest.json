@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep20",
+ "order": 20,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Was bleibt",
+ "titleAr": "ما يبقى",
+ "durationSeconds": 745.98,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19442508,
+   "sha256": "7ca15304721b214ed6c8cf9647e37fb6ace15bc28effcc90d9dd3a466b6db478"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13576379,
+   "sha256": "5ad5f8f924a974a129948a9baae006c394c489612ee77e5e231bf49c27db1875"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11006499,
+   "sha256": "4bfa2c7d2d06b061f0fd527041b8a330a04990f96239af2c27fd5428d82dee3d"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 167,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 167,
+  "ver": "2232a931",
+  "prefix": "de-c2-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 16482,
+ "arVttSha256": "81c6533a4aa785737cb77396417e8876123cebb2f165b11d5385f373cbc795f8",
+ "arabicLatinLines": []
+}
