@@ -1,0 +1,1416 @@
+{
+ "id": "de-c2-ep04",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 4,
+ "titleEn": "Die Ausschreibung",
+ "titleAr": "المناقصة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 807.13,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep04/720.mp4",
+   "bytes": 21176796,
+   "producerVerified": false,
+   "sha256": "b0aa7fa4fbd1d0f2a5e9ea78ff9f23d76b21ea64c3a9df788a8b6493d7d83d4e"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep04/480.mp4",
+   "bytes": 14730895,
+   "producerVerified": false,
+   "sha256": "256b2bd46613fe528a71a34ec9e18bdb14b67172eb037dfee5b36023d05b9d79"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep04/240.mp4",
+   "bytes": 11922098,
+   "producerVerified": false,
+   "sha256": "f70576c268cd59040b24335d3d0a0ad0091f78d89dcf1ac4982283101bc17070"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep04/ep04.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.48
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge vier.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة الرابعة.",
+   "start": 7.83,
+   "end": 11.51
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Leipzig braucht Räume. Und Räume über fünfundzwanzigtausend Euro werden öffentlich ausgeschrieben.",
+   "ar": "لايبزيغ تحتاج غرفاً. والغرف التي تتجاوز خمسة وعشرين ألف يورو تُطرح في مناقصة علنية.",
+   "start": 11.86,
+   "end": 18.74
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Ausschreibung».",
+   "ar": "القصة عنوانها «المناقصة».",
+   "start": 19.09,
+   "end": 22.01
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um vier Kriterien, um drei Angebote und um eine Firma, die Anna kennt.",
+   "ar": "الأمر يتعلق بأربعة معايير، وثلاثة عروض، وشركة تعرفها آنا.",
+   "start": 22.36,
+   "end": 29.2
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir Passiv und Nominalisierung: wie ein Verfahren spricht, wenn niemand sprechen soll.",
+   "ar": "في هذا المستوى نتمرن على المبني للمجهول والاسمية: كيف يتكلم الإجراء حين لا يجب أن يتكلم أحد.",
+   "start": 29.55,
+   "end": 36.87
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 37.22,
+   "end": 42.58
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 42.93,
+   "end": 49.25
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 49.6,
+   "end": 55.0
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 56.0,
+   "end": 58.52
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Die Räume in Leipzig kosten achtunddreißigtausend Euro. Damit sind wir über der Schwelle.",
+   "ar": "الغرف في لايبزيغ تكلّف ثمانية وثلاثين ألف يورو. وبذلك نتجاوز الحد.",
+   "start": 58.87,
+   "end": 65.91
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Also muss ausgeschrieben werden.",
+   "ar": "إذاً يجب طرحها في مناقصة.",
+   "start": 66.26,
+   "end": 68.9
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Öffentlich, dreißig Tage, mindestens drei Angebote.",
+   "ar": "علنياً، ثلاثين يوماً، وثلاثة عروض على الأقل.",
+   "start": 69.25,
+   "end": 74.37
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Ich kenne eine Firma in Leipzig. Sie machen gute Arbeit.",
+   "ar": "أعرف شركة في لايبزيغ. إنهم يعملون جيداً.",
+   "start": 74.72,
+   "end": 79.04
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Dann kennst du sie, und du darfst es nicht sagen.",
+   "ar": "إذاً تعرفينها، ولا يجوز أن تقوليها.",
+   "start": 79.39,
+   "end": 82.79
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Ich darf nicht sagen, dass ich jemanden kenne?",
+   "ar": "لا يجوز أن أقول إنني أعرف أحداً؟",
+   "start": 83.14,
+   "end": 86.3
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Du darfst es sagen. Du darfst es nur nicht so sagen, dass es jemand hört.",
+   "ar": "يمكنك قولها. لكن لا يجوز أن تقوليها بحيث يسمعها أحد.",
+   "start": 86.65,
+   "end": 91.77
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Das ist dasselbe.",
+   "ar": "هذا هو الشيء نفسه.",
+   "start": 92.12,
+   "end": 93.92
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Nein. Der Unterschied ist, ob es im Verfahren steht.",
+   "ar": "لا. الفرق هو هل هو مكتوب في الإجراء.",
+   "start": 94.27,
+   "end": 99.23
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Und wenn sie das beste Angebot machen?",
+   "ar": "وإن قدّموا أفضل عرض؟",
+   "start": 99.58,
+   "end": 102.42
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Dann bekommen sie den Zuschlag, und niemand kann etwas sagen.",
+   "ar": "فيحصلون على الترسية، ولا يستطيع أحد أن يقول شيئاً.",
+   "start": 102.77,
+   "end": 107.21
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Und wenn sie das zweitbeste machen?",
+   "ar": "وإن قدّموا ثاني أفضل عرض؟",
+   "start": 107.56,
+   "end": 110.16
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Dann bekommen sie ihn nicht, und du darfst ihnen nicht helfen.",
+   "ar": "فلن يحصلوا عليه، ولا يجوز لك مساعدتهم.",
+   "start": 110.51,
+   "end": 114.67
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Das ist hart.",
+   "ar": "هذا قاسٍ.",
+   "start": 115.02,
+   "end": 116.62
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Das ist der Preis dafür, dass niemand dir vorwerfen kann, du hättest eine Firma bevorzugt.",
+   "ar": "هذا ثمن ألا يستطيع أحد أن يتهمك بتفضيل شركة.",
+   "start": 116.97,
+   "end": 123.09
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Wie viele Fristen hat so ein Verfahren?",
+   "ar": "كم موعداً في إجراء كهذا؟",
+   "start": 123.44,
+   "end": 126.24
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Vier. Bekanntmachung, Angebotsfrist, Prüfung, Zuschlag.",
+   "ar": "أربعة. الإعلان، ومدة تقديم العروض، والفحص، والترسية.",
+   "start": 126.59,
+   "end": 132.87
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Und wenn eine Frist zu kurz ist?",
+   "ar": "وإن كان موعد قصيراً جداً؟",
+   "start": 133.22,
+   "end": 135.7
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Dann wird das Verfahren angefochten, und wir fangen von vorn an.",
+   "ar": "فيُطعن في الإجراء، ونبدأ من الصفر.",
+   "start": 136.05,
+   "end": 140.57
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Wie lang ist die Angebotsfrist?",
+   "ar": "وكم مدة تقديم العروض؟",
+   "start": 140.92,
+   "end": 143.8
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Dreißig Kalendertage. Nicht Werktage. Kalendertage.",
+   "ar": "ثلاثون يوماً تقويمياً. لا أيام عمل. أيام تقويمية.",
+   "start": 144.15,
+   "end": 148.95
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Dann beginnt sie morgen, und wir haben den Zuschlag in fünf Wochen.",
+   "ar": "فتبدأ غداً، وتكون الترسية بعد خمسة أسابيع.",
+   "start": 149.3,
+   "end": 154.1
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Wenn niemand Einspruch einlegt.",
+   "ar": "إن لم يعترض أحد.",
+   "start": 154.45,
+   "end": 156.97
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Wer legt Einspruch ein?",
+   "ar": "ومن يعترض؟",
+   "start": 157.32,
+   "end": 159.64
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Wer verliert. Und wer verliert, legt fast immer Einspruch ein.",
+   "ar": "من يخسر. ومن يخسر يعترض دائماً تقريباً.",
+   "start": 159.99,
+   "end": 165.23
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Und wenn ich sage, dass ich die Firma kenne?",
+   "ar": "وإن قلت إنني أعرف الشركة؟",
+   "start": 165.58,
+   "end": 168.86
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Dann wird es aktenkundig, und du bist bei der Bewertung nicht dabei.",
+   "ar": "فيُدوَّن في الملف، ولا تكونين ضمن التقييم.",
+   "start": 169.21,
+   "end": 173.49
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Dann bewerte ich nicht mit.",
+   "ar": "إذاً لن أشارك في التقييم.",
+   "start": 173.84,
+   "end": 175.64
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Dann sitzt eine Person allein über drei Angeboten.",
+   "ar": "فحينها يجلس شخص واحد على ثلاثة عروض.",
+   "start": 175.99,
+   "end": 180.39
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Dann sitzt eben eine Person allein. Das ist der Preis.",
+   "ar": "فليجلس شخص واحد. هذا هو الثمن.",
+   "start": 180.74,
+   "end": 184.66
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Über fünfundzwanzigtausend Euro muss öffentlich ausgeschrieben werden.",
+   "ar": "ما يتجاوز خمسة وعشرين ألف يورو يجب طرحه في مناقصة علنية.",
+   "start": 185.66,
+   "end": 190.58
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Dreißig Kalendertage, mindestens drei Angebote, vier Fristen im Verfahren.",
+   "ar": "ثلاثون يوماً تقويمياً، وثلاثة عروض على الأقل، وأربعة مواعيد في الإجراء.",
+   "start": 190.93,
+   "end": 197.89
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Anna kennt eine Firma. Sie darf es sagen, aber nicht im Verfahren.",
+   "ar": "تعرف آنا شركة. يمكنها قول ذلك، لكن لا في الإجراء.",
+   "start": 198.24,
+   "end": 204.32
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Wer verliert, legt fast immer Einspruch ein.",
+   "ar": "من يخسر يعترض دائماً تقريباً.",
+   "start": 204.67,
+   "end": 208.27
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Wenn eine Frist zu kurz ist, wird das Verfahren angefochten, und wir fangen von vorn an.",
+   "ar": "إن كان موعد قصيراً جداً يُطعن في الإجراء، ونبدأ من الصفر.",
+   "start": 208.62,
+   "end": 215.06
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 216.06,
+   "end": 218.38
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Jetzt die Kriterien. Sie müssen veröffentlicht werden, bevor die Angebote geöffnet werden.",
+   "ar": "الآن المعايير. يجب نشرها قبل فتح العروض.",
+   "start": 218.73,
+   "end": 225.33
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Wie viele?",
+   "ar": "كم معياراً؟",
+   "start": 225.68,
+   "end": 227.12
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Vier. Mehr als vier kann niemand ehrlich gewichten.",
+   "ar": "أربعة. أكثر من أربعة لا يستطيع أحد أن يوزنها بصدق.",
+   "start": 227.47,
+   "end": 232.47
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Erstens: der Preis. Vierzig Prozent.",
+   "ar": "أولاً: السعر. أربعون في المئة.",
+   "start": 232.82,
+   "end": 236.82
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Zweitens?",
+   "ar": "ثانياً؟",
+   "start": 237.17,
+   "end": 238.41
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Erfahrung mit vergleichbaren Räumen. Dreißig Prozent.",
+   "ar": "الخبرة بغرف مشابهة. ثلاثون في المئة.",
+   "start": 238.76,
+   "end": 243.04
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Drittens?",
+   "ar": "ثالثاً؟",
+   "start": 243.39,
+   "end": 244.63
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Zeitplan. Zwanzig Prozent. Wer nicht bis November fertig ist, nützt mir nichts.",
+   "ar": "الجدول الزمني. عشرون في المئة. من لا ينتهي حتى نوفمبر لا ينفعني.",
+   "start": 244.98,
+   "end": 250.82
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Und viertens?",
+   "ar": "ورابعاً؟",
+   "start": 251.17,
+   "end": 252.85
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Nachhaltigkeit. Zehn Prozent.",
+   "ar": "الاستدامة. عشرة في المئة.",
+   "start": 253.2,
+   "end": 256.44
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Warum nur zehn?",
+   "ar": "ولماذا عشرة فقط؟",
+   "start": 256.79,
+   "end": 258.75
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Weil ich sie sonst niemandem erklären kann, ohne zu lügen.",
+   "ar": "لأنني حينها لا أستطيع شرحها لأحد دون كذب.",
+   "start": 259.1,
+   "end": 263.1
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Gut. Und wie wird bewertet?",
+   "ar": "جيد. وكيف يُقيَّم؟",
+   "start": 263.45,
+   "end": 266.49
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Jedes Kriterium wird mit null bis fünf Punkten bewertet, dann gewichtet.",
+   "ar": "يُقيَّم كل معيار من صفر إلى خمس نقاط، ثم يُوزن.",
+   "start": 266.84,
+   "end": 272.76
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Wer bewertet?",
+   "ar": "ومن يقيّم؟",
+   "start": 273.11,
+   "end": 274.75
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Zwei Personen getrennt. Bei Abweichung über zwei Punkte wird neu bewertet.",
+   "ar": "شخصان منفصلان. وإن اختلفا بأكثر من نقطتين يُعاد التقييم.",
+   "start": 275.1,
+   "end": 280.78
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Wer sind die zwei?",
+   "ar": "ومن هما الشخصان؟",
+   "start": 281.13,
+   "end": 282.89
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Ich und du.",
+   "ar": "أنا وأنت.",
+   "start": 283.24,
+   "end": 285.16
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Dann sitzt der Stellvertreter neben der Leitung und bewertet dasselbe.",
+   "ar": "إذاً يجلس النائب إلى جانب المديرة ويقيّم الشيء نفسه.",
+   "start": 285.51,
+   "end": 290.59
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Ist das ein Problem?",
+   "ar": "أهذه مشكلة؟",
+   "start": 290.94,
+   "end": 292.94
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Es ist zulässig, solange es dokumentiert ist. Es ist angreifbar, wenn es nicht dokumentiert ist.",
+   "ar": "إنه جائز ما دام موثقاً. وقابل للطعن إن لم يكن موثقاً.",
+   "start": 293.29,
+   "end": 300.13
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Dann dokumentieren wir es.",
+   "ar": "فنوثّقه.",
+   "start": 300.48,
+   "end": 302.76
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Und der wichtigste Satz?",
+   "ar": "وما الجملة الأهم؟",
+   "start": 303.11,
+   "end": 305.43
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Die Bewertung erfolgt nach den veröffentlichten Kriterien. Abweichungen sind nicht vorgesehen.",
+   "ar": "يتم التقييم وفق المعايير المنشورة. ولا تجوز مخالفات.",
+   "start": 305.78,
+   "end": 312.46
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Sprich den letzten Satz noch einmal, aber ohne Passiv.",
+   "ar": "قولي الجملة الأخيرة مرة أخرى، لكن دون مبني للمجهول.",
+   "start": 312.81,
+   "end": 317.13
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Wir weichen nicht ab.",
+   "ar": "نحن لا نخالف.",
+   "start": 317.48,
+   "end": 319.72
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Hörst du den Unterschied?",
+   "ar": "أتسمعين الفرق؟",
+   "start": 320.07,
+   "end": 322.07
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Im Passiv klingt es wie eine Regel. Im Aktiv klingt es wie ein Versprechen.",
+   "ar": "بالمبني للمجهول تبدو قاعدة. وبالمبني للمعلوم تبدو وعداً.",
+   "start": 322.42,
+   "end": 328.98
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Und welches von beiden hält länger?",
+   "ar": "وأيهما يصمد أطول؟",
+   "start": 329.33,
+   "end": 332.29
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Das Versprechen. Aber nur, wenn ich es halte.",
+   "ar": "الوعد. لكن فقط إن أوفيته.",
+   "start": 332.64,
+   "end": 336.2
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Dann veröffentliche das Versprechen.",
+   "ar": "فانشري الوعد.",
+   "start": 336.55,
+   "end": 339.11
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Wer unterschreibt die Entscheidung?",
+   "ar": "ومن يوقّع القرار؟",
+   "start": 339.46,
+   "end": 342.3
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Du. Allein. Nicht das Gremium, nicht das Ministerium.",
+   "ar": "أنت. وحدك. لا اللجنة ولا الوزارة.",
+   "start": 342.65,
+   "end": 347.69
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Und wenn die Bewertung falsch war?",
+   "ar": "وإن كان التقييم خاطئاً؟",
+   "start": 348.04,
+   "end": 350.4
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Dann ist es dein Fehler, und du schreibst ihn auf.",
+   "ar": "فالخطأ خطؤك، وتكتبينه.",
+   "start": 350.75,
+   "end": 354.55
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Vier Kriterien: Preis vierzig, Erfahrung dreißig, Zeitplan zwanzig, Nachhaltigkeit zehn Prozent.",
+   "ar": "أربعة معايير: السعر أربعون، والخبرة ثلاثون، والجدول الزمني عشرون، والاستدامة عشرة في المئة.",
+   "start": 355.55,
+   "end": 365.55
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Die Kriterien müssen veröffentlicht werden, bevor die Angebote geöffnet werden.",
+   "ar": "يجب نشر المعايير قبل فتح العروض.",
+   "start": 365.9,
+   "end": 371.54
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Jedes Kriterium wird mit null bis fünf Punkten bewertet und dann gewichtet.",
+   "ar": "يُقيَّم كل معيار من صفر إلى خمس نقاط ثم يُوزن.",
+   "start": 371.89,
+   "end": 377.89
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Zwei Personen bewerten getrennt. Bei Abweichung über zwei Punkte wird neu bewertet.",
+   "ar": "شخصان يقيّمان منفصلين. وإن اختلفا بأكثر من نقطتين يُعاد التقييم.",
+   "start": 378.24,
+   "end": 385.04
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Im Passiv klingt es wie eine Regel, im Aktiv wie ein Versprechen.",
+   "ar": "بالمبني للمجهول تبدو قاعدة، وبالمبني للمعلوم تبدو وعداً.",
+   "start": 385.39,
+   "end": 390.39
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 391.39,
+   "end": 393.47
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Drei Angebote sind da. Alle fristgerecht, alle vollständig.",
+   "ar": "وصلت ثلاثة عروض. كلها في الموعد، وكلها كاملة.",
+   "start": 393.82,
+   "end": 399.18
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Dann öffnen wir sie zusammen.",
+   "ar": "فلنفتحها معاً إذن.",
+   "start": 399.53,
+   "end": 401.93
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Angebot eins: neunundzwanzigtausend Euro, zwei Referenzen, Fertigstellung im Oktober.",
+   "ar": "العرض الأول: تسعة وعشرون ألف يورو، ومرجعان، والإنجاز في أكتوبر.",
+   "start": 402.28,
+   "end": 410.2
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Angebot zwei?",
+   "ar": "والعرض الثاني؟",
+   "start": 410.55,
+   "end": 412.19
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Einunddreißigtausend, sechs Referenzen, Fertigstellung im November.",
+   "ar": "واحد وثلاثون ألفاً، وستة مراجع، والإنجاز في نوفمبر.",
+   "start": 412.54,
+   "end": 418.54
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Und drei?",
+   "ar": "والثالث؟",
+   "start": 418.89,
+   "end": 420.29
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Vierunddreißigtausend, acht Referenzen, Fertigstellung im September, und eine Wärmepumpe.",
+   "ar": "أربعة وثلاثون ألفاً، وثمانية مراجع، والإنجاز في سبتمبر، ومضخة حرارية.",
+   "start": 420.64,
+   "end": 427.76
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Das dritte ist das teuerste.",
+   "ar": "الثالث هو الأغلى.",
+   "start": 428.11,
+   "end": 430.95
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Und das beste in drei von vier Kriterien.",
+   "ar": "والأفضل في ثلاثة من أربعة معايير.",
+   "start": 431.3,
+   "end": 434.58
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Rechne es mir vor.",
+   "ar": "احسبها لي.",
+   "start": 434.93,
+   "end": 436.65
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Preis: zwei, drei, vier Punkte. Erfahrung: zwei, vier, fünf.",
+   "ar": "السعر: نقطتان، وثلاث، وأربع. الخبرة: نقطتان، وأربع، وخمس.",
+   "start": 437.0,
+   "end": 445.52
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Zeitplan?",
+   "ar": "الجدول الزمني؟",
+   "start": 445.87,
+   "end": 447.27
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Drei, drei, fünf. Nachhaltigkeit: eins, zwei, fünf.",
+   "ar": "ثلاث، وثلاث، وخمس. الاستدامة: واحدة، واثنتان، وخمس.",
+   "start": 447.62,
+   "end": 453.9
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Und das Ergebnis?",
+   "ar": "والنتيجة؟",
+   "start": 454.25,
+   "end": 456.17
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Angebot drei gewinnt mit zwei Punkten Vorsprung.",
+   "ar": "يفوز العرض الثالث بفارق نقطتين.",
+   "start": 456.52,
+   "end": 460.56
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Zwei Punkte.",
+   "ar": "نقطتان.",
+   "start": 460.91,
+   "end": 462.51
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Zwei Punkte, die du nicht mehr ändern kannst. Die Kriterien sind veröffentlicht.",
+   "ar": "نقطتان لا تستطيعين تغييرهما. المعايير منشورة.",
+   "start": 462.86,
+   "end": 468.26
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Ich weiß.",
+   "ar": "أعرف.",
+   "start": 468.61,
+   "end": 469.69
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Und wenn Angebot eins gewonnen hätte?",
+   "ar": "وإن فاز العرض الأول؟",
+   "start": 470.04,
+   "end": 472.88
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Dann hätte die Firma gewonnen, die ich kenne. Und niemand hätte fragen dürfen, warum.",
+   "ar": "لفازت الشركة التي أعرفها. ولم يكن لأحد أن يسأل لماذا.",
+   "start": 473.23,
+   "end": 478.95
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Das ist der Punkt, an dem die meisten Leute anfangen zu tricksen.",
+   "ar": "هذه هي النقطة التي يبدأ عندها معظم الناس بالحيل.",
+   "start": 479.3,
+   "end": 483.22
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Ich habe die Kriterien geschrieben, bevor ich die Angebote kannte.",
+   "ar": "كتبت المعايير قبل أن أعرف العروض.",
+   "start": 483.57,
+   "end": 487.97
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Das ist der ganze Unterschied.",
+   "ar": "هذا هو الفرق كله.",
+   "start": 488.32,
+   "end": 490.76
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Es war der unangenehmste Nachmittag dieses Jahres.",
+   "ar": "كان أسوأ بعد ظهر هذا العام.",
+   "start": 491.11,
+   "end": 495.67
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Es war der sauberste.",
+   "ar": "كان الأنظف.",
+   "start": 496.02,
+   "end": 498.06
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Beides.",
+   "ar": "الاثنان معاً.",
+   "start": 498.41,
+   "end": 499.37
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Und jetzt?",
+   "ar": "والآن؟",
+   "start": 499.72,
+   "end": 500.92
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Jetzt schreibe ich die Zuschlagsentscheidung, und dann rufe ich die zwei an, die verloren haben.",
+   "ar": "الآن أكتب قرار الترسية، ثم أتصل بالاثنين الذين خسروا.",
+   "start": 501.27,
+   "end": 507.79
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Das ist nicht vorgeschrieben.",
+   "ar": "هذا غير مفروض.",
+   "start": 508.14,
+   "end": 510.22
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Nein. Aber es ist der Grund, warum sie beim nächsten Mal wieder mitbieten.",
+   "ar": "لا. لكنه السبب الذي يجعلهم يشاركون في المرة القادمة.",
+   "start": 510.57,
+   "end": 516.09
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Was sagst du ihnen?",
+   "ar": "وماذا تقولين لهم؟",
+   "start": 516.44,
+   "end": 518.12
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Die Wahrheit: Es war knapp, und es lag an zwei Punkten im Zeitplan.",
+   "ar": "الحقيقة: كان الفارق ضيقاً، وكان في نقطتين في الجدول الزمني.",
+   "start": 518.47,
+   "end": 523.83
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Und wenn sie fragen, wer gewonnen hat?",
+   "ar": "وإن سألوا من فاز؟",
+   "start": 524.18,
+   "end": 526.66
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Dann sage ich es. Es steht ohnehin in der Bekanntmachung.",
+   "ar": "فسأقول. فهو منشور في الإعلان على أي حال.",
+   "start": 527.01,
+   "end": 530.73
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Drei Angebote, alle fristgerecht. Das dritte gewinnt mit zwei Punkten Vorsprung.",
+   "ar": "ثلاثة عروض، كلها في الموعد. ويفوز الثالث بفارق نقطتين.",
+   "start": 531.73,
+   "end": 538.81
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Das dritte ist das teuerste und das beste in drei von vier Kriterien.",
+   "ar": "الثالث هو الأغلى والأفضل في ثلاثة من أربعة معايير.",
+   "start": 539.16,
+   "end": 544.56
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Anna hätte es nicht ändern können: Die Kriterien waren veröffentlicht.",
+   "ar": "لم يكن بوسع آنا تغييره: كانت المعايير منشورة.",
+   "start": 544.91,
+   "end": 549.67
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Sie sagt: Ich habe die Kriterien geschrieben, bevor ich die Angebote kannte.",
+   "ar": "تقول: كتبت المعايير قبل أن أعرف العروض.",
+   "start": 550.02,
+   "end": 555.9
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Sie ruft die zwei an, die verloren haben, obwohl das nicht vorgeschrieben ist.",
+   "ar": "تتصل بالاثنين اللذين خسرا، وإن لم يكن ذلك مفروضاً.",
+   "start": 556.25,
+   "end": 562.13
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 563.13,
+   "end": 567.81
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Frage eins. Ab welchem Betrag muss öffentlich ausgeschrieben werden?",
+   "ar": "السؤال الأول. من أي مبلغ يجب الطرح العلني؟",
+   "start": 568.16,
+   "end": 573.88
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Ab fünfundzwanzigtausend Euro. Die Räume kosten achtunddreißigtausend.",
+   "ar": "من خمسة وعشرين ألف يورو. والغرف تكلّف ثمانية وثلاثين ألفاً.",
+   "start": 574.23,
+   "end": 580.55
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wie lang ist die Angebotsfrist?",
+   "ar": "السؤال الثاني. كم مدة تقديم العروض؟",
+   "start": 580.9,
+   "end": 585.38
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Dreißig Kalendertage, nicht Werktage.",
+   "ar": "ثلاثون يوماً تقويمياً، لا أيام عمل.",
+   "start": 585.73,
+   "end": 589.37
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Frage drei. Wie werden die vier Kriterien gewichtet?",
+   "ar": "السؤال الثالث. كيف تُوزن المعايير الأربعة؟",
+   "start": 589.72,
+   "end": 594.4
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Preis vierzig, Erfahrung dreißig, Zeitplan zwanzig, Nachhaltigkeit zehn Prozent.",
+   "ar": "السعر أربعون، والخبرة ثلاثون، والجدول الزمني عشرون، والاستدامة عشرة في المئة.",
+   "start": 594.75,
+   "end": 604.79
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Frage vier. Welches Angebot gewinnt und warum?",
+   "ar": "السؤال الرابع. أي عرض يفوز ولماذا؟",
+   "start": 605.14,
+   "end": 609.94
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Das dritte, mit zwei Punkten Vorsprung: teurer, aber besser in drei Kriterien.",
+   "ar": "الثالث، بفارق نقطتين: أغلى، لكنه أفضل في ثلاثة معايير.",
+   "start": 610.29,
+   "end": 616.73
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Frage fünf. Was macht Anna danach, obwohl es nicht vorgeschrieben ist?",
+   "ar": "السؤال الخامس. ماذا تفعل آنا بعد ذلك، وإن لم يكن مفروضاً؟",
+   "start": 617.08,
+   "end": 622.6
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Sie ruft die zwei Bieter an, die verloren haben.",
+   "ar": "تتصل بمقدّمي العرضين اللذين خسرا.",
+   "start": 622.95,
+   "end": 626.51
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 627.51,
+   "end": 631.75
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "die Ausschreibung — die öffentliche Aufforderung, ein Angebot abzugeben.",
+   "ar": "المناقصة — الدعوة العلنية لتقديم عرض.",
+   "start": 632.1,
+   "end": 638.54
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "die Vergabestelle — die Stelle, die das Verfahren führt und entscheidet.",
+   "ar": "جهة الإسناد — الجهة التي تدير الإجراء وتقرر.",
+   "start": 638.89,
+   "end": 645.05
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "der Bieter — wer ein Angebot abgibt.",
+   "ar": "مقدّم العرض — من يقدّم عرضاً.",
+   "start": 645.4,
+   "end": 648.92
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "der Zuschlag — die Entscheidung, wer den Auftrag bekommt.",
+   "ar": "الترسية — القرار بمن يحصل على العقد.",
+   "start": 649.27,
+   "end": 654.19
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "die Frist — der Zeitpunkt, bis zu dem etwas vorliegen muss.",
+   "ar": "الموعد النهائي — الوقت الذي يجب أن يصل فيه شيء.",
+   "start": 654.54,
+   "end": 660.02
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "fristgerecht — innerhalb der Frist eingegangen.",
+   "ar": "في الموعد — وصل داخل المدة.",
+   "start": 660.37,
+   "end": 664.45
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "die Bekanntmachung — die Veröffentlichung des Verfahrens.",
+   "ar": "الإعلان — نشر الإجراء.",
+   "start": 664.8,
+   "end": 669.28
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "die Gewichtung — wie stark ein Kriterium zählt.",
+   "ar": "الترجيح — مدى تأثير معيار.",
+   "start": 669.63,
+   "end": 673.91
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "die Referenz — ein früheres Projekt, das man vorweisen kann.",
+   "ar": "المرجع — مشروع سابق يمكن تقديمه.",
+   "start": 674.26,
+   "end": 678.86
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "anfechten — rechtlich gegen eine Entscheidung vorgehen.",
+   "ar": "يطعن — يعترض قانونياً على قرار.",
+   "start": 679.21,
+   "end": 683.93
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "zulässig — erlaubt nach den Regeln.",
+   "ar": "جائز — مسموح وفق القواعد.",
+   "start": 684.28,
+   "end": 687.84
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "angreifbar — so, dass jemand es mit Erfolg bestreiten kann.",
+   "ar": "قابل للطعن — بحيث يمكن لأحد أن يعترض عليه بنجاح.",
+   "start": 688.19,
+   "end": 693.07
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "dokumentiert — schriftlich festgehalten.",
+   "ar": "موثق — مثبت كتابةً.",
+   "start": 693.42,
+   "end": 696.9
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 697.9,
+   "end": 701.14
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt drei Sätze im Passiv, wie sie in einem Verfahren stehen könnten.",
+   "ar": "المهمة الأولى: اكتبوا ثلاث جمل بالمبني للمجهول كما قد تُكتب في إجراء.",
+   "start": 701.49,
+   "end": 708.37
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt dieselben Sätze aktiv und mit einem Handelnden.",
+   "ar": "المهمة الثانية: اكتبوا الجمل نفسها بالمبني للمعلوم مع فاعل.",
+   "start": 708.72,
+   "end": 715.16
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: legt vier Kriterien für eine Entscheidung fest und gewichtet sie zusammen auf hundert Prozent.",
+   "ar": "المهمة الثالثة: حددوا أربعة معايير لقرار ووزنوها معاً إلى مئة في المئة.",
+   "start": 715.51,
+   "end": 724.47
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 724.82,
+   "end": 730.26
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: erklärt in zwei Sätzen, warum veröffentlichte Kriterien den Entscheider schützen.",
+   "ar": "المهمة الخامسة: اشرحوا في جملتين لماذا تحمي المعايير المنشورة صاحب القرار.",
+   "start": 730.61,
+   "end": 738.65
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 739.0,
+   "end": 743.44
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 743.79,
+   "end": 749.07
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Das war «Die Ausschreibung», die vierte Folge auf Niveau C2.",
+   "ar": "كانت هذه «المناقصة»، الحلقة الرابعة في المستوى المتقدم الثاني.",
+   "start": 750.07,
+   "end": 755.11
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge sitzt Anna zum ersten Mal auf dem Stuhl am Kopf des Tisches.",
+   "ar": "في الحلقة القادمة تجلس آنا لأول مرة على الكرسي في رأس الطاولة.",
+   "start": 755.46,
+   "end": 762.18
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Und sie merkt, dass Leiten nicht heißt, alle Fragen zu beantworten.",
+   "ar": "وتدرك أن القيادة لا تعني الإجابة عن كل الأسئلة.",
+   "start": 762.53,
+   "end": 767.21
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 767.56,
+   "end": 772.8
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 773.15,
+   "end": 779.15
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 779.5,
+   "end": 784.46
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 784.81,
+   "end": 789.17
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 789.52,
+   "end": 793.24
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 793.59,
+   "end": 799.15
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 799.5,
+   "end": 803.34
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 803.69,
+   "end": 807.13
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 170,
+  "ver": "aad8fce4",
+  "prefix": "de-c2-ep04"
+ }
+}

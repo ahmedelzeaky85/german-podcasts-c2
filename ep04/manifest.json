@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep04",
+ "order": 4,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Die Ausschreibung",
+ "titleAr": "المناقصة",
+ "durationSeconds": 807.13,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21176796,
+   "sha256": "b0aa7fa4fbd1d0f2a5e9ea78ff9f23d76b21ea64c3a9df788a8b6493d7d83d4e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14730895,
+   "sha256": "256b2bd46613fe528a71a34ec9e18bdb14b67172eb037dfee5b36023d05b9d79"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11922098,
+   "sha256": "f70576c268cd59040b24335d3d0a0ad0091f78d89dcf1ac4982283101bc17070"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 170,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 170,
+  "ver": "aad8fce4",
+  "prefix": "de-c2-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 17729,
+ "arVttSha256": "bcc0f4f5cbfca0283a471131f801b948c2a2c5b47a8a3da70c648c7824b833ee",
+ "arabicLatinLines": []
+}
