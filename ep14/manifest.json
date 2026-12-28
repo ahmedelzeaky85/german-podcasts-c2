@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep14",
+ "order": 14,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Die Revision",
+ "titleAr": "التدقيق",
+ "durationSeconds": 775.25,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20069612,
+   "sha256": "3b82c1b6dc860edbc9f50be4497300eaaed6a7021a93ec7a4bee7255e179ef9a"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14104803,
+   "sha256": "52c15324f9b48132e1a07592f1f1b26acc34ab3670b9e88bc9d1a59c849a53f5"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11476809,
+   "sha256": "c4e16e5385a5c02ff6c38a0ccc8aca457f4df23096a747de26b69e41ccc8d991"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 154,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 154,
+  "ver": "15d4ba5d",
+  "prefix": "de-c2-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 16766,
+ "arVttSha256": "8c42363a0fcd1dce368dafb104e587a0577dae8239951490ffa958235e778e32",
+ "arabicLatinLines": []
+}
