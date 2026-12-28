@@ -1,0 +1,1344 @@
+{
+ "id": "de-c2-ep10",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 10,
+ "titleEn": "Das Interview",
+ "titleAr": "المقابلة الصحفية",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 744.7,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep10/720.mp4",
+   "bytes": 19448119,
+   "producerVerified": false,
+   "sha256": "c10eb57691f930401f94cb3a937d9dfe2a5915045f7234fe580ac20065b8344d"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep10/480.mp4",
+   "bytes": 13644430,
+   "producerVerified": false,
+   "sha256": "bbac0514b6b431a251ddb02f87b93416a73c6bed278341193dcc7e76e3f3647c"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep10/240.mp4",
+   "bytes": 11070850,
+   "producerVerified": false,
+   "sha256": "6d0e7a56f858a4206ec5ba7ae27a3cce29b765c079ed3b915ec009fc6729d124"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep10/ep10.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.92
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge zehn.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة العاشرة.",
+   "start": 7.27,
+   "end": 10.23
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "In der Zeitung steht ein Satz, den Anna nie gesagt hat. Und er steht in Anführungszeichen.",
+   "ar": "في الصحيفة جملة لم تقلها آنا قط. وهي بين علامتي تنصيص.",
+   "start": 10.58,
+   "end": 17.38
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Das Interview».",
+   "ar": "القصة عنوانها «المقابلة الصحفية».",
+   "start": 17.73,
+   "end": 20.77
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Es geht um ein Zitat, um eine Aufnahme und um die Frage, ob man einen falschen Satz wiederholen soll.",
+   "ar": "الأمر يتعلق باقتباس، وتسجيل، وسؤال: هل يكرر المرء جملة خاطئة؟",
+   "start": 21.12,
+   "end": 28.64
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir die Distanzierung: Konjunktiv I, angeblich, dem Vernehmen nach.",
+   "ar": "في هذا المستوى نتمرن على إبداء المسافة: صيغة الشرط الأول، و«angeblich»، و«dem Vernehmen nach».",
+   "start": 28.99,
+   "end": 36.59
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 36.94,
+   "end": 41.78
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 42.13,
+   "end": 48.13
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 48.48,
+   "end": 54.64
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 55.64,
+   "end": 58.4
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Heute in der Zeitung. Überschrift: Die Kürzung ist verkraftbar.",
+   "ar": "اليوم في الصحيفة. العنوان: الاقتطاع محتمل.",
+   "start": 58.75,
+   "end": 63.67
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Und im Text?",
+   "ar": "وفي النص؟",
+   "start": 64.02,
+   "end": 65.42
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Im Text steht: Die Programmleiterin sagt, die Kürzung sei verkraftbar.",
+   "ar": "في النص: تقول مديرة البرنامج إن الاقتطاع محتمل.",
+   "start": 65.77,
+   "end": 71.65
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Das habe ich nicht gesagt.",
+   "ar": "لم أقل ذلك.",
+   "start": 72.0,
+   "end": 74.08
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "In Anführungszeichen steht es nicht. Es ist indirekte Rede.",
+   "ar": "إنها ليست بين علامتي تنصيص. إنها كلام غير مباشر.",
+   "start": 74.43,
+   "end": 79.71
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Dann ist es ein Zitat ohne Anführungszeichen.",
+   "ar": "إذاً هو اقتباس دون علامات تنصيص.",
+   "start": 80.06,
+   "end": 83.9
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "So machen es alle Zeitungen.",
+   "ar": "هكذا تفعل كل الصحف.",
+   "start": 84.25,
+   "end": 86.73
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Das macht es nicht besser.",
+   "ar": "وهذا لا يجعله أفضل.",
+   "start": 87.08,
+   "end": 89.44
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Was hast du gesagt?",
+   "ar": "وماذا قلتِ؟",
+   "start": 89.79,
+   "end": 91.55
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: Wir werden es verkraften müssen.",
+   "ar": "قلت: سيكون علينا احتماله.",
+   "start": 91.9,
+   "end": 95.38
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Und was ist der Unterschied?",
+   "ar": "وما الفرق؟",
+   "start": 95.73,
+   "end": 97.81
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Verkraftbar heißt: es ist in Ordnung. Verkraften müssen heißt: es ist nicht in Ordnung, und wir tragen es trotzdem.",
+   "ar": "«محتمل» تعني: الأمر مقبول. «سيكون علينا احتماله» تعني: الأمر غير مقبول، ونحن نتحمله مع ذلك.",
+   "start": 98.16,
+   "end": 106.76
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Das ist ein Unterschied von einer Silbe und einer Bedeutung.",
+   "ar": "هذا فرق مقطع واحد ومعنى واحد.",
+   "start": 107.11,
+   "end": 111.55
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Es ist der Unterschied zwischen einer Frau, die zustimmt, und einer, die warnt.",
+   "ar": "إنه الفرق بين امرأة توافق وامرأة تحذر.",
+   "start": 111.9,
+   "end": 117.42
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Wer hat mit dir gesprochen?",
+   "ar": "ومن تحدث معك؟",
+   "start": 117.77,
+   "end": 119.85
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Eine Journalistin. Vor drei Wochen, zwanzig Minuten am Telefon.",
+   "ar": "صحفية. قبل ثلاثة أسابيع، عشرون دقيقة على الهاتف.",
+   "start": 120.2,
+   "end": 125.04
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Hast du es aufgenommen?",
+   "ar": "هل سجلتِ المكالمة؟",
+   "start": 125.39,
+   "end": 127.23
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Nein. Sie hat gefragt, ob sie aufnehmen darf. Ich habe Ja gesagt.",
+   "ar": "لا. سألت إن كان لها أن تسجل. فقلت نعم.",
+   "start": 127.58,
+   "end": 132.58
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Dann hat sie eine Aufnahme, und du hast keine.",
+   "ar": "إذاً لديها تسجيل، وليس لديك.",
+   "start": 132.93,
+   "end": 136.65
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Ich habe meine Notizen.",
+   "ar": "لديّ ملاحظاتي.",
+   "start": 137.0,
+   "end": 139.28
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Notizen sind kein Beweis. Aufnahmen auch nicht immer, aber eher.",
+   "ar": "الملاحظات ليست دليلاً. والتسجيلات أيضاً ليست دائماً، لكنها أقرب.",
+   "start": 139.63,
+   "end": 145.31
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Und was mache ich jetzt?",
+   "ar": "وماذا أفعل الآن؟",
+   "start": 145.66,
+   "end": 147.5
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Zuerst: ruf sie an. Nicht die Redaktion, sie.",
+   "ar": "أولاً: اتصلي بها. لا بالتحرير، بها.",
+   "start": 147.85,
+   "end": 152.29
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 152.64,
+   "end": 153.8
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Dann fragst du nach der Aufnahme. Und du fragst freundlich.",
+   "ar": "ثم تسألين عن التسجيل. وتسألين بلطف.",
+   "start": 154.15,
+   "end": 158.15
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Warum freundlich? Sie hat es falsch geschrieben.",
+   "ar": "ولماذا بلطف؟ لقد كتبتها خطأً.",
+   "start": 158.5,
+   "end": 162.06
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Weil sie es noch einmal schreiben wird. Und dann schreibt sie über dich.",
+   "ar": "لأنها ستكتب مرة أخرى. وحينها ستكتب عنك.",
+   "start": 162.41,
+   "end": 166.85
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Und wenn sie es nicht noch einmal schreibt?",
+   "ar": "وإن لم تكتب مرة أخرى؟",
+   "start": 167.2,
+   "end": 170.0
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Dann schreibt es jemand anders, und der kennt dich nicht.",
+   "ar": "فيكتبه غيرها، وذلك لا يعرفك.",
+   "start": 170.35,
+   "end": 173.75
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Also ist die Journalistin die günstigste Leserin, die ich habe.",
+   "ar": "إذاً الصحفية هي أرخص قارئة لديّ.",
+   "start": 174.1,
+   "end": 178.14
+  },
+  {
+   "n": 41,
+   "speaker": "Jonas",
+   "en": "Die einzige, die dich schon einmal verstanden hat.",
+   "ar": "الوحيدة التي فهمتك مرة.",
+   "start": 178.49,
+   "end": 182.05
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "In der Zeitung steht: Die Programmleiterin sagt, die Kürzung sei verkraftbar.",
+   "ar": "في الصحيفة: تقول مديرة البرنامج إن الاقتطاع محتمل.",
+   "start": 183.05,
+   "end": 188.81
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Anna hat gesagt: Wir werden es verkraften müssen.",
+   "ar": "قالت آنا: سيكون علينا احتماله.",
+   "start": 189.16,
+   "end": 193.16
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Verkraftbar heißt: es ist in Ordnung. Verkraften müssen heißt: es ist nicht in Ordnung, und wir tragen es trotzdem.",
+   "ar": "«محتمل» تعني: الأمر مقبول. «سيكون علينا احتماله» تعني: غير مقبول، ونحن نتحمله.",
+   "start": 193.51,
+   "end": 201.87
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Die Journalistin hat eine Aufnahme. Anna hat Notizen.",
+   "ar": "لدى الصحفية تسجيل. ولدى آنا ملاحظات.",
+   "start": 202.22,
+   "end": 207.02
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Es ist der Unterschied zwischen einer Frau, die zustimmt, und einer, die warnt.",
+   "ar": "إنه الفرق بين امرأة توافق وامرأة تحذر.",
+   "start": 207.37,
+   "end": 213.29
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 214.29,
+   "end": 216.61
+  },
+  {
+   "n": 48,
+   "speaker": "Jonas",
+   "en": "Und? Was sagt sie?",
+   "ar": "وماذا قالت؟",
+   "start": 216.96,
+   "end": 218.76
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Sie sagt, sie habe die Aufnahme noch. Und sie sagt, sie habe mich richtig verstanden.",
+   "ar": "تقول إن التسجيل لا يزال لديها. وتقول إنها فهمتني صحيحاً.",
+   "start": 219.11,
+   "end": 225.51
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Dann hat sie es also nicht falsch zitiert?",
+   "ar": "إذاً لم تقتبس خطأً؟",
+   "start": 225.86,
+   "end": 228.7
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Sie sagt, ich hätte gesagt, wir schaffen das. Das habe ich auch gesagt.",
+   "ar": "تقول إنني قلت إننا سننجح. وهذا قلته أيضاً.",
+   "start": 229.05,
+   "end": 233.89
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Und der Satz mit dem Verkraften?",
+   "ar": "والجملة عن الاحتمال؟",
+   "start": 234.24,
+   "end": 236.8
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Der steht nicht in ihrem Artikel. Er steht in der Überschrift.",
+   "ar": "ليست في مقالها. إنها في العنوان.",
+   "start": 237.15,
+   "end": 241.11
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Die Überschrift schreibt die Redaktion, nicht sie.",
+   "ar": "العنوان يكتبه التحرير، لا هي.",
+   "start": 241.46,
+   "end": 244.7
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Dann ist es nicht ihr Fehler.",
+   "ar": "إذاً الخطأ ليس خطأها.",
+   "start": 245.05,
+   "end": 247.45
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Es ist ihr Text und ihre Überschrift. Beides zusammen ist der Fehler.",
+   "ar": "النص لها والعنوان لها. والاثنان معاً هما الخطأ.",
+   "start": 247.8,
+   "end": 253.44
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Und wenn ich anrufe und die Überschrift ändern lasse?",
+   "ar": "وإن اتصلت وطلبت تغيير العنوان؟",
+   "start": 253.79,
+   "end": 257.23
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Dann steht morgen in der gleichen Zeitung, du hättest die Pressefreiheit nicht verstanden.",
+   "ar": "فيكتب في الصحيفة نفسها غداً أنك لم تفهمي حرية الصحافة.",
+   "start": 257.58,
+   "end": 263.1
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Das ist absurd.",
+   "ar": "هذا عبث.",
+   "start": 263.45,
+   "end": 265.29
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Das ist die Mechanik.",
+   "ar": "هذه هي الميكانيكا.",
+   "start": 265.64,
+   "end": 267.6
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Und wenn ich gar nichts sage?",
+   "ar": "وإن لم أقل شيئاً إطلاقاً؟",
+   "start": 267.95,
+   "end": 270.23
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Dann bleibt der Satz stehen, und in drei Jahren glaubt ihn jeder.",
+   "ar": "فتبقى الجملة، وفي ثلاث سنوات يصدقها الجميع.",
+   "start": 270.58,
+   "end": 274.74
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Und wenn ich nur mit ihr spreche, ohne Schreiben?",
+   "ar": "وإن تحدثت معها فقط، دون كتابة؟",
+   "start": 275.09,
+   "end": 278.85
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Dann hast du ein Gespräch und keinen Beleg.",
+   "ar": "فسيكون لديك حديث ولا دليل.",
+   "start": 279.2,
+   "end": 282.64
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Dann mache ich es anders.",
+   "ar": "إذاً سأفعلها بشكل مختلف.",
+   "start": 282.99,
+   "end": 285.19
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Wie?",
+   "ar": "كيف؟",
+   "start": 285.54,
+   "end": 286.58
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Ich verlange keine Änderung. Ich verlange eine Richtigstellung von einem Satz.",
+   "ar": "لن أطلب تغييراً. سأطلب تصحيح جملة واحدة.",
+   "start": 286.93,
+   "end": 292.45
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Eine Richtigstellung wiederholt den falschen Satz.",
+   "ar": "التصحيح يكرر الجملة الخاطئة.",
+   "start": 292.8,
+   "end": 296.64
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Nur einmal. Und dann steht er richtig da.",
+   "ar": "مرة واحدة فقط. ثم تظهر صحيحة.",
+   "start": 296.99,
+   "end": 300.63
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Und was schreibst du?",
+   "ar": "وماذا تكتبين؟",
+   "start": 300.98,
+   "end": 302.98
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Nicht: Ich habe das nicht gesagt. Sondern: Ich habe gesagt, dass wir es verkraften müssen.",
+   "ar": "لا: لم أقل ذلك. بل: قلت إنه سيكون علينا احتماله.",
+   "start": 303.33,
+   "end": 310.05
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Warum diese Form?",
+   "ar": "ولماذا هذه الصيغة؟",
+   "start": 310.4,
+   "end": 312.4
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Weil die zweite Form sagt, was ich gesagt habe, und die erste nur, was ich nicht gesagt habe.",
+   "ar": "لأن الصيغة الثانية تقول ما قلته، والأولى تقول فقط ما لم أقله.",
+   "start": 312.75,
+   "end": 319.47
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Und wenn sie es nicht drucken?",
+   "ar": "وإن لم يطبعوه؟",
+   "start": 319.82,
+   "end": 322.18
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Dann habe ich es schriftlich versucht, und ich habe eine Kopie.",
+   "ar": "فأكون قد حاولت كتابةً، ولديّ نسخة.",
+   "start": 322.53,
+   "end": 326.89
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 327.24,
+   "end": 328.4
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Dann biete ich ein Gespräch an. Ein längeres, mit Zahlen.",
+   "ar": "ثم أعرض حديثاً. أطول، وبالأرقام.",
+   "start": 328.75,
+   "end": 333.15
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Die Journalistin hat die Aufnahme noch, und sie hat Anna richtig verstanden.",
+   "ar": "لا يزال التسجيل لدى الصحفية، وقد فهمت آنا صحيحاً.",
+   "start": 334.15,
+   "end": 339.19
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Der Satz steht nicht im Artikel. Er steht in der Überschrift, und die schreibt die Redaktion.",
+   "ar": "الجملة ليست في المقال. إنها في العنوان، والتحرير هو من يكتبه.",
+   "start": 339.54,
+   "end": 345.74
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Anna verlangt keine Änderung, sondern die Richtigstellung eines Satzes.",
+   "ar": "لا تطلب آنا تغييراً، بل تصحيح جملة واحدة.",
+   "start": 346.09,
+   "end": 351.65
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Sie schreibt nicht: Ich habe das nicht gesagt. Sondern: Ich habe gesagt, dass wir es verkraften müssen.",
+   "ar": "لا تكتب: لم أقل ذلك. بل: قلت إنه سيكون علينا احتماله.",
+   "start": 352.0,
+   "end": 358.96
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Eine Richtigstellung wiederholt den falschen Satz einmal, damit er danach richtig dasteht.",
+   "ar": "التصحيح يكرر الجملة الخاطئة مرة، لتظهر بعدها صحيحة.",
+   "start": 359.31,
+   "end": 366.47
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 367.47,
+   "end": 369.43
+  },
+  {
+   "n": 84,
+   "speaker": "Jonas",
+   "en": "Sie drucken die Richtigstellung. Vier Zeilen, Seite drei.",
+   "ar": "سيطبعون التصحيح. أربعة أسطر، الصفحة الثالثة.",
+   "start": 369.78,
+   "end": 374.14
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Und?",
+   "ar": "وماذا بعد؟",
+   "start": 374.49,
+   "end": 375.41
+  },
+  {
+   "n": 86,
+   "speaker": "Jonas",
+   "en": "Und sie wollen das Gespräch. Eine Stunde, mit Zahlen, nächste Woche.",
+   "ar": "ويريدون الحديث. ساعة، بالأرقام، الأسبوع القادم.",
+   "start": 375.76,
+   "end": 381.6
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Dann bereite ich es vor.",
+   "ar": "فسأحضّره.",
+   "start": 381.95,
+   "end": 383.99
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Was ist die erste Frage, die sie stellen wird?",
+   "ar": "وما أول سؤال ستطرحه؟",
+   "start": 384.34,
+   "end": 388.46
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Warum die Zahl von dreihundertachtzig auf zweihundertvierzehn gefallen ist.",
+   "ar": "لماذا انخفض الرقم من ثلاثمئة وثمانين إلى مئتين وأربعة عشر.",
+   "start": 388.81,
+   "end": 394.41
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Und deine Antwort?",
+   "ar": "وجوابك؟",
+   "start": 394.76,
+   "end": 396.28
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Weil wir vorher drei verschiedene Dinge addiert haben. Und weil wir es jetzt nicht mehr tun.",
+   "ar": "لأننا كنا نجمع ثلاثة أشياء مختلفة. ولأننا لم نعد نفعل ذلك.",
+   "start": 396.63,
+   "end": 403.15
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Das wird die zweite Überschrift.",
+   "ar": "سيكون هذا العنوان الثاني.",
+   "start": 403.5,
+   "end": 405.86
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Welche?",
+   "ar": "أي عنوان؟",
+   "start": 406.21,
+   "end": 407.37
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Programm korrigiert eigene Zahlen nach unten.",
+   "ar": "البرنامج يصحح أرقامه إلى الأسفل.",
+   "start": 407.72,
+   "end": 411.24
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Das ist besser als die erste.",
+   "ar": "هذا أفضل من الأول.",
+   "start": 411.59,
+   "end": 413.87
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Es ist besser, weil es wahr ist.",
+   "ar": "إنه أفضل لأنه صحيح.",
+   "start": 414.22,
+   "end": 417.06
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Und wenn sie fragt, ob die Kürzung verkraftbar ist?",
+   "ar": "وإن سألت هل الاقتطاع محتمل؟",
+   "start": 417.41,
+   "end": 421.09
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Dann antwortest du mit einem Satz, den sie nicht kürzen kann.",
+   "ar": "فتجيبين بجملة لا تستطيع اختصارها.",
+   "start": 421.44,
+   "end": 425.68
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Sie überlegt kurz und sagt dann den Satz, den sie seit gestern vorbereitet hat.",
+   "ar": "تفكر لحظة ثم تقول الجملة التي أعدتها منذ أمس.",
+   "start": 426.03,
+   "end": 431.63
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Wir können es tragen. Wir können es nicht empfehlen.",
+   "ar": "نستطيع تحمله. ولا نستطيع التوصية به.",
+   "start": 431.98,
+   "end": 436.14
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Zwei Sätze. Sie wird den zweiten zitieren.",
+   "ar": "جملتان. وستقتبس الثانية.",
+   "start": 436.49,
+   "end": 440.25
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Dann ist der zweite der wichtigere.",
+   "ar": "إذاً الثانية هي الأهم.",
+   "start": 440.6,
+   "end": 443.48
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Und wenn sie den ersten zitiert?",
+   "ar": "وإن اقتبست الأولى؟",
+   "start": 443.83,
+   "end": 446.23
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Dann steht da, dass wir es tragen können. Das ist auch wahr.",
+   "ar": "فيكون مكتوباً إننا نستطيع تحمله. وهذا صحيح أيضاً.",
+   "start": 446.58,
+   "end": 450.7
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Du hast dich verändert.",
+   "ar": "لقد تغيرتِ.",
+   "start": 451.05,
+   "end": 452.85
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Ich habe gelernt, dass ein Zitat nicht mir gehört, sobald es gedruckt ist.",
+   "ar": "تعلمت أن الاقتباس لا يخصني بمجرد طبعه.",
+   "start": 453.2,
+   "end": 458.44
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Und was gehört dir dann?",
+   "ar": "وما يخصك إذن؟",
+   "start": 458.79,
+   "end": 460.83
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Was ich danach sage.",
+   "ar": "ما أقوله بعد ذلك.",
+   "start": 461.18,
+   "end": 463.42
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Und was sagst du danach?",
+   "ar": "وماذا تقولين بعد ذلك؟",
+   "start": 463.77,
+   "end": 465.89
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Dass die Zahl kleiner ist und das Programm trotzdem läuft.",
+   "ar": "أن الرقم أصغر والبرنامج يعمل مع ذلك.",
+   "start": 466.24,
+   "end": 470.64
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Das ist kein Satz für eine Zeitung.",
+   "ar": "هذه ليست جملة لصحيفة.",
+   "start": 470.99,
+   "end": 474.03
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Es ist der einzige, den ich in drei Monaten noch vertreten kann.",
+   "ar": "إنها الجملة الوحيدة التي أستطيع الدفاع عنها بعد ثلاثة أشهر.",
+   "start": 474.38,
+   "end": 478.34
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Dann ist es der richtige Satz.",
+   "ar": "إذاً هي الجملة الصحيحة.",
+   "start": 478.69,
+   "end": 481.17
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Die Zeitung druckt die Richtigstellung und will ein längeres Gespräch.",
+   "ar": "تطبع الصحيفة التصحيح وتريد حديثاً أطول.",
+   "start": 482.17,
+   "end": 487.05
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Die erste Frage wird sein, warum die Zahl von dreihundertachtzig auf zweihundertvierzehn gefallen ist.",
+   "ar": "السؤال الأول سيكون لماذا انخفض الرقم من ثلاثمئة وثمانين إلى مئتين وأربعة عشر.",
+   "start": 487.4,
+   "end": 494.52
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Anna antwortet: Weil wir vorher drei verschiedene Dinge addiert haben.",
+   "ar": "تجيب آنا: لأننا كنا نجمع ثلاثة أشياء مختلفة.",
+   "start": 494.87,
+   "end": 500.55
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Auf die Frage nach der Kürzung sagt sie: Wir können es tragen. Wir können es nicht empfehlen.",
+   "ar": "وعلى سؤال الاقتطاع تقول: نستطيع تحمله. ولا نستطيع التوصية به.",
+   "start": 500.9,
+   "end": 507.62
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Ein Zitat gehört einem nicht mehr, sobald es gedruckt ist.",
+   "ar": "الاقتباس لا يخص المرء بمجرد طبعه.",
+   "start": 507.97,
+   "end": 512.21
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 513.21,
+   "end": 518.05
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Frage eins. Was stand in der Zeitung?",
+   "ar": "السؤال الأول. وماذا كان في الصحيفة؟",
+   "start": 518.4,
+   "end": 522.24
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Die Programmleiterin sagt, die Kürzung sei verkraftbar.",
+   "ar": "مديرة البرنامج تقول إن الاقتطاع محتمل.",
+   "start": 522.59,
+   "end": 526.47
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Frage zwei. Was hat Anna wirklich gesagt?",
+   "ar": "السؤال الثاني. وماذا قالت آنا فعلاً؟",
+   "start": 526.82,
+   "end": 530.86
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Wir werden es verkraften müssen.",
+   "ar": "سيكون علينا احتماله.",
+   "start": 531.21,
+   "end": 533.65
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Frage drei. Wo stand der falsche Satz?",
+   "ar": "السؤال الثالث. وأين كانت الجملة الخاطئة؟",
+   "start": 534.0,
+   "end": 537.96
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Nicht im Artikel, sondern in der Überschrift.",
+   "ar": "لا في المقال، بل في العنوان.",
+   "start": 538.31,
+   "end": 541.71
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Frage vier. Warum wiederholt sie den falschen Satz in der Richtigstellung?",
+   "ar": "السؤال الرابع. لماذا تكرر الجملة الخاطئة في التصحيح؟",
+   "start": 542.06,
+   "end": 547.54
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Weil die Richtigstellung sonst nur sagt, was sie nicht gesagt hat.",
+   "ar": "لأن التصحيح حينها يقول فقط ما لم تقله.",
+   "start": 547.89,
+   "end": 552.45
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Frage fünf. Was antwortet sie auf die Frage nach der Kürzung?",
+   "ar": "السؤال الخامس. وماذا تجيب على سؤال الاقتطاع؟",
+   "start": 552.8,
+   "end": 558.0
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Wir können es tragen. Wir können es nicht empfehlen.",
+   "ar": "نستطيع تحمله. ولا نستطيع التوصية به.",
+   "start": 558.35,
+   "end": 562.19
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 563.19,
+   "end": 567.39
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "das Zitat — die wörtlich wiedergegebene Aussage einer Person.",
+   "ar": "الاقتباس — قول شخص يُنقل حرفياً.",
+   "start": 567.74,
+   "end": 573.94
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "die Richtigstellung — die öffentliche Korrektur einer falschen Aussage.",
+   "ar": "التصحيح — تصحيح علني لقولة خاطئة.",
+   "start": 574.29,
+   "end": 579.73
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "die Überschrift — die Zeile über dem Text, meist nicht vom Autor.",
+   "ar": "العنوان — السطر فوق النص، وغالباً ليس من الكاتب.",
+   "start": 580.08,
+   "end": 585.72
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "die Redaktion — die Gruppe, die Texte prüft und Überschriften macht.",
+   "ar": "التحرير — الفريق الذي يراجع النصوص ويكتب العناوين.",
+   "start": 586.07,
+   "end": 591.91
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "angeblich — so heißt es, aber ich glaube es nicht.",
+   "ar": "«angeblich» — يقال ذلك، لكنني لا أصدقه.",
+   "start": 592.26,
+   "end": 596.54
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "dem Vernehmen nach — nach dem, was man hört, ohne Quelle.",
+   "ar": "«dem Vernehmen nach» — وفق ما يُسمع، دون مصدر.",
+   "start": 596.89,
+   "end": 602.33
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "verkraftbar — so, dass man es aushalten kann.",
+   "ar": "محتمل — بحيث يمكن تحمله.",
+   "start": 602.68,
+   "end": 606.52
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "verkraften — aushalten, ohne zusammenzubrechen.",
+   "ar": "يتحمل — يصمد دون انهيار.",
+   "start": 606.87,
+   "end": 611.51
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "die Aufnahme — das gespeicherte Gespräch.",
+   "ar": "التسجيل — الحديث المحفوظ.",
+   "start": 611.86,
+   "end": 615.9
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "die Freigabe — die Erlaubnis, etwas zu veröffentlichen.",
+   "ar": "الإذن بالنشر — السماح بنشر شيء.",
+   "start": 616.25,
+   "end": 621.17
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "zitierfähig — so formuliert, dass es als Zitat funktioniert.",
+   "ar": "صالح للاقتباس — مصاغ بحيث يصلح اقتباساً.",
+   "start": 621.52,
+   "end": 627.12
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "die Mechanik — hier: der Ablauf, der immer gleich funktioniert.",
+   "ar": "الميكانيكا — هنا: المسار الذي يعمل دائماً بالطريقة نفسها.",
+   "start": 627.47,
+   "end": 632.31
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 633.31,
+   "end": 636.63
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: gebt drei Sätze einer anderen Person im Konjunktiv I wieder, mit angeblich.",
+   "ar": "المهمة الأولى: انقلوا ثلاث جمل لشخص آخر بصيغة الشرط الأول مع «angeblich».",
+   "start": 636.98,
+   "end": 646.74
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt eine Richtigstellung in drei Sätzen, die den falschen Satz einmal nennt.",
+   "ar": "المهمة الثانية: اكتبوا تصحيحاً في ثلاث جمل يذكر الجملة الخاطئة مرة واحدة.",
+   "start": 647.09,
+   "end": 654.61
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt zwei Sätze, die man nicht kürzen kann, ohne dass sie falsch werden.",
+   "ar": "المهمة الثالثة: اكتبوا جملتين لا يمكن اختصارهما دون أن تصبحا خاطئتين.",
+   "start": 654.96,
+   "end": 661.88
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 662.23,
+   "end": 668.35
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: schreibt zwei Partizipialattribute, zum Beispiel: die zitierte Aussage.",
+   "ar": "المهمة الخامسة: اكتبوا صفتين اسميتين بصيغة اسم المفعول، مثلاً: القولة المقتبسة.",
+   "start": 668.7,
+   "end": 676.66
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 677.01,
+   "end": 681.65
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 682.0,
+   "end": 687.16
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Das war «Das Interview», die zehnte Folge auf Niveau C2.",
+   "ar": "كانت هذه «المقابلة الصحفية»، الحلقة العاشرة في المستوى المتقدم الثاني.",
+   "start": 688.16,
+   "end": 693.6
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge steht eine falsche Zahl in der Akte des Ministeriums, und sie ist von uns.",
+   "ar": "في الحلقة القادمة يوجد رقم خاطئ في ملف الوزارة، وهو منّا.",
+   "start": 693.95,
+   "end": 701.15
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Anna muss melden, was sie selbst verursacht hat.",
+   "ar": "وعلى آنا أن تبلّغ بما سبّبته بنفسها.",
+   "start": 701.5,
+   "end": 705.02
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 705.37,
+   "end": 710.53
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 710.88,
+   "end": 717.36
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 717.71,
+   "end": 722.63
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 722.98,
+   "end": 727.22
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 727.57,
+   "end": 731.25
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 731.6,
+   "end": 736.92
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 737.27,
+   "end": 741.15
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 741.5,
+   "end": 744.7
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 161,
+  "ver": "5fdbd7ac",
+  "prefix": "de-c2-ep10"
+ }
+}

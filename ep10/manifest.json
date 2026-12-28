@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep10",
+ "order": 10,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Das Interview",
+ "titleAr": "المقابلة الصحفية",
+ "durationSeconds": 744.7,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19448119,
+   "sha256": "c10eb57691f930401f94cb3a937d9dfe2a5915045f7234fe580ac20065b8344d"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13644430,
+   "sha256": "bbac0514b6b431a251ddb02f87b93416a73c6bed278341193dcc7e76e3f3647c"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11070850,
+   "sha256": "6d0e7a56f858a4206ec5ba7ae27a3cce29b765c079ed3b915ec009fc6729d124"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 161,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 161,
+  "ver": "5fdbd7ac",
+  "prefix": "de-c2-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 16451,
+ "arVttSha256": "b4d83b989b463f771ba2a0d954d88a02f45e123100f0b48d60044861f7d08099",
+ "arabicLatinLines": []
+}
