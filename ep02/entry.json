@@ -1,0 +1,1482 @@
+{
+ "id": "de-c2-ep02",
+ "kind": "podcast",
+ "level": "C2",
+ "order": 2,
+ "titleEn": "Die drei Teams",
+ "titleAr": "الفرق الثلاثة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 819.66,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.76
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C2, Folge zwei.",
+   "ar": "هذا المستوى المتقدم الثاني، الحلقة الثانية.",
+   "start": 8.11,
+   "end": 11.15
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Drei Städte, drei Teams, und keines arbeitet wie die anderen zwei.",
+   "ar": "ثلاث مدن، وثلاثة فرق، ولا يعمل أي منها مثل الآخرين.",
+   "start": 11.5,
+   "end": 17.1
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Dresden arbeitet seit vier Jahren. Hamburg seit vier Monaten. Leipzig gibt es noch nicht.",
+   "ar": "دريسدن تعمل منذ أربع سنوات. وهامبورغ منذ أربعة أشهر. ولايبزيغ لم توجد بعد.",
+   "start": 17.45,
+   "end": 24.73
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die drei Teams».",
+   "ar": "القصة عنوانها «الفرق الثلاثة».",
+   "start": 25.08,
+   "end": 28.44
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Es geht um drei Uhren, um ein Blatt Papier und um einen Satz, der niemanden beleidigt.",
+   "ar": "الأمر يتعلق بثلاث ساعات، وورقة واحدة، وجملة لا تجرح أحداً.",
+   "start": 28.79,
+   "end": 36.03
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Auf diesem Niveau üben wir das Passiv mit Modalverben: was getan werden muss, und von wem.",
+   "ar": "في هذا المستوى نتمرن على المبني للمجهول مع الأفعال المساعدة: ما يجب فعله، ومن يفعله.",
+   "start": 36.38,
+   "end": 44.42
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 44.77,
+   "end": 50.61
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 50.96,
+   "end": 56.92
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 57.27,
+   "end": 62.63
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 63.63,
+   "end": 66.03
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Dresden schickt die Zahlen am Monatsende. Hamburg schickt sie freitags.",
+   "ar": "دريسدن ترسل الأرقام في نهاية الشهر. وهامبورغ ترسلها أيام الجمعة.",
+   "start": 66.38,
+   "end": 71.42
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Und Leipzig?",
+   "ar": "ولايبزيغ؟",
+   "start": 71.77,
+   "end": 73.17
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Leipzig schickt noch nichts. Es gibt dort zwei Leute und drei offene Stellen.",
+   "ar": "لايبزيغ لا ترسل شيئاً بعد. فيها شخصان وثلاث وظائف شاغرة.",
+   "start": 73.52,
+   "end": 79.84
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Wie viele Leute hat Dresden?",
+   "ar": "كم شخصاً في دريسدن؟",
+   "start": 80.19,
+   "end": 82.99
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Zwölf. Die meisten seit dem ersten Tag.",
+   "ar": "اثنا عشر. معظمهم منذ اليوم الأول.",
+   "start": 83.34,
+   "end": 87.26
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Und Hamburg?",
+   "ar": "وهامبورغ؟",
+   "start": 87.61,
+   "end": 89.13
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Vier. Alle neu, alle remote, alle schnell.",
+   "ar": "أربعة. كلهم جدد، وكلهم عن بُعد، وكلهم سريعون.",
+   "start": 89.48,
+   "end": 94.36
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Das heißt drei Kulturen.",
+   "ar": "هذا يعني ثلاث ثقافات.",
+   "start": 94.71,
+   "end": 97.51
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Das heißt drei Uhren. Dresden denkt in Monaten, Hamburg in Wochen, Leipzig in Tagen.",
+   "ar": "هذا يعني ثلاث ساعات. دريسدن تفكر بالأشهر، وهامبورغ بالأسابيع، ولايبزيغ بالأيام.",
+   "start": 97.86,
+   "end": 106.06
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Und ich soll alle drei lesen können.",
+   "ar": "وعليّ أن أقرأ الثلاثة كلها.",
+   "start": 106.41,
+   "end": 109.57
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Du sollst entscheiden können. Und dafür musst du vergleichen können.",
+   "ar": "عليك أن تستطيعي القرار. ولهذا يجب أن تستطيعي المقارنة.",
+   "start": 109.92,
+   "end": 114.84
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Also brauchen wir einen Standard.",
+   "ar": "إذاً نحتاج معياراً.",
+   "start": 115.19,
+   "end": 117.75
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Vorsicht. Das Wort ist in Dresden ein Reizwort.",
+   "ar": "انتبهي. هذه الكلمة مثيرة للغضب في دريسدن.",
+   "start": 118.1,
+   "end": 122.14
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 122.49,
+   "end": 123.57
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Weil Dresden den Standard erfunden hat, bevor es einen gab.",
+   "ar": "لأن دريسدن اخترعت المعيار قبل أن يوجد معيار.",
+   "start": 123.92,
+   "end": 128.64
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Und Hamburg?",
+   "ar": "وهامبورغ؟",
+   "start": 128.99,
+   "end": 130.31
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Hamburg hält Standards für Bürokratie.",
+   "ar": "هامبورغ تعتبر المعايير بيروقراطية.",
+   "start": 130.66,
+   "end": 133.94
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Und Leipzig hat noch keine Meinung, weil es noch niemanden hat.",
+   "ar": "ولايبزيغ ليس لديها رأي بعد، لأنه لا يوجد لديها أحد بعد.",
+   "start": 134.29,
+   "end": 138.45
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Genau.",
+   "ar": "بالضبط.",
+   "start": 138.8,
+   "end": 139.72
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Und wie soll ich drei Uhren gleichzeitig lesen?",
+   "ar": "وكيف أقرأ ثلاث ساعات في الوقت نفسه؟",
+   "start": 140.07,
+   "end": 143.71
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Du liest sie nicht gleichzeitig. Du liest sie in einer Reihenfolge.",
+   "ar": "لا تقرئينها في الوقت نفسه. تقرئينها بترتيب.",
+   "start": 144.06,
+   "end": 148.98
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "In welcher?",
+   "ar": "بأي ترتيب؟",
+   "start": 149.33,
+   "end": 150.77
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Dresden zuerst. Dresden ist die Vergangenheit, an der du gemessen wirst.",
+   "ar": "دريسدن أولاً. دريسدن هي الماضي الذي ستُقاسين به.",
+   "start": 151.12,
+   "end": 156.8
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Dann muss der Standard klein sein.",
+   "ar": "إذاً يجب أن يكون المعيار صغيراً.",
+   "start": 157.15,
+   "end": 159.71
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Wie klein?",
+   "ar": "كم صغيراً؟",
+   "start": 160.06,
+   "end": 161.7
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Eine Seite. Wenn er länger ist, wird er nicht gelesen.",
+   "ar": "صفحة واحدة. إن كان أطول فلن يُقرأ.",
+   "start": 162.05,
+   "end": 166.41
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "en": "Eine Seite für zwölf Leute, die seit vier Jahren etwas anderes machen.",
+   "ar": "صفحة واحدة لاثني عشر شخصاً يفعلون شيئاً آخر منذ أربع سنوات.",
+   "start": 166.76,
+   "end": 172.0
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Eine Seite, auf der steht, was gemeldet werden muss. Nicht, wie gearbeitet wird.",
+   "ar": "صفحة يكتب فيها ما يجب الإبلاغ عنه. لا كيف يُعمل.",
+   "start": 172.35,
+   "end": 178.15
+  },
+  {
+   "n": 40,
+   "speaker": "Jonas",
+   "en": "Das ist der Unterschied, der die Sache rettet.",
+   "ar": "هذا هو الفرق الذي ينقذ الأمر.",
+   "start": 178.5,
+   "end": 181.5
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Es ist der einzige Unterschied, den ich mir leisten kann.",
+   "ar": "إنه الفرق الوحيد الذي أستطيع تحمّله.",
+   "start": 181.85,
+   "end": 185.73
+  },
+  {
+   "n": 42,
+   "speaker": "Jonas",
+   "en": "Und wer schreibt die Seite?",
+   "ar": "ومن يكتب الصفحة؟",
+   "start": 186.08,
+   "end": 188.28
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Ich. Aber vorher frage ich alle drei.",
+   "ar": "أنا. لكنني أسأل الثلاثة أولاً.",
+   "start": 188.63,
+   "end": 192.63
+  },
+  {
+   "n": 44,
+   "speaker": "Jonas",
+   "en": "Das kostet eine Woche.",
+   "ar": "هذا يكلّف أسبوعاً.",
+   "start": 192.98,
+   "end": 194.98
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Nicht zu fragen kostet ein Jahr.",
+   "ar": "عدم السؤال يكلّف عاماً.",
+   "start": 195.33,
+   "end": 198.33
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Dresden schickt die Zahlen am Monatsende, Hamburg freitags, Leipzig noch nichts.",
+   "ar": "دريسدن ترسل الأرقام في نهاية الشهر، وهامبورغ أيام الجمعة، ولايبزيغ لا شيء بعد.",
+   "start": 199.33,
+   "end": 206.57
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Dresden denkt in Monaten, Hamburg in Wochen, Leipzig in Tagen.",
+   "ar": "دريسدن تفكر بالأشهر، وهامبورغ بالأسابيع، ولايبزيغ بالأيام.",
+   "start": 206.92,
+   "end": 213.36
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Anna braucht einen Standard, aber das Wort ist in Dresden ein Reizwort.",
+   "ar": "تحتاج آنا معياراً، لكن الكلمة مثيرة للغضب في دريسدن.",
+   "start": 213.71,
+   "end": 219.59
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Der Standard muss eine Seite haben: was gemeldet werden muss, nicht wie gearbeitet wird.",
+   "ar": "يجب أن يكون المعيار صفحة واحدة: ما يجب الإبلاغ عنه، لا كيف يُعمل.",
+   "start": 219.94,
+   "end": 226.34
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Nicht zu fragen kostet ein Jahr.",
+   "ar": "عدم السؤال يكلّف عاماً.",
+   "start": 226.69,
+   "end": 229.45
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Hört den zweiten Teil.",
+   "ar": "استمعوا إلى الجزء الثاني.",
+   "start": 230.45,
+   "end": 232.69
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Ich habe drei Gespräche geführt. Darf ich dir sagen, was dabei herausgekommen ist?",
+   "ar": "أجريت ثلاث محادثات. هل لي أن أخبرك بما خرجت به؟",
+   "start": 233.04,
+   "end": 238.32
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Bitte.",
+   "ar": "تفضلي.",
+   "start": 238.67,
+   "end": 239.67
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Dresden will nichts Neues schreiben müssen. Hamburg will nichts doppelt eintragen.",
+   "ar": "دريسدن لا تريد كتابة شيء جديد. وهامبورغ لا تريد تسجيل شيء مرتين.",
+   "start": 240.02,
+   "end": 246.34
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Und Leipzig?",
+   "ar": "ولايبزيغ؟",
+   "start": 246.69,
+   "end": 248.37
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Leipzig will überhaupt erst mal jemanden.",
+   "ar": "ولايبزيغ تريد أولاً أن يكون لديها أحد.",
+   "start": 248.72,
+   "end": 251.88
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Also muss nichts neu erfunden werden.",
+   "ar": "إذاً لا يجب اختراع شيء جديد.",
+   "start": 252.23,
+   "end": 255.15
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Nein. Es muss nur festgelegt werden, was bis wann gemeldet wird.",
+   "ar": "لا. يجب فقط تحديد ما يُبلَّغ عنه وإلى متى.",
+   "start": 255.5,
+   "end": 260.9
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Sag mir die Sätze.",
+   "ar": "قولي لي الجمل.",
+   "start": 261.25,
+   "end": 263.25
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Erstens: Bis zum fünften Werktag jedes Monats müssen drei Zahlen gemeldet werden.",
+   "ar": "أولاً: حتى يوم العمل الخامس من كل شهر يجب الإبلاغ عن ثلاثة أرقام.",
+   "start": 263.6,
+   "end": 270.36
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Welche drei?",
+   "ar": "أي ثلاثة؟",
+   "start": 270.71,
+   "end": 272.27
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Teilnahmen, Abbrüche, offene Plätze.",
+   "ar": "المشاركات، والانقطاعات، والمقاعد الشاغرة.",
+   "start": 272.62,
+   "end": 276.94
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Und wie müssen sie gemeldet werden?",
+   "ar": "وكيف يجب الإبلاغ عنها؟",
+   "start": 277.29,
+   "end": 280.33
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "In einer Tabelle, die allen drei Teams gehört.",
+   "ar": "في جدول يخص الفرق الثلاثة.",
+   "start": 280.68,
+   "end": 284.52
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Nicht in einer Tabelle, die dir gehört?",
+   "ar": "لا في جدول يخصك أنت؟",
+   "start": 284.87,
+   "end": 287.99
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Nein. Wenn sie mir gehört, wird sie nicht ausgefüllt.",
+   "ar": "لا. إن كان يخصني فلن يُملأ.",
+   "start": 288.34,
+   "end": 292.38
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Das ist wahr, und es ist traurig.",
+   "ar": "هذا صحيح، وهو محزن.",
+   "start": 292.73,
+   "end": 295.77
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Zweitens: Die Zahlen müssen nicht erklärt werden. Nur gemeldet.",
+   "ar": "ثانياً: لا يجب شرح الأرقام. فقط الإبلاغ عنها.",
+   "start": 296.12,
+   "end": 301.52
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Und wenn eine Zahl auffällt?",
+   "ar": "وإن لفت رقمٌ الانتباه؟",
+   "start": 301.87,
+   "end": 304.27
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Dann wird sie im Gespräch erklärt, nicht im Formular.",
+   "ar": "فيُشرح في الحديث، لا في الاستمارة.",
+   "start": 304.62,
+   "end": 308.78
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Drittens?",
+   "ar": "ثالثاً؟",
+   "start": 309.13,
+   "end": 310.25
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Drittens: Wer die Zahl meldet, muss sie nicht begründen. Wer sie liest, muss nachfragen dürfen.",
+   "ar": "ثالثاً: من يبلّغ بالرقم لا يجب أن يبرره. ومن يقرأه يجب أن يكون له الحق في السؤال.",
+   "start": 310.6,
+   "end": 317.68
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Der letzte Satz ist der wichtige. Lies ihn mir noch einmal vor.",
+   "ar": "الجملة الأخيرة هي المهمة. اقرئيها لي مرة أخرى.",
+   "start": 318.03,
+   "end": 322.03
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Wer sie liest, muss nachfragen dürfen.",
+   "ar": "ومن يقرأها يجب أن يكون له الحق في السؤال.",
+   "start": 322.38,
+   "end": 325.7
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Das klingt wie eine Erlaubnis. Es muss wie eine Pflicht klingen.",
+   "ar": "هذا يبدو كإذن. يجب أن يبدو كواجب.",
+   "start": 326.05,
+   "end": 330.09
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Dann: Wer sie liest, fragt nach, wenn etwas unklar ist.",
+   "ar": "إذن: ومن يقرأها يسأل إن كان شيء غير واضح.",
+   "start": 330.44,
+   "end": 335.76
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Jetzt klingt es wie ein Satz, der auch für dich gilt.",
+   "ar": "الآن تبدو جملة تنطبق عليك أنت أيضاً.",
+   "start": 336.11,
+   "end": 339.43
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Er ist der einzige, der Vertrauen erzeugt.",
+   "ar": "إنها الوحيدة التي تولّد الثقة.",
+   "start": 339.78,
+   "end": 343.1
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Und er ist der einzige, der in Dresden Widerspruch auslösen wird.",
+   "ar": "وهي الوحيدة التي ستثير اعتراضاً في دريسدن.",
+   "start": 343.45,
+   "end": 348.53
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Ich weiß.",
+   "ar": "أعرف.",
+   "start": 348.88,
+   "end": 350.12
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Warum schreibst du ihn dann?",
+   "ar": "ولماذا تكتبينها إذن؟",
+   "start": 350.47,
+   "end": 352.67
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Weil ohne ihn drei Teams drei Wahrheiten melden, und ich darf nur eine haben.",
+   "ar": "لأنه بدونها تبلّغ ثلاثة فرق بثلاث حقائق، وأنا لا يجوز أن يكون لديّ إلا واحدة.",
+   "start": 353.02,
+   "end": 359.22
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Das wird nicht als Standard gelesen werden. Das wird als Misstrauen gelesen werden.",
+   "ar": "لن يُقرأ هذا كمعيار. سيُقرأ كعدم ثقة.",
+   "start": 359.57,
+   "end": 364.61
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Dann muss ich es persönlich übergeben. Nicht per Mail.",
+   "ar": "فعليّ تسليمه شخصياً. لا بالبريد.",
+   "start": 364.96,
+   "end": 369.2
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "In drei Städten, in einer Woche?",
+   "ar": "في ثلاث مدن، في أسبوع؟",
+   "start": 369.55,
+   "end": 372.43
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "In drei Städten, in einer Woche.",
+   "ar": "في ثلاث مدن، في أسبوع.",
+   "start": 372.78,
+   "end": 375.62
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Dann fahre ich mit.",
+   "ar": "فسأذهب معك.",
+   "start": 375.97,
+   "end": 377.73
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Du musst nicht.",
+   "ar": "ليس عليك ذلك.",
+   "start": 378.08,
+   "end": 379.56
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Ich weiß. Ich will.",
+   "ar": "أعرف. أريد ذلك.",
+   "start": 379.91,
+   "end": 382.67
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Drei Zahlen müssen bis zum fünften Werktag gemeldet werden: Teilnahmen, Abbrüche, offene Plätze.",
+   "ar": "ثلاثة أرقام يجب الإبلاغ عنها حتى يوم العمل الخامس: المشاركات والانقطاعات والمقاعد الشاغرة.",
+   "start": 383.67,
+   "end": 391.55
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Die Tabelle gehört allen drei Teams, nicht der Leitung.",
+   "ar": "الجدول يخص الفرق الثلاثة، لا الإدارة.",
+   "start": 391.9,
+   "end": 396.38
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Die Zahlen müssen nicht erklärt werden, nur gemeldet.",
+   "ar": "لا يجب شرح الأرقام، فقط الإبلاغ عنها.",
+   "start": 396.73,
+   "end": 400.85
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Wer die Zahl meldet, muss sie nicht begründen. Wer sie liest, muss nachfragen dürfen.",
+   "ar": "من يبلّغ بالرقم لا يجب أن يبرره. ومن يقرأه يجب أن يكون له الحق في السؤال.",
+   "start": 401.2,
+   "end": 407.52
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Ohne diesen Satz melden drei Teams drei Wahrheiten.",
+   "ar": "بدون هذه الجملة تبلّغ ثلاثة فرق بثلاث حقائق.",
+   "start": 407.87,
+   "end": 412.35
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Hört den dritten Teil.",
+   "ar": "استمعوا إلى الجزء الثالث.",
+   "start": 413.35,
+   "end": 415.27
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Der erste Bericht ist da. Aus allen drei Städten.",
+   "ar": "التقرير الأول وصل. من المدن الثلاث كلها.",
+   "start": 415.62,
+   "end": 419.18
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Zeig ihn mir.",
+   "ar": "أرنيه لي.",
+   "start": 419.53,
+   "end": 421.01
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Dresden: hundertvierzig Teilnahmen, elf Prozent Abbruch, sechs offene Plätze.",
+   "ar": "دريسدن: مئة وأربعون مشاركة، وأحد عشر في المئة انقطاع، وستة مقاعد شاغرة.",
+   "start": 421.36,
+   "end": 428.0
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Hamburg?",
+   "ar": "وهامبورغ؟",
+   "start": 428.35,
+   "end": 429.51
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Achtunddreißig, neun Prozent, zwei offene Plätze.",
+   "ar": "ثمانية وثلاثون، وتسعة في المئة، ومقعدان شاغران.",
+   "start": 429.86,
+   "end": 435.34
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Leipzig?",
+   "ar": "ولايبزيغ؟",
+   "start": 435.69,
+   "end": 436.85
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Keine Zahlen. Aber ein Feld ist ausgefüllt.",
+   "ar": "لا أرقام. لكن حقلاً واحداً مملوء.",
+   "start": 437.2,
+   "end": 441.16
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Welches?",
+   "ar": "أي حقل؟",
+   "start": 441.51,
+   "end": 442.91
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Bemerkungen. Da steht: Wir melden, sobald wir jemanden haben.",
+   "ar": "الملاحظات. مكتوب فيه: سنبلّغ بمجرد أن يصبح لدينا أحد.",
+   "start": 443.26,
+   "end": 448.7
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Das ist keine Bemerkung. Das ist eine Bitte.",
+   "ar": "هذه ليست ملاحظة. هذا طلب.",
+   "start": 449.05,
+   "end": 452.77
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Es ist beides, und es ist ehrlich.",
+   "ar": "إنه الاثنان، وهو صادق.",
+   "start": 453.12,
+   "end": 456.24
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Und Dresden?",
+   "ar": "ودريسدن؟",
+   "start": 456.59,
+   "end": 458.07
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Dresden hat eine zweite Datei geschickt. Mit Erklärungen.",
+   "ar": "دريسدن أرسلت ملفاً ثانياً. مع تفسيرات.",
+   "start": 458.42,
+   "end": 462.5
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Wie lang?",
+   "ar": "كم صفحة؟",
+   "start": 462.85,
+   "end": 464.25
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Vier Seiten.",
+   "ar": "أربع صفحات.",
+   "start": 464.6,
+   "end": 466.52
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Sie haben mich nicht gelesen.",
+   "ar": "لم يقرؤوني.",
+   "start": 466.87,
+   "end": 469.35
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Sie haben dich gelesen. Sie haben nur nicht geglaubt, dass du es ernst meinst.",
+   "ar": "قرأوك. لكنهم لم يصدقوا أنك جادة.",
+   "start": 469.7,
+   "end": 474.62
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Und jetzt?",
+   "ar": "والآن؟",
+   "start": 474.97,
+   "end": 476.33
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Jetzt kommt der Moment, in dem du wählen musst.",
+   "ar": "الآن يأتي وقت الاختيار.",
+   "start": 476.68,
+   "end": 480.24
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Welche Wahl?",
+   "ar": "أي اختيار؟",
+   "start": 480.59,
+   "end": 482.23
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Entweder du liest die vier Seiten, und der Standard ist tot. Oder du liest sie nicht, und der Standard lebt.",
+   "ar": "إما أن تقرئي الصفحات الأربع، فيموت المعيار. أو لا تقرئيها، فيعيش المعيار.",
+   "start": 482.58,
+   "end": 490.1
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Es gibt eine dritte Möglichkeit.",
+   "ar": "هناك احتمال ثالث.",
+   "start": 490.45,
+   "end": 493.13
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Nämlich?",
+   "ar": "وهو؟",
+   "start": 493.48,
+   "end": 494.48
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Ich lese sie, aber ich antworte nicht darauf. Nicht im Bericht.",
+   "ar": "أقرؤها، لكنني لا أرد عليها. لا في التقرير.",
+   "start": 494.83,
+   "end": 499.19
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Und wo?",
+   "ar": "وأين؟",
+   "start": 499.54,
+   "end": 500.82
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Im Gespräch am Freitag. In Dresden, in ihrem Raum.",
+   "ar": "في حديث الجمعة. في دريسدن، في غرفتهم.",
+   "start": 501.17,
+   "end": 506.21
+  },
+  {
+   "n": 122,
+   "speaker": "Jonas",
+   "en": "Und was sagst du dort?",
+   "ar": "وماذا تقولين هناك؟",
+   "start": 506.56,
+   "end": 508.72
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Ich sage: Ihr habt vier Seiten geschrieben, weil ihr meinen Satz nicht geglaubt habt.",
+   "ar": "أقول: كتبتم أربع صفحات لأنكم لم تصدقوا جملتي.",
+   "start": 509.07,
+   "end": 515.31
+  },
+  {
+   "n": 124,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 515.66,
+   "end": 516.7
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Dann sage ich, dass ich ihn trotzdem meine. Und dass ich ihn im März nicht mehr erklären will.",
+   "ar": "ثم أقول إنني أعنيها رغم ذلك. وأنني لا أريد شرحها مرة أخرى في مارس.",
+   "start": 517.05,
+   "end": 522.89
+  },
+  {
+   "n": 126,
+   "speaker": "Jonas",
+   "en": "Das ist keine dritte Möglichkeit. Das ist Arbeit.",
+   "ar": "هذا ليس احتمالاً ثالثاً. هذا عمل.",
+   "start": 523.24,
+   "end": 526.88
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Ja.",
+   "ar": "نعم.",
+   "start": 527.23,
+   "end": 528.31
+  },
+  {
+   "n": 128,
+   "speaker": "Jonas",
+   "en": "Vier Seiten, drei Städte, eine Woche.",
+   "ar": "أربع صفحات، وثلاث مدن، وأسبوع.",
+   "start": 528.66,
+   "end": 532.62
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Und ein Blatt, das hoffentlich niemand mehr erklären muss.",
+   "ar": "وورقة أرجو ألا يضطر أحد لشرحها بعد الآن.",
+   "start": 532.97,
+   "end": 537.09
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Der erste Bericht kommt aus drei Städten und sieht dreimal anders aus.",
+   "ar": "التقرير الأول يأتي من ثلاث مدن ويبدو مختلفاً ثلاث مرات.",
+   "start": 538.09,
+   "end": 542.65
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Dresden schickt die Zahlen und vier Seiten Erklärungen dazu.",
+   "ar": "ترسل دريسدن الأرقام وأربع صفحات من التفسيرات معها.",
+   "start": 543.0,
+   "end": 547.64
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Leipzig schickt keine Zahlen, sondern einen Satz: Wir melden, sobald wir jemanden haben.",
+   "ar": "لايبزيغ لا ترسل أرقاماً، بل جملة: سنبلّغ بمجرد أن يصبح لدينا أحد.",
+   "start": 547.99,
+   "end": 555.11
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Anna liest die vier Seiten, aber sie antwortet nicht im Bericht.",
+   "ar": "تقرأ آنا الصفحات الأربع، لكنها لا ترد في التقرير.",
+   "start": 555.46,
+   "end": 559.9
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Sie antwortet am Freitag in Dresden, in ihrem Raum.",
+   "ar": "بل ترد يوم الجمعة في دريسدن، في غرفتهم.",
+   "start": 560.25,
+   "end": 564.77
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir. Hört die Fragen und antwortet laut.",
+   "ar": "الآن نتمرن. استمعوا إلى الأسئلة وأجيبوا بصوت عالٍ.",
+   "start": 565.77,
+   "end": 570.49
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Frage eins. Wie viele Leute hat jedes Team?",
+   "ar": "السؤال الأول. كم شخصاً في كل فريق؟",
+   "start": 570.84,
+   "end": 574.96
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Dresden zwölf, Hamburg vier, Leipzig zwei mit drei offenen Stellen.",
+   "ar": "دريسدن اثنا عشر، وهامبورغ أربعة، ولايبزيغ اثنان وثلاث وظائف شاغرة.",
+   "start": 575.31,
+   "end": 582.83
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Frage zwei. Welche drei Zahlen müssen gemeldet werden?",
+   "ar": "السؤال الثاني. أي ثلاثة أرقام يجب الإبلاغ عنها؟",
+   "start": 583.18,
+   "end": 588.06
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Teilnahmen, Abbrüche und offene Plätze.",
+   "ar": "المشاركات والانقطاعات والمقاعد الشاغرة.",
+   "start": 588.41,
+   "end": 592.49
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Frage drei. Warum gehört die Tabelle nicht der Leitung?",
+   "ar": "السؤال الثالث. لماذا لا يخص الجدول الإدارة؟",
+   "start": 592.84,
+   "end": 597.8
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Weil sie sonst nicht ausgefüllt wird.",
+   "ar": "لأنه إن كان يخصها فلن يُملأ.",
+   "start": 598.15,
+   "end": 600.83
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Frage vier. Was schickt Dresden zusätzlich?",
+   "ar": "السؤال الرابع. ماذا ترسل دريسدن إضافة إلى ذلك؟",
+   "start": 601.18,
+   "end": 605.7
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Vier Seiten Erklärungen. Anna liest sie, aber sie antwortet nicht im Bericht.",
+   "ar": "أربع صفحات من التفسيرات. تقرؤها آنا، لكنها لا ترد في التقرير.",
+   "start": 606.05,
+   "end": 612.77
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Frage fünf. Was macht Anna am Freitag?",
+   "ar": "السؤال الخامس. ماذا تفعل آنا يوم الجمعة؟",
+   "start": 613.12,
+   "end": 617.2
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Sie fährt nach Dresden und antwortet im Gespräch, in ihrem Raum.",
+   "ar": "تذهب إلى دريسدن وترد في الحديث، في غرفتهم.",
+   "start": 617.55,
+   "end": 623.11
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Frage sechs. Warum liest Anna Dresden zuerst?",
+   "ar": "السؤال السادس. لماذا تقرأ آنا دريسدن أولاً؟",
+   "start": 623.46,
+   "end": 628.18
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Weil Dresden die Vergangenheit ist, an der sie gemessen wird.",
+   "ar": "لأن دريسدن هي الماضي الذي ستُقاس به.",
+   "start": 628.53,
+   "end": 632.65
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Jetzt die Wörter. Hört zu und sprecht nach.",
+   "ar": "الآن الكلمات. استمعوا وكرّروا.",
+   "start": 633.65,
+   "end": 638.01
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "der Standard — die festgelegte Form, in der etwas gemeldet oder gemacht wird.",
+   "ar": "المعيار — الشكل المحدد الذي يُبلَّغ أو يُعمل به.",
+   "start": 638.36,
+   "end": 644.76
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "das Reizwort — ein Wort, das sofort Widerstand auslöst.",
+   "ar": "الكلمة المثيرة — كلمة تولّد مقاومة فوراً.",
+   "start": 645.11,
+   "end": 650.19
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "die Meldung — die Zahl oder Nachricht, die ein Team weitergegeben hat.",
+   "ar": "الإبلاغ — الرقم أو الخبر الذي أرسله فريق.",
+   "start": 650.54,
+   "end": 656.02
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "der Werktag — ein Tag, an dem gearbeitet wird, ohne Samstag und Sonntag.",
+   "ar": "يوم العمل — يوم يُعمل فيه، دون السبت والأحد.",
+   "start": 656.37,
+   "end": 663.41
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "die Teilnahme — wer an einem Angebot tatsächlich teilnimmt.",
+   "ar": "المشاركة — من يشارك فعلاً في عرض ما.",
+   "start": 663.76,
+   "end": 669.08
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "der Abbruch — wer aufhört, bevor er fertig ist.",
+   "ar": "الانقطاع — من يتوقف قبل أن ينتهي.",
+   "start": 669.43,
+   "end": 673.47
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "offene Plätze — Plätze, die es gibt, die aber niemand nutzt.",
+   "ar": "المقاعد الشاغرة — مقاعد موجودة ولا يستخدمها أحد.",
+   "start": 673.82,
+   "end": 679.06
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "melden — eine Zahl offiziell weitergeben.",
+   "ar": "يبلّغ — يرسل رقماً بشكل رسمي.",
+   "start": 679.41,
+   "end": 683.69
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "begründen — sagen, warum etwas so ist.",
+   "ar": "يبرّر — يقول لماذا الأمر كذلك.",
+   "start": 684.04,
+   "end": 687.92
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "nachfragen — eine Frage stellen, wenn etwas unklar ist.",
+   "ar": "يستفسر — يطرح سؤالاً حين يكون شيء غير واضح.",
+   "start": 688.27,
+   "end": 693.35
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "festlegen — verbindlich bestimmen.",
+   "ar": "يحدد — يعيّن بشكل ملزم.",
+   "start": 693.7,
+   "end": 696.86
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "verbindlich — so festgelegt, dass es gelten muss.",
+   "ar": "ملزم — محدد بحيث يجب أن يُطبَّق.",
+   "start": 697.21,
+   "end": 701.45
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "die Reihenfolge — die Ordnung, in der Dinge nacheinander kommen.",
+   "ar": "الترتيب — النظام الذي تأتي به الأشياء واحداً بعد الآخر.",
+   "start": 701.8,
+   "end": 706.92
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "das Misstrauen — die Vermutung, dass jemand nicht ehrlich ist.",
+   "ar": "عدم الثقة — الافتراض بأن أحداً ليس صادقاً.",
+   "start": 707.27,
+   "end": 712.39
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Jetzt ihr. Fünf Aufgaben für heute.",
+   "ar": "الآن دوركم. خمس مهام لليوم.",
+   "start": 713.39,
+   "end": 716.59
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt drei Sätze im Passiv mit Modalverb, zum Beispiel: Bis Freitag müssen drei Zahlen gemeldet werden.",
+   "ar": "المهمة الأولى: اكتبوا ثلاث جمل بالمبني للمجهول مع فعل مساعد، مثلاً: حتى الجمعة يجب الإبلاغ عن ثلاثة أرقام.",
+   "start": 716.94,
+   "end": 727.7
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt dieselben Sätze aktiv und nennt den Handelnden.",
+   "ar": "المهمة الثانية: اكتبوا الجمل نفسها بالمبني للمعلوم واذكروا الفاعل.",
+   "start": 728.05,
+   "end": 733.77
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: beschreibt in vier Sätzen, was in eurem Land gemeldet werden muss.",
+   "ar": "المهمة الثالثة: صفوا في أربع جمل ما يجب الإبلاغ عنه في بلدكم.",
+   "start": 734.12,
+   "end": 740.64
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 740.99,
+   "end": 746.51
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Aufgabe fünf: schreibt eine Regel für eine Gruppe, die höchstens eine Seite lang ist.",
+   "ar": "المهمة الخامسة: اكتبوا قاعدة لمجموعة لا تتجاوز صفحة واحدة.",
+   "start": 746.86,
+   "end": 753.38
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 753.73,
+   "end": 758.13
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 758.48,
+   "end": 763.08
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Das war «Die drei Teams», die zweite Folge auf Niveau C2.",
+   "ar": "كانت هذه «الفرق الثلاثة»، الحلقة الثانية في المستوى المتقدم الثاني.",
+   "start": 764.08,
+   "end": 769.08
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge kommt der Betriebsrat, und er kommt schriftlich.",
+   "ar": "في الحلقة القادمة يأتي مجلس العمال، ويأتي كتابةً.",
+   "start": 769.43,
+   "end": 774.19
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Anna muss lernen, was andere gesagt haben, ohne es zu verändern.",
+   "ar": "وعلى آنا أن تتعلم كيف تنقل ما قاله الآخرون دون تغييره.",
+   "start": 774.54,
+   "end": 779.9
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 780.25,
+   "end": 785.01
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 785.36,
+   "end": 791.4
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 791.75,
+   "end": 796.63
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الثاني.",
+   "start": 796.98,
+   "end": 801.74
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسامة، إلى اللقاء قريباً.",
+   "start": 802.09,
+   "end": 805.77
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 806.12,
+   "end": 811.72
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 812.07,
+   "end": 815.87
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 816.22,
+   "end": 819.66
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 181,
+  "ver": "463d3ea8",
+  "prefix": "de-c2-ep02"
+ }
+}

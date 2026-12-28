@@ -1,0 +1,41 @@
+{
+ "id": "de-c2-ep02",
+ "order": 2,
+ "level": "C2",
+ "language": "de",
+ "titleEn": "Die drei Teams",
+ "titleAr": "الفرق الثلاثة",
+ "durationSeconds": 819.66,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21271795,
+   "sha256": "b517d7ce297f1183b129ccb7b03ed2e198c8e834c747eb5155e27debe41feacc"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14858642,
+   "sha256": "82ab422760749aef8f082c2d38116bc95fcc678ad989495e90984a716410619a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12055151,
+   "sha256": "f612d79b65d58527b71b06833e1fddd3aa37d5a5ef33e01abf3e909adad95f0f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 181,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c2/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 181,
+  "ver": "463d3ea8",
+  "prefix": "de-c2-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 18912,
+ "arVttSha256": "e5dc9d94637cc5d2a0ca07a9270a69fb885d1bf7b0782c0e6e9a9035646fd1de",
+ "arabicLatinLines": []
+}
